@@ -1,0 +1,53 @@
+title: Local Craft Suite - Boardroom Cut v2 (draft)
+repo: craft-showcase
+note: Draft for Sandra approval. Voice is synthetic per 2026-11-24 decision. Bed is instrumental, built locally. Captures are scripted in demo-vid-mcp. Current trailer stays labeled teaser until this cut renders.
+voice: TBD by shootout (gemini vs hume vs elevenlabs, local kokoro fallback)
+aspect_ratio: 16:9
+resolution: 1080p
+target: 4K 60FPS for final boardroom file (capture dependent, honesty label follows reality)
+bg_music: true
+bed_spec:
+  engine: audio-studio-mcp generate_audio
+  prompt: industrial ambient synth bed, dark boardroom pulse, deep bass drone with soft pulse and airy pads, no vocals, no drums lead
+  bpm: 120
+  duration_seconds: 160
+  variations: 3
+  fallback: stable-audio-spike CPU service port 11250
+steps:
+  - action: say
+    say: >
+      Your company runs on software. But why does modern software feel like
+      an expensive, sluggish tax on your team's sanity? Six thousand euros
+      per employee, every single year. For web forms that spin.
+    wait: 2
+  - action: say
+    say: >
+      Meet the Local Back-Office Suite. Thirteen native applications written
+      in pure, zero-panic Rust. Single-file SQLite databases. Instant response.
+      Zero cloud dependencies.
+    wait: 2
+  - action: say
+    say: >
+      No webhooks. No Zapier. Pure atomic file synchronization. Watch what
+      happens when the team clicks Hire. ContractCraft seals the contract,
+      TeamCraft creates the thirty eight point five hour AZG profile, AssetCraft
+      tags the laptop, and HelmCraft recalculates the cash runway. Your team
+      acts, and the entire enterprise aligns.
+    wait: 2
+  - action: say
+    say: >
+      Austrian legal compliance out of the box. EbInterface six point one and
+      SEPA pain exports with one click. Zero recurring subscriptions. Forever
+      yours. Welcome to local-first software.
+    wait: 2
+shootout:
+  line: Six thousand euros per employee, every single year. For web forms that spin.
+  candidates:
+    - provider: gemini
+      note: pick one warm voice, slower rate, sentence render
+    - provider: hume
+      note: prose style prompt set to calm boardroom narrator, steady pace
+    - provider: elevenlabs
+      note: one low warm voice ID from the account
+    - provider: kokoro
+      note: local fallback, no key needed
