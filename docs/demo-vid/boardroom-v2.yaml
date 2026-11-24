@@ -4,7 +4,7 @@ note: Draft for Sandra approval. Voice is synthetic per 2026-11-24 decision. Bed
 voice: TBD by shootout (gemini vs hume vs elevenlabs, local kokoro fallback)
 aspect_ratio: 16:9
 resolution: 1080p
-target: 4K 60FPS for final boardroom file (capture dependent, honesty label follows reality)
+locked: 1080p Full HD per 2026-11-24 approval, no 4K claim
 bg_music: true
 bed_spec:
   engine: audio-studio-mcp generate_audio
