@@ -1,7 +1,7 @@
 title: Local Craft Suite - Boardroom Cut v2 (draft)
 repo: craft-showcase
 note: Draft for Sandra approval. Voice is synthetic per 2026-11-24 decision. Bed is instrumental, built locally. Captures are scripted in demo-vid-mcp. Current trailer stays labeled teaser until this cut renders.
-voice: TBD by shootout (gemini vs hume vs elevenlabs, local kokoro fallback)
+voice: gemini Charon (locked per 2026-11-24 shootout decision)
 aspect_ratio: 16:9
 resolution: 1080p
 locked: 1080p Full HD per 2026-11-24 approval, no 4K claim
