@@ -309,11 +309,42 @@
           Complete Enterprise Ecosystem
         </div>
         <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight">
-          The 13 Local-First Applications
+          One Omnibus Workbench - or 15 Standalone Apps
         </h2>
         <p class="text-slate-400 mt-4 text-base">
-          Every tool is a full 4-crate Rust application (`*-store`, `*-core`, `*-mcp`, `*-app`) with native desktop GUI and stdio MCP server.
+          Use any back-office app on its own, or run <strong class="text-white">SMBCraft</strong> to have every single one embedded inside a single native Rust window sharing the exact same local SQLite databases.
         </p>
+      </div>
+
+      <!-- SMBCraft Omnibus Featured Banner -->
+      <div class="mb-12 rounded-3xl p-7 sm:p-9 border border-brand-400/40 bg-gradient-to-br from-slate-900/95 via-slate-900/85 to-indigo-950/75 shadow-2xl shadow-brand-500/10">
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-400/15 border border-brand-400/35 text-brand-400 font-mono text-xs font-bold uppercase tracking-wider mb-4">
+              Flagship Omnibus Edition &bull; 15 Full Apps in One Window
+            </div>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-white mb-3">
+              SMBCraft - The All-in-One Back-Office Omnibus
+            </h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-3">
+              <strong>Why "Omnibus"?</strong> Instead of installing and juggling 15 separate windows, SMBCraft compiles and embeds the <em>real, full standalone Rust applications</em> (HelmCraft, BillCraft, BuchCraft, SpendCraft, MoneyCraft, GainCraft, ContractCraft, AssetCraft, StockCraft, TaskCraft, DeskCraft, TeamCraft, HireCraft, WikiCraft, and FormCraft) directly in-process inside a single ~40 MB native desktop executable.
+            </p>
+            <p class="text-sm text-slate-300 leading-relaxed mb-5">
+              There are <strong>zero toy stubs and zero duplicated databases</strong>: every embedded app reads and writes the exact same local SQLite (<code class="text-brand-400">rusqlite 0.43</code>) files as its standalone version. On top of the 15 apps, SMBCraft adds a <strong>Live Craft Fleet Pulse</strong> executive strip, live sidebar warning badges, <strong>Ctrl+K cross-app record search</strong>, a live-grounded <strong>AI Assistant</strong>, approval-gated <strong>FlowCraft workflows</strong>, role-based access control (RBAC), and <strong>10 WCAG-verified skins</strong> (including Star Trek LCARS, Baroque Velvet &amp; Gold, and Synthwave Outrun).
+            </p>
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="./app.html?id=smbcraft" class="px-5 py-2.5 rounded-xl bg-brand-500 hover:bg-brand-400 text-white font-bold text-xs transition-colors">Inspect SMBCraft Omnibus &rarr;</a>
+              <a href="https://github.com/sandraschi/smbcraft" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-slate-200 font-semibold text-xs transition-colors">GitHub Repo</a>
+              <span class="text-xs font-mono text-slate-400">Single binary &bull; 198 verified tests &bull; Zero Electron</span>
+            </div>
+          </div>
+          <div class="lg:col-span-5">
+            <div class="rounded-2xl overflow-hidden border border-white/15 shadow-2xl shadow-black/60 bg-slate-950">
+              <img src="./media/smbcraft-omnibus-midnight.png" alt="SMBCraft Omnibus Executive Overview showing Live Craft Fleet Pulse and 5-domain sidebar" class="w-full h-auto block" />
+            </div>
+            <p class="text-[11px] font-mono text-slate-400 mt-2 text-center">Live GPU screenshot of SMBCraft (Midnight skin) with Live Craft Fleet Pulse</p>
+          </div>
+        </div>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
