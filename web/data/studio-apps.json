@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-11-25T19:16:21+01:00",
+  "count": 2,
+  "apps": [
+    {
+      "id": "djcraft",
+      "name": "DJCraft",
+      "repo": "djcraft",
+      "suite": "studio",
+      "cat": "studio",
+      "icon": "🎧",
+      "badge": "4-Deck Booth + 9 Skins",
+      "replaces": "Rekordbox, Serato & Traktor",
+      "version": "v0.4.0",
+      "github": "https://github.com/sandraschi/djcraft",
+      "installer": true,
+      "desc": "Pro 4-deck DJ mixing studio in pure Rust with real-time stem isolation, harmonic transitions, DMX lighting, video FX, MIDI controller mapping, and 9 studio skins (LCARS, Baroque Gold, Synthwave).",
+      "highlights": []
+    },
+    {
+      "id": "synthcraft",
+      "name": "SynthCraft",
+      "repo": "synthcraft",
+      "suite": "studio",
+      "cat": "studio",
+      "icon": "🎹",
+      "badge": "14 Workbenches + CLAP",
+      "replaces": "Serum, VCV Pro & Hardware Rigs",
+      "version": "v0.5.0",
+      "github": "https://github.com/sandraschi/synthcraft",
+      "installer": true,
+      "desc": "Pure-Rust modular synthesizer studio, cathedral pipe organ, 64-step acid sequencer, TR-808/909 drum machine, 6-op FM, granular/spectral lab, neural DDSP, CLAP 1.2.2 plugin, VCV Rack 2 module, and live DJCraft bridge.",
+      "highlights": []
+    }
+  ]
+}

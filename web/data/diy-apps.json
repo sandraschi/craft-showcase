@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-11-16T01:58:09+01:00",
-  "count": 35,
+  "generated_at": "2026-11-25T19:16:21+01:00",
+  "count": 57,
   "apps": [
+    {
+      "id": ".devcraft",
+      "name": ".devcraft",
+      "repo": ".devcraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "DIY Craft",
+      "version": "",
+      "github": "https://github.com/sandraschi/.devcraft",
+      "desc": "Local-first pure-Rust desktop and CLI app."
+    },
     {
       "id": "aicraft",
       "name": "AICraft",
@@ -36,6 +47,17 @@
       "desc": "Fast Calibre e-book library manager in pure Rust: search, inspect, edit metadata, convert, and import books."
     },
     {
+      "id": "bridgeclubcraft",
+      "name": "BridgeClubCraft",
+      "repo": "bridgeclubcraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "v0.1.0",
+      "version": "v0.1.0",
+      "github": "https://github.com/sandraschi/bridgeclubcraft",
+      "desc": "Demo club table for Chicago bridge. A seeded 52-card deal, undoubled scoring, and this vulnerability schedule:"
+    },
+    {
       "id": "celcraft",
       "name": "CelCraft",
       "repo": "celcraft",
@@ -47,6 +69,17 @@
       "desc": "Classic hand-drawn 2D animation and ink-and-paint studio in pure Rust — a modern OpenToonz replacement."
     },
     {
+      "id": "chronocraft",
+      "name": "ChronoCraft",
+      "repo": "chronocraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "v0.1.0",
+      "version": "v0.1.0",
+      "github": "https://github.com/sandraschi/chronocraft",
+      "desc": "Pure-Rust System-Dynamics and Monte Carlo Scenario Simulator: stocks-and-flows models with feedback loops, RK4 integration, 10k-run percentile bands, and baseline-versus-variant scenario compare (L..."
+    },
+    {
       "id": "codercraft",
       "name": "CoderCraft",
       "repo": "codercraft",
@@ -56,6 +89,17 @@
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/codercraft",
       "desc": "Fast, native Rust coding IDE with built-in AI agent tools — ~35 MB RAM with zero Electron overhead."
+    },
+    {
+      "id": "containercraft",
+      "name": "containercraft (ARCHIVED 2026-11)",
+      "repo": "containercraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "DIY Craft",
+      "version": "",
+      "github": "https://github.com/sandraschi/containercraft",
+      "desc": "This repo is archived read-only under CRAFT_CONSOLIDATION_PLAN_2026-11 (decision D7)."
     },
     {
       "id": "craft-deck",
@@ -78,6 +122,28 @@
       "version": "",
       "github": "https://github.com/sandraschi/craftcraft",
       "desc": "Registry and tracker monitoring all local Craft apps alongside upstream ArtCraft releases."
+    },
+    {
+      "id": "crochetcraft",
+      "name": "CrochetCraft",
+      "repo": "crochetcraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "v0.1.0",
+      "version": "v0.1.0",
+      "github": "https://github.com/sandraschi/crochetcraft",
+      "desc": "Gauge, a US/UK stitch-name table, a row counter, and one scarf in US terms."
+    },
+    {
+      "id": "culturecraft",
+      "name": "CultureCraft",
+      "repo": "culturecraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "v0.1.0",
+      "version": "v0.1.0",
+      "github": "https://github.com/sandraschi/culturecraft",
+      "desc": "Personal museum, opera, exhibition, and reading grand ledger for Vienna (L1 culturecraft-core + L2 culturecraft-mcp + L3 culturecraft-app)."
     },
     {
       "id": "databasecraft",
@@ -113,15 +179,37 @@
       "desc": "Local developer cockpit for managing repos, builds, and AI coding sessions across IDEs."
     },
     {
-      "id": "djcraft",
-      "name": "DJCraft",
-      "repo": "djcraft",
-      "cat": "creative",
-      "icon": "🎧",
-      "badge": "4-Deck Mix",
+      "id": "diagramcraft",
+      "name": "DiagramCraft",
+      "repo": "diagramcraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "v0.1.0",
       "version": "v0.1.0",
-      "github": "https://github.com/sandraschi/djcraft",
-      "desc": "4-deck DJ mixing studio with real-time stem isolation and harmonic transitions, running 100% locally."
+      "github": "https://github.com/sandraschi/diagramcraft",
+      "desc": "Pure-Rust Offline Diagram Studio with 20 Kinds, 8 Layouts, and SVG/PNG Export (L1 diagramcraft-core + L2 diagramcraft-mcp + L3 diagramcraft-app)."
+    },
+    {
+      "id": "doccraft",
+      "name": "doccraft (ARCHIVED 2026-11)",
+      "repo": "doccraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "DIY Craft",
+      "version": "",
+      "github": "https://github.com/sandraschi/doccraft",
+      "desc": "This repo is archived read-only under CRAFT_CONSOLIDATION_PLAN_2026-11 (decision D7)."
+    },
+    {
+      "id": "filecraft",
+      "name": "filecraft (ARCHIVED 2026-11)",
+      "repo": "filecraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "DIY Craft",
+      "version": "",
+      "github": "https://github.com/sandraschi/filecraft",
+      "desc": "This repo is archived read-only under CRAFT_CONSOLIDATION_PLAN_2026-11 (decision D7)."
     },
     {
       "id": "gamecraft",
@@ -146,6 +234,28 @@
       "desc": "Desktop GIS mapping tool over OpenStreetMap with a familiar QGIS-style layout and a modern Rust core."
     },
     {
+      "id": "gitcraft",
+      "name": "gitcraft (ARCHIVED 2026-11)",
+      "repo": "gitcraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "DIY Craft",
+      "version": "",
+      "github": "https://github.com/sandraschi/gitcraft",
+      "desc": "This repo is archived read-only under CRAFT_CONSOLIDATION_PLAN_2026-11 (decision D7)."
+    },
+    {
+      "id": "graphcraft",
+      "name": "GraphCraft",
+      "repo": "graphcraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "v0.1.0",
+      "version": "v0.1.0",
+      "github": "https://github.com/sandraschi/graphcraft",
+      "desc": "Pure-Rust Knowledge Graph, Brainstorming & Network Analysis Studio (Labeled Property Graph) with a dual CLI + MCP 2026-07-28 command bus and local SQLite persistence."
+    },
+    {
       "id": "homecraft",
       "name": "HomeCraft",
       "repo": "homecraft",
@@ -157,6 +267,17 @@
       "desc": "Local smart-home controller and lightweight Home Assistant alternative in pure Rust."
     },
     {
+      "id": "horsecraft",
+      "name": "HorseCraft",
+      "repo": "horsecraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "v0.1.0",
+      "version": "v0.1.0",
+      "github": "https://github.com/sandraschi/horsecraft",
+      "desc": "Demo advisor for horses. Eight breeds, hay at 17 g per kg of body weight per day, two care reminders, and one diary line for a demo horse named Mira."
+    },
+    {
       "id": "kittycraft",
       "name": "KittyCraft",
       "repo": "kittycraft",
@@ -165,7 +286,7 @@
       "badge": "v0.1.0",
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/kittycraft",
-      "desc": "Desktop advisor, breed encyclopedia (kitten + adult portraits), care/medical/legal hub, diary, sitter calendar, and Ctrl+J AI advisor chat for cats and kittens."
+      "desc": "Local-first cat and kitten advisor, breed encyclopedia, care/medical/legal hub, and AI chat workstation in pure Rust. Includes kitten and adult breed portraits, daily diary, sitter calendar, bundle..."
     },
     {
       "id": "lenscraft",
@@ -179,6 +300,28 @@
       "desc": "Point a camera at a painting, sculpture, or building and get ranked identifications with evidence from a local vision model."
     },
     {
+      "id": "lifeboatcraft",
+      "name": "LifeboatCraft",
+      "repo": "lifeboatcraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "v0.1.0",
+      "version": "v0.1.0",
+      "github": "https://github.com/sandraschi/lifeboatcraft",
+      "desc": "DISCLAIMER - READ FIRST. This project is not for piracy. It contains no and will accept"
+    },
+    {
+      "id": "logiccraft",
+      "name": "LogicCraft",
+      "repo": "logiccraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "v0.2.0",
+      "version": "v0.2.0",
+      "github": "https://github.com/sandraschi/logiccraft",
+      "desc": "Pure-Rust Digital Logic Breadboard, Quine-McCluskey / K-Map Synthesizer, Multi-Channel Logic Oscilloscope, 8-Bit ALU/CPU Lab & Verilog-2001 Forge (L1 logiccraft-core + L2 logiccraft-mcp + L3 logicc..."
+    },
+    {
       "id": "lookcraft",
       "name": "LookCraft",
       "repo": "lookcraft",
@@ -190,15 +333,37 @@
       "desc": "Local-first email engine with offline EML parsing, Maildir storage, full-text search, and IMAP/SMTP support."
     },
     {
+      "id": "magpiecraft",
+      "name": "MagpieCraft",
+      "repo": "magpiecraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "v0.9.0",
+      "version": "v0.9.0",
+      "github": "https://github.com/sandraschi/magpiecraft",
+      "desc": "Inventory and read the comics, manga and media collection you already own."
+    },
+    {
       "id": "makercraft",
       "name": "MakerCraft",
       "repo": "makercraft",
       "cat": "hardware",
       "icon": "🔧",
       "badge": "Fab Bench",
-      "version": "v0.1.0",
+      "version": "v0.3.0",
       "github": "https://github.com/sandraschi/makercraft",
       "desc": "Workshop control bench for 3D printers, CNC routers, and hardware protocol debugging."
+    },
+    {
+      "id": "mathcraft",
+      "name": "mathcraft",
+      "repo": "mathcraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "DIY Craft",
+      "version": "",
+      "github": "https://github.com/sandraschi/mathcraft",
+      "desc": "Local-first pure-Rust desktop and CLI app."
     },
     {
       "id": "modcraft",
@@ -224,14 +389,25 @@
     },
     {
       "id": "musiccraft",
-      "name": "MusicCraft",
+      "name": "MusicCraft (Docs-Only Audio & Music Index)",
       "repo": "musiccraft",
       "cat": "creative",
       "icon": "🎼",
       "badge": "DAW + Stems",
-      "version": "v0.1.0",
+      "version": "",
       "github": "https://github.com/sandraschi/musiccraft",
       "desc": "Music production workstation with multitrack arrangement, virtual vocal synthesis, 4-band stem separation, and offline mix export."
+    },
+    {
+      "id": "packetcraft",
+      "name": "PacketCraft",
+      "repo": "packetcraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "v0.2.0",
+      "version": "v0.2.0",
+      "github": "https://github.com/sandraschi/packetcraft",
+      "desc": "Zero-Bloat Pure-Rust Local API & MCP Protocol Workbench (L1 packetcraft-core + L2 packetcraft-mcp + L3 packetcraft-app)."
     },
     {
       "id": "patterncraft",
@@ -245,6 +421,17 @@
       "desc": "Converts vector artwork into machine-ready paths for pen plotters and CNC routers."
     },
     {
+      "id": "philosophercraft",
+      "name": "PhilosopherCraft",
+      "repo": "philosophercraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "v0.1.0",
+      "version": "v0.1.0",
+      "github": "https://github.com/sandraschi/philosophercraft",
+      "desc": "Reading desk for twelve thinkers and a phrase checklist. The checklist matches set phrases such as \"everyone knows\" and \"either ... or\". It does not prove a fallacy."
+    },
+    {
       "id": "puppycraft",
       "name": "PuppyCraft",
       "repo": "puppycraft",
@@ -253,7 +440,29 @@
       "badge": "v0.1.0",
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/puppycraft",
-      "desc": "Pure-Rust ArtCraft desktop application, CLI, and MCP server for dog acquisition advice, breed matching, dog encyclopedia, training, legal/travel guidance, vaccinations, photo studio, dog diary, sit..."
+      "desc": "Local-first dog acquisition advisor, 30-breed encyclopedia, care and travel hub, and AI chat workstation in pure Rust. Built for prospective and current dog owners with breed matching, training, DA..."
+    },
+    {
+      "id": "regexcraft",
+      "name": "RegexCraft",
+      "repo": "regexcraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "v0.1.0",
+      "version": "v0.1.0",
+      "github": "https://github.com/sandraschi/regexcraft",
+      "desc": "Offline desktop workshop for regular expressions and encoded text: trace matches step by step, inspect capture groups, catch ReDoS backtracking bugs, decode base64/hex/gzip/URL/JSON chains, generat..."
+    },
+    {
+      "id": "revecraft",
+      "name": "revecraft (ARCHIVED 2026-11)",
+      "repo": "revecraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "DIY Craft",
+      "version": "",
+      "github": "https://github.com/sandraschi/revecraft",
+      "desc": "This repo is archived read-only under CRAFT_CONSOLIDATION_PLAN_2026-11 (decision D7)."
     },
     {
       "id": "robotcraft",
@@ -278,8 +487,30 @@
       "desc": "Self-improving coding loop where a local LLM writes, tests, and refines small programs on your own GPU."
     },
     {
+      "id": "sdrcraft",
+      "name": "SDRCraft",
+      "repo": "sdrcraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "DIY Craft",
+      "version": "",
+      "github": "https://github.com/sandraschi/sdrcraft",
+      "desc": "Receive-only desktop radio workstation in pure Rust (sdrcraft-core, sdrcraft-mcp, sdrcraft-app). Replaces rust-sdr-mcp (which converted the Python sdr-mcp server). There is no path dependency on ei..."
+    },
+    {
+      "id": "shadercraft",
+      "name": "ShaderCraft",
+      "repo": "shadercraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "v0.1.0",
+      "version": "v0.1.0",
+      "github": "https://github.com/sandraschi/shadercraft",
+      "desc": "Pure-Rust Procedural Texture Forge, Node-Graph Synthesizer with PBR Map Export for Game Art (L1 shadercraft-core + L2 shadercraft-mcp + L3 shadercraft-app)."
+    },
+    {
       "id": "smallvideocraft",
-      "name": "SmallVideoCraft (alpha",
+      "name": "smallvideocraft (ARCHIVED 2026-11)",
       "repo": "smallvideocraft",
       "cat": "creative",
       "icon": "🎬",
@@ -287,17 +518,6 @@
       "version": "",
       "github": "https://github.com/sandraschi/smallvideocraft",
       "desc": "Planned pure-Rust video generator companion to the ittybittyvideos script-to-video pipeline."
-    },
-    {
-      "id": "soundcraft",
-      "name": "soundcraft",
-      "repo": "soundcraft",
-      "cat": "creative",
-      "icon": "🔊",
-      "badge": "Audio DAW",
-      "version": "v0.20.1",
-      "github": "https://github.com/storytold/soundcraft",
-      "desc": "Multitrack digital audio workstation in pure Rust with mixer, plugins, MIDI, and scriptable CLI."
     },
     {
       "id": "speechcraft",
@@ -344,6 +564,17 @@
       "desc": "Shared project format (.studiocraft) and universal canvas host connecting the creative Craft apps."
     },
     {
+      "id": "tethercraft",
+      "name": "TetherCraft",
+      "repo": "tethercraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "v0.1.0",
+      "version": "v0.1.0",
+      "github": "https://github.com/sandraschi/tethercraft",
+      "desc": "Pure-Rust remote desktop with RustDesk 1.5.1 feature parity as the goal, plus a"
+    },
+    {
       "id": "travelcraft",
       "name": "TravelCraft (Baedeker 2030)",
       "repo": "travelcraft",
@@ -353,6 +584,17 @@
       "version": "v0.2.0",
       "github": "https://github.com/sandraschi/travelcraft",
       "desc": "Offline travel guide and map studio (Austria & Japan) inspired by classic Baedeker handbooks."
+    },
+    {
+      "id": "virtucraft",
+      "name": "virtucraft (ARCHIVED 2026-11)",
+      "repo": "virtucraft",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "DIY Craft",
+      "version": "",
+      "github": "https://github.com/sandraschi/virtucraft",
+      "desc": "This repo is archived read-only under CRAFT_CONSOLIDATION_PLAN_2026-11 (decision D7)."
     },
     {
       "id": "vmcraft",

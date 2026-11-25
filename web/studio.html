@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Craft - Pure-Rust Music, DJ &amp; Creative Instruments</title>
+  <meta name="description" content="Studio Craft: flagship pure-Rust creative and audio instruments starting with DJCraft and SynthCraft." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            studio: {
+              400: '#f472b6',
+              500: '#ec4899',
+              600: '#db2777',
+            },
+            brand: {
+              400: '#38bdf8',
+              500: '#0284c7',
+            },
+            surface: {
+              dark: '#090d16',
+              card: '#0f172a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #090d16;
+      color: #f8fafc;
+      overflow-x: hidden;
+    }
+    .glass-panel {
+      background: rgba(15, 23, 42, 0.75);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .gradient-text-studio {
+      background: linear-gradient(135deg, #f472b6 0%, #38bdf8 55%, #fbbf24 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="selection:bg-studio-500 selection:text-white">
+
+  <!-- NAVIGATION BAR -->
+  <header class="fixed top-0 left-0 right-0 z-50 glass-panel border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-studio-500 to-brand-500 flex items-center justify-center shadow-lg shadow-studio-500/25">
+          <span class="text-white font-extrabold text-xl">🎛️</span>
+        </div>
+        <div>
+          <span class="font-extrabold text-lg tracking-tight">Studio <span class="text-studio-400">Craft</span></span>
+          <span class="hidden sm:inline-block ml-2 text-xs text-slate-400 font-mono">Pure-Rust Instruments &amp; Creative Arts</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <div class="inline-flex items-center p-1 rounded-xl bg-slate-900/90 border border-white/10 text-xs font-bold">
+          <a href="./index.html" class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white transition-colors">Back-Office</a>
+          <a href="./shop.html" class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white transition-colors">Shop Craft</a>
+          <span class="px-3 py-1.5 rounded-lg bg-studio-500 text-white shadow">Studio Craft</span>
+          <a href="./diy.html" class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white transition-colors">DIY Craft Apps</a>
+          <a href="./local.html" class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white transition-colors">Why Local?</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative pt-36 pb-14 overflow-hidden">
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[720px] h-[340px] bg-studio-500/15 blur-[140px] pointer-events-none rounded-full"></div>
+    <div class="max-w-5xl mx-auto px-6 relative z-10 text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-studio-400/10 border border-studio-400/30 text-studio-400 font-mono text-xs font-semibold uppercase tracking-wider mb-6">
+        <span class="w-2 h-2 rounded-full bg-studio-400 animate-pulse"></span>
+        Founding Members: DJCraft &amp; SynthCraft
+      </div>
+
+      <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-[1.1] mb-6">
+        Zero-Latency Instruments.<br/>
+        <span class="gradient-text-studio">Studio Craft.</span>
+      </h1>
+
+      <p class="text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto">
+        Flagship pure-Rust performance, synthesis, and creative production workstations with GPU-rendered skins, hardware MIDI/DMX/CLAP/VCV Rack bridges, and zero cloud subscriptions.
+      </p>
+    </div>
+  </section>
+
+  <!-- LIVE CATALOG -->
+  <section class="py-10 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex items-center justify-between mb-8">
+        <div>
+          <h2 class="text-2xl font-extrabold text-white">Studio Craft Lineup</h2>
+          <p id="studio-meta" class="text-sm text-slate-400 mt-1">Loading studio catalog...</p>
+        </div>
+      </div>
+
+      <div id="studio-grid" class="grid md:grid-cols-2 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- LIVE BRIDGE CALLOUT -->
+  <section class="py-12 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="glass-panel rounded-2xl p-8 border-l-4 border-l-studio-400">
+        <div class="text-xs font-mono uppercase tracking-wider text-studio-400 mb-2">Inter-App Performance Bridge</div>
+        <h3 class="text-2xl font-extrabold text-white mb-3">DJCraft &lt;-&gt; SynthCraft Live Link (DJLink / DJPD / DJFX)</h3>
+        <p class="text-sm text-slate-300 leading-relaxed max-w-3xl">
+          Sync SynthCraft's 64-step acid sequencer and 8-voice TR-808/909 drum machine directly to DJCraft's live deck tempo and beatgrid, route live vocals into SynthCraft's 16-band analog vocoder or 24-grain cloud, and forge beatgrid-locked 48 kHz WAV stems into DJCraft decks in one click.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10 border-t border-white/10 text-center text-xs text-slate-500">
+    Craft Showcase &bull;
+    <a href="./index.html" class="text-brand-400 hover:underline">Back-Office Suite</a> &bull;
+    <a href="./shop.html" class="text-amber-400 hover:underline">Shop Craft</a> &bull;
+    <a href="./diy.html" class="text-purple-400 hover:underline">DIY Craft Fleet</a> &bull;
+    <a href="./local.html" class="text-emerald-400 hover:underline">Why Local?</a>
+  </footer>
+
+  <script>
+    async function loadStudio() {
+      const grid = document.getElementById('studio-grid');
+      const meta = document.getElementById('studio-meta');
+      try {
+        const res = await fetch('./data/studio-apps.json');
+        const data = await res.json();
+        meta.textContent = `${data.count} founding Studio Craft applications synced from local fleet`;
+        grid.innerHTML = data.apps.map(app => {
+          const highlights = (app.highlights || []).slice(0, 4).map(h =>
+            `<li class="text-xs text-slate-300 leading-relaxed">&bull; ${h}</li>`
+          ).join('');
+          return `
+            <div class="glass-panel rounded-2xl p-7 flex flex-col justify-between border border-white/10 hover:border-studio-400/50 transition-all">
+              <div>
+                <div class="flex items-start justify-between gap-3 mb-4">
+                  <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-xl bg-studio-500/15 border border-studio-400/30 flex items-center justify-center text-2xl">${app.icon || '🎛️'}</div>
+                    <div>
+                      <h3 class="text-xl font-extrabold text-white">${app.name}</h3>
+                      <div class="text-xs font-mono text-studio-400">${app.badge || 'Studio Craft'} ${app.version ? '&bull; ' + app.version : ''}</div>
+                    </div>
+                  </div>
+                  ${app.replaces ? `<span class="text-[11px] font-mono px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-slate-300">Replaces ${app.replaces}</span>` : ''}
+                </div>
+                <p class="text-sm text-slate-300 leading-relaxed mb-4">${app.desc}</p>
+                ${highlights ? `<ul class="space-y-1.5 mb-5">${highlights}</ul>` : ''}
+              </div>
+              <div class="flex items-center gap-3 pt-4 border-t border-white/10">
+                <a href="./app.html?id=${encodeURIComponent(app.id)}" class="px-4 py-2 rounded-xl bg-studio-500 hover:bg-studio-400 text-white font-bold text-xs transition-colors">Inspect App &rarr;</a>
+                <a href="${app.github}" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-200 font-semibold text-xs transition-colors">GitHub Repo</a>
+              </div>
+            </div>
+          `;
+        }).join('');
+      } catch (err) {
+        meta.textContent = 'Failed to load studio-apps.json: ' + err;
+      }
+    }
+    loadStudio();
+  </script>
+</body>
+</html>

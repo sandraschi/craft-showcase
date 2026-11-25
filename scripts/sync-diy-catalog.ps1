@@ -14,6 +14,7 @@ if (-not $FleetRoot) {
 }
 
 $BackofficeMeta = @{
+    'smbcraft'      = @{ name = 'SMBCraft';      icon = '🏢'; badge = '15-App Suite';    replaces = 'Full Back-Office SaaS Stack';        desc = 'Unified pure-Rust back-office workbench embedding all 15 full standalone craft apps in-process, with live cross-DB telemetry, Ctrl+K record search, grounded AI, and 10 WCAG skins.' }
     'billcraft'     = @{ name = 'BillCraft';     icon = '🧾'; badge = 'ebInterface 6.1'; replaces = 'Stripe Billing & Chargebee';        desc = 'Austrian-compliant invoicing, recurring subscriptions, PDF/A-1b archiving, ebInterface 6.1 XML export, and SEPA Direct Debit (pain.008) batch generation.' }
     'spendcraft'    = @{ name = 'SpendCraft';    icon = '💳'; badge = '§26 EStG';        replaces = 'Expensify, Pleo & Circula';          desc = 'Travel & expense engine calculating Austrian §26 EStG Kilometergeld (€0.42/km), domestic & international Tagesdiäten, and SEPA pain.001 payouts.' }
     'hirecraft'     = @{ name = 'HireCraft';     icon = '🎯'; badge = 'Blind ATS';       replaces = 'Greenhouse, Lever & Ashby';          desc = 'Applicant tracking system with anonymized blind candidate scorecards, weighted rubric scoring, and one-click multi-app onboarding cascades.' }
@@ -35,6 +36,11 @@ $BackofficeMeta = @{
     'subshopcraft'    = @{ name = 'SubShopCraft';    icon = '📦'; badge = 'SEPA & Renewals'; replaces = 'Recharge, Bold & Cratejoy';            desc = 'Local-first recurring subscription box & replenishment storefront with SEPA pain.008 mandates, skip/pause/swap portal, and MRR tracking.' }
     'rentalshopcraft' = @{ name = 'RentalShopCraft'; icon = '🚲'; badge = 'Fleet & Deposits'; replaces = 'Booqable, EZRentOut & Sharetribe';     desc = 'Local-first equipment, bike, and studio gear rental storefront with date-range capacity checks, refundable deposits, and late fee ledger.' }
     'ticketshopcraft' = @{ name = 'TicketShopCraft'; icon = '🎟️'; badge = 'Box Office & QR';  replaces = 'Eventbrite, Ticket Tailor & Pretix';   desc = 'Local-first event ticketing, workshops, and seat reservation storefront with capacity enforcement, door check-in, and refunds.' }
+}
+
+$StudioMeta = @{
+    'djcraft'    = @{ name = 'DJCraft';    icon = '🎧'; badge = '4-Deck Booth + 9 Skins'; replaces = 'Rekordbox, Serato & Traktor'; desc = 'Pro 4-deck DJ mixing studio in pure Rust with real-time stem isolation, harmonic transitions, DMX lighting, video FX, MIDI controller mapping, and 9 studio skins (LCARS, Baroque Gold, Synthwave).' }
+    'synthcraft' = @{ name = 'SynthCraft'; icon = '🎹'; badge = '14 Workbenches + CLAP';  replaces = 'Serum, VCV Pro & Hardware Rigs'; desc = 'Pure-Rust modular synthesizer studio, cathedral pipe organ, 64-step acid sequencer, TR-808/909 drum machine, 6-op FM, granular/spectral lab, neural DDSP, CLAP 1.2.2 plugin, VCV Rack 2 module, and live DJCraft bridge.' }
 }
 
 $ExcludeRepos = @(
@@ -165,6 +171,7 @@ function Get-ReadmeDetails {
     return @{ name = $title; desc = $desc; highlights = $highlights }
 }
 
+$studioApps = @()
 $diyApps = @()
 $allApps = @()
 $dirs = Get-ChildItem -Directory (Join-Path $FleetRoot "*craft*") | Sort-Object Name
@@ -174,12 +181,35 @@ foreach ($d in $dirs) {
     if ($ExcludeRepos -contains $key) { continue }
 
     $cargo = Join-Path $d.FullName "Cargo.toml"
-    $isBackoffice = ($BackofficeMeta.ContainsKey($key)) -or ((Test-Path $cargo) -and (Select-String -Path $cargo -Pattern 'craft-biz' -Quiet))
+    $isStudio = $StudioMeta.ContainsKey($key)
+    $isBackoffice = (-not $isStudio) -and (($BackofficeMeta.ContainsKey($key)) -or ((Test-Path $cargo) -and (Select-String -Path $cargo -Pattern 'craft-biz' -Quiet)))
 
     $details = Get-ReadmeDetails -Dir $d.FullName -FallbackName $key
     $ver = Get-RepoVersion -Dir $d.FullName
     $gh = Get-GitHubUrl -Dir $d.FullName -Key $key
     $hasInstaller = Test-Path (Join-Path $d.FullName "scripts\install-craft.ps1")
+
+    if ($isStudio) {
+        $sm = $StudioMeta[$key]
+        $studioEntry = [ordered]@{
+            id         = $key
+            name       = $sm.name
+            repo       = $key
+            suite      = 'studio'
+            cat        = 'studio'
+            icon       = $sm.icon
+            badge      = $sm.badge
+            replaces   = $sm.replaces
+            version    = $ver
+            github     = $gh
+            installer  = $hasInstaller
+            desc       = $sm.desc
+            highlights = $details.highlights
+        }
+        $studioApps += $studioEntry
+        $allApps += $studioEntry
+        continue
+    }
 
     if ($isBackoffice) {
         $bm = if ($BackofficeMeta.ContainsKey($key)) { $BackofficeMeta[$key] } else { @{ name = $details.name; icon = '🏢'; badge = 'Back-Office'; replaces = 'Cloud SaaS'; desc = $details.desc } }
@@ -240,9 +270,11 @@ if (-not (Test-Path $outDir)) {
 }
 
 $stamp = (Get-Date).ToString("yyyy-MM-ddTHH:mm:ssK")
+$studioPayload = [ordered]@{ generated_at = $stamp; count = $studioApps.Count; apps = $studioApps }
 $diyPayload = [ordered]@{ generated_at = $stamp; count = $diyApps.Count; apps = $diyApps }
 $allPayload = [ordered]@{ generated_at = $stamp; count = $allApps.Count; apps = $allApps }
 
+[System.IO.File]::WriteAllText((Join-Path $outDir "studio-apps.json"), ($studioPayload | ConvertTo-Json -Depth 5), [System.Text.UTF8Encoding]::new($false))
 [System.IO.File]::WriteAllText((Join-Path $outDir "diy-apps.json"), ($diyPayload | ConvertTo-Json -Depth 5), [System.Text.UTF8Encoding]::new($false))
 [System.IO.File]::WriteAllText((Join-Path $outDir "all-apps.json"), ($allPayload | ConvertTo-Json -Depth 5), [System.Text.UTF8Encoding]::new($false))
-Write-Host "sync: wrote $($diyApps.Count) DIY apps and $($allApps.Count) total apps to $outDir" -ForegroundColor Green
+Write-Host "sync: wrote $($studioApps.Count) Studio Craft apps, $($diyApps.Count) DIY apps, and $($allApps.Count) total apps to $outDir" -ForegroundColor Green
