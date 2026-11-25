@@ -97,8 +97,13 @@
       </h1>
 
       <p class="text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto">
-        Flagship pure-Rust performance, synthesis, and creative production workstations with GPU-rendered skins, hardware MIDI/DMX/CLAP/VCV Rack bridges, and zero cloud subscriptions.
+        Flagship pure-Rust performance, synthesis, and creative production workstations with GPU-rendered skins, hardware <a href="./studio-glossary.html#dmx-osc-midi" class="text-brand-400 underline decoration-brand-400/40 hover:decoration-brand-400">MIDI / DMX</a>, <a href="./studio-glossary.html#clap" class="text-brand-400 underline decoration-brand-400/40 hover:decoration-brand-400">CLAP</a>, and <a href="./studio-glossary.html#vcv-rack" class="text-studio-400 underline decoration-studio-400/40 hover:decoration-studio-400">VCV Rack</a> bridges, and zero cloud subscriptions.
       </p>
+      <div class="mt-6">
+        <a href="./studio-glossary.html" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-semibold text-slate-200 transition-colors">
+          New to CLAP, VCV Rack, MPE, or Stems? Read the Plain-English Audio Glossary &rarr;
+        </a>
+      </div>
     </div>
   </section>
 
@@ -130,41 +135,41 @@
       <div class="grid md:grid-cols-3 gap-6 mb-8">
         <!-- Native CLAP 1.2.2 -->
         <div class="glass-panel rounded-2xl p-6 border-t-4 border-t-brand-400">
-          <div class="text-xs font-mono uppercase text-brand-400 mb-2">1 &bull; Native CLAP 1.2.2 Plugin</div>
+          <div class="text-xs font-mono uppercase text-brand-400 mb-2">1 &bull; Native <a href="./studio-glossary.html#clap" class="underline decoration-brand-400/50 hover:text-white">CLAP 1.2.2</a> Plugin</div>
           <h3 class="text-lg font-extrabold text-white mb-2">REAPER, SoundCraft &amp; Bitwig</h3>
           <p class="text-xs text-slate-300 leading-relaxed mb-3">
-            <code class="text-brand-400">SynthCraft.clap</code> (<code class="text-slate-300">dev.sandraschi.synthcraft</code>) loads directly as a native CLAP 1.2.2 instrument with embedded GPU UI (<code class="text-slate-300">CLAP_EXT_GUI</code>), full MPE, and per-note Poly-Mod (<code class="text-slate-300">CLAP_EVENT_NOTE_EXPRESSION</code>).
+            <code class="text-brand-400">SynthCraft.clap</code> loads directly as a native <a href="./studio-glossary.html#clap" class="text-brand-400 underline decoration-brand-400/40">CLAP 1.2.2</a> instrument with its own embedded GPU interface, full <a href="./studio-glossary.html#mpe-polymod" class="text-brand-400 underline decoration-brand-400/40">MPE</a>, and per-note <a href="./studio-glossary.html#mpe-polymod" class="text-brand-400 underline decoration-brand-400/40">Poly-Mod</a>.
           </p>
           <ul class="space-y-1 text-xs text-slate-400">
             <li>&bull; Verified live in <strong class="text-slate-200">REAPER</strong> and <strong class="text-slate-200">SoundCraft</strong></li>
             <li>&bull; Direct parameter map (<code class="text-slate-300">0x1001..0x1019</code>) &amp; automation</li>
-            <li>&bull; Sample-accurate polyphonic modulation</li>
+            <li>&bull; Sample-accurate per-note modulation</li>
           </ul>
         </div>
 
         <!-- Pro Tools / Ableton / Cubase / Logic -->
         <div class="glass-panel rounded-2xl p-6 border-t-4 border-t-amber-400">
           <div class="text-xs font-mono uppercase text-amber-400 mb-2">2 &bull; Pro Tools, Ableton, Cubase &amp; Logic</div>
-          <h3 class="text-lg font-extrabold text-white mb-2">AAX / VST3 / AU &amp; Studio Sync</h3>
+          <h3 class="text-lg font-extrabold text-white mb-2"><a href="./studio-glossary.html#daw-formats" class="underline decoration-amber-400/50 hover:text-amber-200">AAX / VST3 / AU</a> &amp; Studio Sync</h3>
           <p class="text-xs text-slate-300 leading-relaxed mb-3">
-            For DAWs that do not load CLAP natively (such as <strong class="text-slate-200">Pro Tools</strong>, <strong class="text-slate-200">Ableton Live</strong>, <strong class="text-slate-200">Cubase</strong>, or <strong class="text-slate-200">Logic Pro</strong>), Studio Craft integrates cleanly through three paths:
+            For DAWs that do not load CLAP natively (such as <strong class="text-slate-200">Pro Tools</strong>, <strong class="text-slate-200">Ableton Live</strong>, <strong class="text-slate-200">Cubase</strong>, or <strong class="text-slate-200">Logic Pro</strong>), Studio Craft connects through three clean paths:
           </p>
           <ul class="space-y-1 text-xs text-slate-400">
-            <li>&bull; <strong class="text-slate-200">Plugin Bridge:</strong> wrap <code class="text-slate-300">SynthCraft.clap</code> via <code class="text-slate-300">clap-wrapper</code> (VST3/AU) or Blue Cat PatchWork (AAX in Pro Tools)</li>
-            <li>&bull; <strong class="text-slate-200">Live Clock &amp; MIDI:</strong> Ableton Link beatgrid lock + virtual/USB MIDI (<code class="text-slate-300">midir</code>)</li>
+            <li>&bull; <strong class="text-slate-200">Plugin Bridge:</strong> wrap <code class="text-slate-300">SynthCraft.clap</code> via <code class="text-slate-300">clap-wrapper</code> (<a href="./studio-glossary.html#daw-formats" class="text-amber-300 underline decoration-amber-300/40">VST3/AU</a>) or Blue Cat PatchWork (<a href="./studio-glossary.html#daw-formats" class="text-amber-300 underline decoration-amber-300/40">AAX</a> in Pro Tools)</li>
+            <li>&bull; <strong class="text-slate-200">Live Clock &amp; MIDI:</strong> <a href="./studio-glossary.html#ableton-link" class="text-brand-400 underline decoration-brand-400/40">Ableton Link</a> beatgrid lock + USB/virtual <a href="./studio-glossary.html#dmx-osc-midi" class="text-brand-400 underline decoration-brand-400/40">MIDI</a></li>
             <li>&bull; <strong class="text-slate-200">Stem &amp; MIDI Export:</strong> 48 kHz WAV stems, <code class="text-slate-300">.mid</code> patterns, Rekordbox XML / Traktor NML</li>
           </ul>
         </div>
 
         <!-- Native VCV Rack 2 -->
         <div class="glass-panel rounded-2xl p-6 border-t-4 border-t-studio-400">
-          <div class="text-xs font-mono uppercase text-studio-400 mb-2">3 &bull; Native VCV Rack 2 Module</div>
+          <div class="text-xs font-mono uppercase text-studio-400 mb-2">3 &bull; Native <a href="./studio-glossary.html#vcv-rack" class="underline decoration-studio-400/50 hover:text-white">VCV Rack 2</a> Module</div>
           <h3 class="text-lg font-extrabold text-white mb-2">VCV Rack Free &amp; Pro (SDK 2.6.6)</h3>
           <p class="text-xs text-slate-300 leading-relaxed mb-3">
-            <strong class="text-slate-200">SynthCraft 2.0.0</strong> compiles to a native VCV Rack 2 C++/FFI module (<code class="text-slate-300">plugin.dll</code>) verified in <strong class="text-slate-200">VCV Rack Free 2.6.6</strong> - no bridge needed.
+            <strong class="text-slate-200">SynthCraft 2.0.0</strong> compiles to a native <a href="./studio-glossary.html#vcv-rack" class="text-studio-400 underline decoration-studio-400/40">VCV Rack 2</a> module (<code class="text-slate-300">plugin.dll</code>) verified in <strong class="text-slate-200">VCV Rack Free 2.6.6</strong> - no bridge needed.
           </p>
           <ul class="space-y-1 text-xs text-slate-400">
-            <li>&bull; Polyphonic <strong class="text-slate-200">V/Oct</strong>, <strong class="text-slate-200">Gate</strong>, <strong class="text-slate-200">Velocity</strong> &amp; CV inputs</li>
+            <li>&bull; Polyphonic <a href="./studio-glossary.html#vcv-rack" class="text-studio-400 underline decoration-studio-400/40">V/Oct, Gate, Velocity &amp; CV</a> patch inputs</li>
             <li>&bull; Right-click preset &amp; engine context menus</li>
             <li>&bull; Also ships a standalone 3U Eurorack workbench (13 modules + CLAP Host)</li>
           </ul>
@@ -243,6 +248,25 @@
   </footer>
 
   <script>
+    const RICH_DESCS = {
+      djcraft: `
+        <p class="text-sm text-slate-300 leading-relaxed mb-3">
+          A complete <strong>4-deck live DJ performance booth</strong> built in pure Rust for rock-solid, zero-glitch sets with no cloud subscription. Drop in your existing Rekordbox or Traktor playlists, map any USB <a href="./studio-glossary.html#dmx-osc-midi" class="text-brand-400 underline decoration-brand-400/40">MIDI</a> controller, and mix tracks seamlessly with <a href="./studio-glossary.html#harmonic-mixing" class="text-studio-400 underline decoration-studio-400/40">harmonic key matching</a>.
+        </p>
+        <p class="text-sm text-slate-300 leading-relaxed mb-4">
+          Use <a href="./studio-glossary.html#stems" class="text-emerald-400 underline decoration-emerald-400/40">real-time stem isolation</a> to mute vocals, drums, or bass on the fly for live mashups, lock tempos across apps with <a href="./studio-glossary.html#ableton-link" class="text-brand-400 underline decoration-brand-400/40">Ableton Link</a>, drive club <a href="./studio-glossary.html#dmx-osc-midi" class="text-emerald-400 underline decoration-emerald-400/40">DMX512 lighting</a> and deck video FX, and customize your booth with 9 bespoke GPU-rendered skins (including Star Trek LCARS, Baroque Velvet &amp; Gold, and Synthwave Outrun).
+        </p>
+      `,
+      synthcraft: `
+        <p class="text-sm text-slate-300 leading-relaxed mb-3">
+          <strong>Five decades of iconic electronic instruments</strong> in one fast, local-first studio. Patch a virtual 3U <a href="./studio-glossary.html#vcv-rack" class="text-studio-400 underline decoration-studio-400/40">Eurorack modular wall</a>, jam on a <a href="./studio-glossary.html#acid-fm-granular" class="text-amber-300 underline decoration-amber-300/40">64-step acid sequencer &amp; TR-808/909 drum machine</a>, play a full cathedral pipe organ, or sculpt modern textures with <a href="./studio-glossary.html#acid-fm-granular" class="text-amber-300 underline decoration-amber-300/40">6-op FM, granular clouds, Neural DDSP</a>, and a <a href="./studio-glossary.html#vocoder" class="text-studio-400 underline decoration-studio-400/40">16-band analog vocoder</a>.
+        </p>
+        <p class="text-sm text-slate-300 leading-relaxed mb-4">
+          Play it standalone on your desktop, drop it straight into REAPER, SoundCraft, or Bitwig as a native <a href="./studio-glossary.html#clap" class="text-brand-400 underline decoration-brand-400/40">CLAP 1.2.2 plugin</a> with <a href="./studio-glossary.html#mpe-polymod" class="text-brand-400 underline decoration-brand-400/40">MPE &amp; Poly-Mod</a>, load it natively inside <a href="./studio-glossary.html#vcv-rack" class="text-studio-400 underline decoration-studio-400/40">VCV Rack 2</a>, or bridge it directly to DJCraft decks for live beatgrid-locked stem forging.
+        </p>
+      `
+    };
+
     async function loadStudio() {
       const grid = document.getElementById('studio-grid');
       const meta = document.getElementById('studio-meta');
@@ -251,8 +275,9 @@
         const data = await res.json();
         meta.textContent = `${data.count} founding Studio Craft applications synced from local fleet`;
         grid.innerHTML = data.apps.map(app => {
+          const descHtml = RICH_DESCS[app.id] || `<p class="text-sm text-slate-300 leading-relaxed mb-4">${app.desc}</p>`;
           const highlights = (app.highlights || []).slice(0, 4).map(h =>
-            `<li class="text-xs text-slate-300 leading-relaxed">&bull; ${h}</li>`
+            `<li class="text-xs text-slate-400 leading-relaxed">&bull; ${h}</li>`
           ).join('');
           return `
             <div class="glass-panel rounded-2xl p-7 flex flex-col justify-between border border-white/10 hover:border-studio-400/50 transition-all">
@@ -267,11 +292,12 @@
                   </div>
                   ${app.replaces ? `<span class="text-[11px] font-mono px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-slate-300">Replaces ${app.replaces}</span>` : ''}
                 </div>
-                <p class="text-sm text-slate-300 leading-relaxed mb-4">${app.desc}</p>
+                ${descHtml}
                 ${highlights ? `<ul class="space-y-1.5 mb-5">${highlights}</ul>` : ''}
               </div>
               <div class="flex items-center gap-3 pt-4 border-t border-white/10">
                 <a href="./app.html?id=${encodeURIComponent(app.id)}" class="px-4 py-2 rounded-xl bg-studio-500 hover:bg-studio-400 text-white font-bold text-xs transition-colors">Inspect App &rarr;</a>
+                <a href="./studio-glossary.html" class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 font-semibold text-xs transition-colors">Glossary</a>
                 <a href="${app.github}" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-200 font-semibold text-xs transition-colors">GitHub Repo</a>
               </div>
             </div>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Craft Glossary - Plain-English Audio, DAW &amp; Synth Guide</title>
+  <meta name="description" content="Plain-English explanations of CLAP plugins, VCV Rack, MPE, real-time stem isolation, Ableton Link, harmonic mixing, FM, granular synthesis, vocoders, and DMX lighting." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            studio: {
+              400: '#f472b6',
+              500: '#ec4899',
+              600: '#db2777',
+            },
+            brand: {
+              400: '#38bdf8',
+              500: '#0284c7',
+            },
+            surface: {
+              dark: '#090d16',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #090d16;
+      color: #f8fafc;
+      overflow-x: hidden;
+    }
+    .glass-panel {
+      background: rgba(15, 23, 42, 0.78);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .gradient-text-studio {
+      background: linear-gradient(135deg, #f472b6 0%, #38bdf8 55%, #fbbf24 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    article:target {
+      border-color: rgba(244, 114, 182, 0.75);
+      box-shadow: 0 0 0 2px rgba(244, 114, 182, 0.25);
+    }
+  </style>
+</head>
+<body class="selection:bg-studio-500 selection:text-white">
+
+  <header class="fixed top-0 left-0 right-0 z-50 glass-panel border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <a href="./studio.html" class="w-10 h-10 rounded-xl bg-gradient-to-br from-studio-500 to-brand-500 flex items-center justify-center shadow-lg shadow-studio-500/25">
+          <span class="text-white font-extrabold text-xl">🎛️</span>
+        </a>
+        <div>
+          <span class="font-extrabold text-lg tracking-tight">Studio <span class="text-studio-400">Glossary</span></span>
+          <span class="hidden sm:inline-block ml-2 text-xs text-slate-400 font-mono">Plain-English Audio &amp; Synth Guide</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="./studio.html" class="px-4 py-2 rounded-xl bg-studio-500 hover:bg-studio-400 text-white font-bold text-xs transition-colors">&larr; Back to Studio Craft</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="relative pt-32 pb-10">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-studio-400/10 border border-studio-400/30 text-studio-400 font-mono text-xs font-semibold uppercase tracking-wider mb-5">
+        No Jargon &bull; Real-World Explanations
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4">
+        Audio, DAW &amp; Synth Terms,<br/><span class="gradient-text-studio">Explained Simply</span>
+      </h1>
+      <p class="text-base text-slate-300 max-w-2xl mx-auto">
+        Music production and DJ software are full of 40-year-old acronyms. Here is what every term on the Studio Craft page actually means and why it matters when you are making music.
+      </p>
+
+      <div class="flex flex-wrap justify-center gap-2 mt-7 text-xs font-mono">
+        <a href="#clap" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-brand-400">CLAP 1.2.2</a>
+        <a href="#daw-formats" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-amber-300">VST3 / AU / AAX</a>
+        <a href="#vcv-rack" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-studio-400">VCV Rack &amp; CV</a>
+        <a href="#mpe-polymod" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-brand-400">MPE &amp; Poly-Mod</a>
+        <a href="#stems" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-emerald-400">Stem Isolation</a>
+        <a href="#harmonic-mixing" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-studio-400">Harmonic Mixing</a>
+        <a href="#ableton-link" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-brand-400">Ableton Link</a>
+        <a href="#acid-fm-granular" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-amber-300">Acid / FM / Granular / DDSP</a>
+        <a href="#vocoder" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-studio-400">Vocoder</a>
+        <a href="#dmx-osc-midi" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-emerald-400">MIDI / OSC / DMX512</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="max-w-4xl mx-auto px-6 pb-20 space-y-6">
+
+    <article id="clap" class="scroll-mt-28 glass-panel rounded-2xl p-7 border-l-4 border-l-brand-400">
+      <div class="text-xs font-mono uppercase text-brand-400 mb-1">Plugin Standard</div>
+      <h2 class="text-2xl font-extrabold text-white mb-3">What is CLAP (CLever Audio Plugin)?</h2>
+      <p class="text-sm text-slate-300 leading-relaxed mb-3">
+        <strong>CLAP</strong> is the modern, open-source audio plugin standard created by Bitwig, u-he, and the wider audio developer community as a clean replacement for aging proprietary formats like VST3 and AAX. It is MIT-licensed, has zero vendor lock-in, and was designed from day one for multi-core CPUs and expressive modern synths.
+      </p>
+      <p class="text-sm text-slate-400 leading-relaxed">
+        <strong>How Studio Craft uses it:</strong> SynthCraft ships as a native <code class="text-slate-200">SynthCraft.clap</code> plugin (version 1.2.2) that loads directly inside <strong>REAPER</strong>, <strong>SoundCraft</strong>, <strong>Bitwig Studio</strong>, <strong>FL Studio</strong>, and <strong>Studio One</strong> - complete with its own GPU interface and per-note modulation.
+      </p>
+    </article>
+
+    <article id="daw-formats" class="scroll-mt-28 glass-panel rounded-2xl p-7 border-l-4 border-l-amber-400">
+      <div class="text-xs font-mono uppercase text-amber-400 mb-1">DAW Compatibility</div>
+      <h2 class="text-2xl font-extrabold text-white mb-3">What are VST3, AU &amp; AAX (Pro Tools, Ableton, Cubase, Logic)?</h2>
+      <p class="text-sm text-slate-300 leading-relaxed mb-3">
+        A <strong>DAW</strong> (Digital Audio Workstation) is your main recording and arrangement program. Different DAWs use different plugin formats: <strong>VST3</strong> (Steinberg's format, used by Ableton Live and Cubase), <strong>AU</strong> (Apple Audio Units, used by Logic Pro on macOS), and <strong>AAX</strong> (Avid's locked format, used exclusively by Pro Tools).
+      </p>
+      <p class="text-sm text-slate-400 leading-relaxed">
+        <strong>How Studio Craft works with them:</strong> You can wrap <code class="text-slate-200">SynthCraft.clap</code> into VST3 or AU with the free open-source <code class="text-slate-200">clap-wrapper</code>, host it inside Pro Tools via Blue Cat PatchWork, or run SynthCraft and DJCraft standalone and sync them over Ableton Link, MIDI, and 48 kHz WAV stems.
+      </p>
+    </article>
+
+    <article id="vcv-rack" class="scroll-mt-28 glass-panel rounded-2xl p-7 border-l-4 border-l-studio-400">
+      <div class="text-xs font-mono uppercase text-studio-400 mb-1">Modular Synthesis</div>
+      <h2 class="text-2xl font-extrabold text-white mb-3">What is VCV Rack &amp; Eurorack (V/Oct, Gate, CV)?</h2>
+      <p class="text-sm text-slate-300 leading-relaxed mb-3">
+        <strong>Eurorack</strong> is the physical modular synthesizer format where you build an instrument by connecting individual sound modules with patch cables. <strong>VCV Rack 2</strong> is the leading free/open-source virtual Eurorack studio for Windows, macOS, and Linux.
+      </p>
+      <ul class="space-y-1.5 text-sm text-slate-400 mb-3">
+        <li>&bull; <strong class="text-slate-200">V/Oct (Volt per Octave):</strong> The pitch signal - adding 1 volt raises a note by exactly one octave.</li>
+        <li>&bull; <strong class="text-slate-200">Gate:</strong> An on/off voltage that tells the synth when a key is pressed and released.</li>
+        <li>&bull; <strong class="text-slate-200">CV (Control Voltage):</strong> Any continuous modulation signal (like an LFO or envelope) patched into a knob to move it automatically.</li>
+      </ul>
+      <p class="text-sm text-slate-400 leading-relaxed">
+        <strong>How Studio Craft uses it:</strong> SynthCraft compiles to a native VCV Rack 2 module (<code class="text-slate-200">plugin.dll</code>, SDK 2.6.6) with polyphonic V/Oct, Gate, Velocity, and CV inputs - and also includes its own built-in 3U Eurorack workbench if you want to patch without launching VCV Rack.
+      </p>
+    </article>
+
+    <article id="mpe-polymod" class="scroll-mt-28 glass-panel rounded-2xl p-7 border-l-4 border-l-brand-400">
+      <div class="text-xs font-mono uppercase text-brand-400 mb-1">Expressive Playing</div>
+      <h2 class="text-2xl font-extrabold text-white mb-3">What are MPE &amp; Per-Note Poly-Mod?</h2>
+      <p class="text-sm text-slate-300 leading-relaxed mb-3">
+        On a traditional MIDI keyboard, moving the pitch wheel bends <em>every</em> note in your chord at once. <strong>MPE (MIDI Polyphonic Expression)</strong> and CLAP's <strong>Per-Note Poly-Mod</strong> give every individual finger its own pitch bend, pressure, and filter brightness - just like playing a guitar or cello where you can add vibrato to a single string while other notes ring steady.
+      </p>
+    </article>
+
+    <article id="stems" class="scroll-mt-28 glass-panel rounded-2xl p-7 border-l-4 border-l-emerald-400">
+      <div class="text-xs font-mono uppercase text-emerald-400 mb-1">Live Remixing</div>
+      <h2 class="text-2xl font-extrabold text-white mb-3">What is Real-Time Stem Isolation?</h2>
+      <p class="text-sm text-slate-300 leading-relaxed mb-3">
+        Normally, an MP3 or WAV file is a single baked stereo mix. <strong>Real-time stem isolation</strong> separates a playing track on the fly into four independent layers: <strong>Vocals</strong>, <strong>Drums</strong>, <strong>Bass</strong>, and <strong>Melody/Other</strong>. In DJCraft, you can mute the drums of Track A and drop Track B's beat underneath the vocals live - 100% offline on your own machine.
+      </p>
+    </article>
+
+    <article id="harmonic-mixing" class="scroll-mt-28 glass-panel rounded-2xl p-7 border-l-4 border-l-studio-400">
+      <div class="text-xs font-mono uppercase text-studio-400 mb-1">DJ Technique</div>
+      <h2 class="text-2xl font-extrabold text-white mb-3">What is Harmonic Mixing (Camelot Wheel)?</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        Mixing two songs in clashing musical keys sounds jarring even if the tempos match. <strong>Harmonic mixing</strong> labels every track with a simple clock-like code (the <strong>Camelot Wheel</strong>, e.g. <code class="text-slate-200">8A</code>, <code class="text-slate-200">9A</code>) so DJs can tell at a glance which tracks share the same notes and will blend like a single record.
+      </p>
+    </article>
+
+    <article id="ableton-link" class="scroll-mt-28 glass-panel rounded-2xl p-7 border-l-4 border-l-brand-400">
+      <div class="text-xs font-mono uppercase text-brand-400 mb-1">Tempo Sync</div>
+      <h2 class="text-2xl font-extrabold text-white mb-3">What is Ableton Link?</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        <strong>Ableton Link</strong> is an open synchronization protocol that keeps multiple music apps locked to the exact same tempo (BPM) and bar downbeat over your computer or local Wi-Fi - with zero cables or configuration. Change the tempo on a DJCraft deck, and SynthCraft's drum machine, REAPER, or Ableton Live follows smoothly in lockstep.
+      </p>
+    </article>
+
+    <article id="acid-fm-granular" class="scroll-mt-28 glass-panel rounded-2xl p-7 border-l-4 border-l-amber-400">
+      <div class="text-xs font-mono uppercase text-amber-400 mb-1">Synthesis Engines</div>
+      <h2 class="text-2xl font-extrabold text-white mb-3">Acid Sequencers, 6-Op FM, Granular Clouds &amp; Neural DDSP</h2>
+      <ul class="space-y-2.5 text-sm text-slate-300 leading-relaxed">
+        <li><strong class="text-white">64-Step Acid Sequencer &amp; TR-808/909 Drums:</strong> Pattern-based loop machines modeled after the classic 1980s Roland TB-303 squelchy basslines (with note accents and glides) and the iconic 808/909 drum kits behind house, techno, and hip-hop.</li>
+        <li><strong class="text-white">6-Op FM (Frequency Modulation):</strong> The crystalline, metallic, bell-like and punchy bass synthesis style made famous by the 1983 Yamaha DX7, where six oscillators modulate each other's pitch at audio speed.</li>
+        <li><strong class="text-white">Granular Cloud:</strong> Chops live or recorded audio into tiny 10-to-100 millisecond slices ("grains") and scatters them into lush, shimmering ambient pads and textures.</li>
+        <li><strong class="text-white">Neural DDSP (Differentiable Digital Signal Processing):</strong> Lightweight local AI timbre transfer that lets you play a synthesizer melody and re-sculpt it in real time to sound like an acoustic violin, flute, saxophone, cello, trumpet, or choir.</li>
+      </ul>
+    </article>
+
+    <article id="vocoder" class="scroll-mt-28 glass-panel rounded-2xl p-7 border-l-4 border-l-studio-400">
+      <div class="text-xs font-mono uppercase text-studio-400 mb-1">Voice Processing</div>
+      <h2 class="text-2xl font-extrabold text-white mb-3">What is a 16-Band Analog Vocoder?</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        A <strong>vocoder</strong> analyzes the frequency shape of a human voice across 16 filter bands and imprints that speaking rhythm onto a synthesizer chord - creating the unmistakable robotic "talking synth" sound of Kraftwerk and Daft Punk. In Studio Craft, you can even route a live vocal stem directly from DJCraft into SynthCraft's vocoder.
+      </p>
+    </article>
+
+    <article id="dmx-osc-midi" class="scroll-mt-28 glass-panel rounded-2xl p-7 border-l-4 border-l-emerald-400">
+      <div class="text-xs font-mono uppercase text-emerald-400 mb-1">Hardware &amp; Stage Control</div>
+      <h2 class="text-2xl font-extrabold text-white mb-3">What are MIDI, OSC &amp; DMX512 Lighting?</h2>
+      <ul class="space-y-2 text-sm text-slate-300 leading-relaxed">
+        <li><strong class="text-white">MIDI:</strong> The universal language spoken by USB keyboards, drum pads, and DJ controllers so physical knobs and faders control software directly.</li>
+        <li><strong class="text-white">OSC (Open Sound Control):</strong> A fast network messaging protocol for connecting apps, tablets, and DJ tools like Mixxx over Wi-Fi or localhost.</li>
+        <li><strong class="text-white">DMX512:</strong> The industry-standard stage lighting protocol used to drive club LEDs, moving heads, and strobes automatically in sync with DJCraft's beatgrid.</li>
+      </ul>
+    </article>
+
+  </main>
+
+  <footer class="py-10 border-t border-white/10 text-center text-xs text-slate-500">
+    <a href="./studio.html" class="text-studio-400 hover:underline font-semibold">&larr; Return to Studio Craft</a> &bull;
+    <a href="./index.html" class="text-brand-400 hover:underline">Back-Office Suite</a> &bull;
+    <a href="./shop.html" class="text-amber-400 hover:underline">Shop Craft</a> &bull;
+    <a href="./diy.html" class="text-purple-400 hover:underline">DIY Craft Fleet</a>
+  </footer>
+
+</body>
+</html>

@@ -39,8 +39,8 @@ $BackofficeMeta = @{
 }
 
 $StudioMeta = @{
-    'djcraft'    = @{ name = 'DJCraft';    icon = '🎧'; badge = '4-Deck Booth + 9 Skins'; replaces = 'Rekordbox, Serato & Traktor'; desc = 'Pro 4-deck DJ mixing studio in pure Rust with real-time stem isolation, harmonic transitions, DMX lighting, video FX, MIDI controller mapping, and 9 studio skins (LCARS, Baroque Gold, Synthwave).' }
-    'synthcraft' = @{ name = 'SynthCraft'; icon = '🎹'; badge = '14 Workbenches + CLAP';  replaces = 'Serum, VCV Pro & Hardware Rigs'; desc = 'Pure-Rust modular synthesizer studio, cathedral pipe organ, 64-step acid sequencer, TR-808/909 drum machine, 6-op FM, granular/spectral lab, neural DDSP, CLAP 1.2.2 plugin, VCV Rack 2 module, and live DJCraft bridge.' }
+    'djcraft'    = @{ name = 'DJCraft';    icon = '🎧'; badge = '4-Deck Booth + 9 Skins'; replaces = 'Rekordbox, Serato & Traktor'; desc = 'A complete 4-deck live DJ performance booth built in pure Rust for rock-solid, zero-glitches sets. Mix tracks with real-time stem isolation (mute vocals, drums, or bass on the fly), match musical keys with harmonic mixing, drive club DMX512 lighting and live deck video FX, import existing Rekordbox or Traktor libraries, map any USB MIDI controller, and switch between 9 bespoke GPU-rendered studio skins including Star Trek LCARS, Baroque Velvet & Gold, and Synthwave Outrun.' }
+    'synthcraft' = @{ name = 'SynthCraft'; icon = '🎹'; badge = '14 Workbenches + CLAP';  replaces = 'Serum, VCV Pro & Hardware Rigs'; desc = 'Five decades of electronic instruments under one fast, local-first roof: patch a virtual 3U Eurorack modular wall, jam on a 64-step acid bassline sequencer and TR-808/909 drum machine, play a cathedral pipe organ, or sculpt futuristic textures with 6-op FM, granular clouds, a 16-band vocoder, and Neural DDSP acoustic modeling. Runs standalone, drops straight into REAPER or SoundCraft as a native CLAP 1.2.2 plugin, loads directly inside VCV Rack 2, and syncs live to DJCraft decks.' }
 }
 
 $ExcludeRepos = @(
