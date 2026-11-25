@@ -116,6 +116,111 @@
     </div>
   </section>
 
+  <!-- DAW & VCV RACK INTEGRATION -->
+  <section id="daw-integration" class="py-12 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="mb-8">
+        <div class="text-xs font-mono uppercase tracking-wider text-brand-400 mb-2">Open Standards &bull; Zero Lock-In</div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Works Inside Your DAW &amp; VCV Rack</h2>
+        <p class="text-sm text-slate-300 mt-2 max-w-3xl">
+          Studio Craft apps are not walled gardens. Run them standalone at zero latency, drop <strong class="text-white">SynthCraft</strong> directly into your DAW or modular rack as a native plugin, or lock <strong class="text-white">DJCraft</strong> to your studio clock over Ableton Link and MIDI.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 mb-8">
+        <!-- Native CLAP 1.2.2 -->
+        <div class="glass-panel rounded-2xl p-6 border-t-4 border-t-brand-400">
+          <div class="text-xs font-mono uppercase text-brand-400 mb-2">1 &bull; Native CLAP 1.2.2 Plugin</div>
+          <h3 class="text-lg font-extrabold text-white mb-2">REAPER, SoundCraft &amp; Bitwig</h3>
+          <p class="text-xs text-slate-300 leading-relaxed mb-3">
+            <code class="text-brand-400">SynthCraft.clap</code> (<code class="text-slate-300">dev.sandraschi.synthcraft</code>) loads directly as a native CLAP 1.2.2 instrument with embedded GPU UI (<code class="text-slate-300">CLAP_EXT_GUI</code>), full MPE, and per-note Poly-Mod (<code class="text-slate-300">CLAP_EVENT_NOTE_EXPRESSION</code>).
+          </p>
+          <ul class="space-y-1 text-xs text-slate-400">
+            <li>&bull; Verified live in <strong class="text-slate-200">REAPER</strong> and <strong class="text-slate-200">SoundCraft</strong></li>
+            <li>&bull; Direct parameter map (<code class="text-slate-300">0x1001..0x1019</code>) &amp; automation</li>
+            <li>&bull; Sample-accurate polyphonic modulation</li>
+          </ul>
+        </div>
+
+        <!-- Pro Tools / Ableton / Cubase / Logic -->
+        <div class="glass-panel rounded-2xl p-6 border-t-4 border-t-amber-400">
+          <div class="text-xs font-mono uppercase text-amber-400 mb-2">2 &bull; Pro Tools, Ableton, Cubase &amp; Logic</div>
+          <h3 class="text-lg font-extrabold text-white mb-2">AAX / VST3 / AU &amp; Studio Sync</h3>
+          <p class="text-xs text-slate-300 leading-relaxed mb-3">
+            For DAWs that do not load CLAP natively (such as <strong class="text-slate-200">Pro Tools</strong>, <strong class="text-slate-200">Ableton Live</strong>, <strong class="text-slate-200">Cubase</strong>, or <strong class="text-slate-200">Logic Pro</strong>), Studio Craft integrates cleanly through three paths:
+          </p>
+          <ul class="space-y-1 text-xs text-slate-400">
+            <li>&bull; <strong class="text-slate-200">Plugin Bridge:</strong> wrap <code class="text-slate-300">SynthCraft.clap</code> via <code class="text-slate-300">clap-wrapper</code> (VST3/AU) or Blue Cat PatchWork (AAX in Pro Tools)</li>
+            <li>&bull; <strong class="text-slate-200">Live Clock &amp; MIDI:</strong> Ableton Link beatgrid lock + virtual/USB MIDI (<code class="text-slate-300">midir</code>)</li>
+            <li>&bull; <strong class="text-slate-200">Stem &amp; MIDI Export:</strong> 48 kHz WAV stems, <code class="text-slate-300">.mid</code> patterns, Rekordbox XML / Traktor NML</li>
+          </ul>
+        </div>
+
+        <!-- Native VCV Rack 2 -->
+        <div class="glass-panel rounded-2xl p-6 border-t-4 border-t-studio-400">
+          <div class="text-xs font-mono uppercase text-studio-400 mb-2">3 &bull; Native VCV Rack 2 Module</div>
+          <h3 class="text-lg font-extrabold text-white mb-2">VCV Rack Free &amp; Pro (SDK 2.6.6)</h3>
+          <p class="text-xs text-slate-300 leading-relaxed mb-3">
+            <strong class="text-slate-200">SynthCraft 2.0.0</strong> compiles to a native VCV Rack 2 C++/FFI module (<code class="text-slate-300">plugin.dll</code>) verified in <strong class="text-slate-200">VCV Rack Free 2.6.6</strong> - no bridge needed.
+          </p>
+          <ul class="space-y-1 text-xs text-slate-400">
+            <li>&bull; Polyphonic <strong class="text-slate-200">V/Oct</strong>, <strong class="text-slate-200">Gate</strong>, <strong class="text-slate-200">Velocity</strong> &amp; CV inputs</li>
+            <li>&bull; Right-click preset &amp; engine context menus</li>
+            <li>&bull; Also ships a standalone 3U Eurorack workbench (13 modules + CLAP Host)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Compatibility Matrix -->
+      <div class="glass-panel rounded-2xl overflow-hidden border border-white/10">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs">
+            <thead class="bg-white/5 text-slate-300 font-mono uppercase tracking-wider">
+              <tr>
+                <th class="px-5 py-3">Host / Ecosystem</th>
+                <th class="px-5 py-3">SynthCraft</th>
+                <th class="px-5 py-3">DJCraft</th>
+                <th class="px-5 py-3">Connection Method</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-white/10 text-slate-300">
+              <tr>
+                <td class="px-5 py-3 font-bold text-white">REAPER &amp; SoundCraft</td>
+                <td class="px-5 py-3 text-emerald-400 font-semibold">Native CLAP 1.2.2</td>
+                <td class="px-5 py-3">Link / WAV / MIDI</td>
+                <td class="px-5 py-3 font-mono text-slate-400">SynthCraft.clap + CLAP_EXT_GUI + Poly-Mod</td>
+              </tr>
+              <tr>
+                <td class="px-5 py-3 font-bold text-white">Bitwig / FL Studio / Studio One</td>
+                <td class="px-5 py-3 text-emerald-400 font-semibold">Native CLAP 1.2.2</td>
+                <td class="px-5 py-3">Ableton Link + MIDI</td>
+                <td class="px-5 py-3 font-mono text-slate-400">SynthCraft.clap + Ableton Link clock</td>
+              </tr>
+              <tr>
+                <td class="px-5 py-3 font-bold text-white">Pro Tools / Ableton / Cubase / Logic</td>
+                <td class="px-5 py-3 text-amber-300 font-semibold">Wrapper or Standalone</td>
+                <td class="px-5 py-3">Ableton Link + Stems</td>
+                <td class="px-5 py-3 font-mono text-slate-400">clap-wrapper (VST3/AU) / PatchWork (AAX) / MIDI / 48 kHz WAV</td>
+              </tr>
+              <tr>
+                <td class="px-5 py-3 font-bold text-white">VCV Rack 2 (Free &amp; Pro)</td>
+                <td class="px-5 py-3 text-studio-400 font-semibold">Native Rack Module</td>
+                <td class="px-5 py-3">Link Clock Sync</td>
+                <td class="px-5 py-3 font-mono text-slate-400">Rack SDK 2.6.6 plugin.dll (Poly V/Oct, Gate, CV)</td>
+              </tr>
+              <tr>
+                <td class="px-5 py-3 font-bold text-white">Rekordbox / Traktor / Mixxx / DMX</td>
+                <td class="px-5 py-3">DJCraft Stem Forge</td>
+                <td class="px-5 py-3 text-emerald-400 font-semibold">Native Import &amp; OSC</td>
+                <td class="px-5 py-3 font-mono text-slate-400">Rekordbox XML, Traktor NML, Mixxx OSC, DMX512</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- LIVE BRIDGE CALLOUT -->
   <section class="py-12 border-t border-white/10">
     <div class="max-w-6xl mx-auto px-6">
