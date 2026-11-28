@@ -987,7 +987,7 @@ impl eframe::App for ShowcaseApp {
                                 "CLI & MCP Reference",
                                 format!(
                                     "# CLI & MCP Reference — {id}\n\n\
-                                     Binary: {id}.exe (L2 CLI + MCP 2024-11-05 stdio server)\n\n\
+                                     Binary: {id}.exe (L2 CLI + MCP 2026-07-28 stdio server)\n\n\
                                      Common Commands:\n\
                                      - {id} status --json\n\
                                      - {id} seed\n\
