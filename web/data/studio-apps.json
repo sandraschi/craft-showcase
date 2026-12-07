@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T20:18:51+01:00",
+  "generated_at": "2026-12-07T11:09:13+01:00",
   "count": 2,
   "apps": [
     {
@@ -26,7 +26,7 @@
       "icon": "🎹",
       "badge": "14 Workbenches + CLAP",
       "replaces": "Serum, VCV Pro & Hardware Rigs",
-      "version": "v0.5.0",
+      "version": "v0.6.0",
       "github": "https://github.com/sandraschi/synthcraft",
       "installer": true,
       "desc": "Five decades of electronic instruments under one fast, local-first roof: patch a virtual 3U Eurorack modular wall, jam on a 64-step acid bassline sequencer and TR-808/909 drum machine, play a cathedral pipe organ, or sculpt futuristic textures with 6-op FM, granular clouds, a 16-band vocoder, and Neural DDSP acoustic modeling. Runs standalone, drops straight into REAPER or SoundCraft as a native CLAP 1.2.2 plugin, loads directly inside VCV Rack 2, and syncs live to DJCraft decks.",
