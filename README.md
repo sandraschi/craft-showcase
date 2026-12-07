@@ -5,7 +5,9 @@
 ![MCP stdio](https://img.shields.io/badge/MCP-stdio-purple)
 ![ArtCraft harness](https://img.shields.io/badge/ArtCraft-harness-green)
 
-**Interactive in-browser WebAssembly demo studio, client presentation portal, and economic calculator for the Sovereign Back-Office Suite.**
+**Interactive in-browser WebAssembly demo studio, client presentation portal, economic calculator, and engineering handbook for the Sovereign CraftApp Fleet.**
+
+> **CraftApp Making: An Illustrated Primer (28-Page A5 PDF + Reflowable EPUB 3)**: Download the [**EPUB 3 e-book**](web/downloads/craftapp-making-illustrated-primer.epub) (Apple Books, Kindle, Kobo, Calibre) or the [**Print-Ready A5 PDF**](web/downloads/craftapp-making-illustrated-primer.pdf) ([12 Markdown chapters & DesignCraft source](docs/primer/)). Concentrated field notes on pure-Rust `egui` apps, `crates.io`, Storytold ArtCraft harness, L1/L2/L3 command bus, MCP `2026-07-28`, and automated booklet publishing.
 
 ## Features
 
@@ -37,11 +39,14 @@
 .\start.ps1 -Build
 ```
 
-## Central Launcher
+## Rebuild the Illustrated Primer
 
-Launch anytime from `mcp-central-docs`:
-```cmd
-D:\Dev\repos\mcp-central-docs\starts\craft-showcase-start.bat
+```powershell
+# Rebuild both 28-page DesignCraft A5 PDF and EPUB 3 (requires Storytold DesignCraft on Windows)
+uv run python scripts/build_primer.py
+
+# Rebuild reflowable EPUB 3 only (cross-platform, zero external dependencies)
+uv run python scripts/build_primer.py --epub-only
 ```
 
 ## License
