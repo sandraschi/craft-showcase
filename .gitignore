@@ -3,3 +3,7 @@ crates/craft-showcase-wasm/dist/
 **/*.rs.bk
 .DS_Store
 Thumbs.db
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
