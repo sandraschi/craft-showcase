@@ -22,10 +22,7 @@ $webDir = Join-Path $repoRoot 'web'
 $logDir = Join-Path $repoRoot 'logs'
 New-Item -ItemType Directory -Force -Path $logDir | Out-Null
 
-$pythonExe = 'C:\Users\sandr\AppData\Roaming\uv\python\cpython-3.13.5-windows-x86_64-none\python.exe'
-if (-not (Test-Path -LiteralPath $pythonExe)) {
-    $pythonExe = (Get-Command python -ErrorAction Stop).Source
-}
+$pythonExe = (Get-Command python -ErrorAction Stop).Source
 
 $existing = Get-Service -Name $ServiceName -ErrorAction SilentlyContinue
 if ($existing) {
