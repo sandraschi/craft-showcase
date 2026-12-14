@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T11:09:13+01:00",
-  "count": 96,
+  "generated_at": "2026-12-14T20:53:19+01:00",
+  "count": 100,
   "apps": [
     {
       "id": ".devcraft",
@@ -13,9 +13,15 @@
       "replaces": null,
       "version": "",
       "github": "https://github.com/sandraschi/.devcraft",
+      "releases": "https://github.com/sandraschi/.devcraft/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": null,
+      "crate_count": 0,
+      "screenshot": null,
       "desc": "Local-first pure-Rust desktop and CLI app.",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "agtravelcraft",
@@ -28,7 +34,16 @@
       "replaces": null,
       "version": "v0.1.0-alpha.1",
       "github": "https://github.com/sandraschi/agtravelcraft",
+      "releases": "https://github.com/sandraschi/agtravelcraft/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": [
+        "agtravelcraft-app",
+        "agtravelcraft-core",
+        "agtravelcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Pure-Rust Diplomatic Courier prototype: Passport Office, Waystation Relay, Bounded Anti-Moltbook Council Room, Resonite/Overte Teahouse Stage, and Hostile-on-Return Vienna Customs.",
       "highlights": [
         "No Code Mobility: Pure typed data briefs only (defeating the 1990s Telescript/Aglets Malicious Host Problem).",
@@ -36,7 +51,8 @@
         "No Foreign Tool Calls: Council rooms enforce deliberate_text_only, fixed agendas, max_rounds <= 6, max_chars_per_turn <= 2000, and a BLAKE3 3-hit loop killer.",
         "Allowlisted Waystation Custody: Waystations verify passport signatures, TTLs, and hop_count < max_hops, then append cryptographic Transit Stamps.",
         "Hostile-on-Return Vienna Customs: Returning Tokyo council minutes are tagged remote_peer (tainted), scanned for prompt-injection payloads, and held for explicit human CLI/GUI ap..."
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "ahkcraft",
@@ -49,9 +65,19 @@
       "replaces": null,
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/ahkcraft",
+      "releases": "https://github.com/sandraschi/ahkcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "ahkcraft-app",
+        "ahkcraft-core",
+        "ahkcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Storytold-beta window over the AutoHotkey v2 library. Pure Rust (ahkcraft-core, ahkcraft-mcp, ahkcraft-app). Scaffold 0.1.0, 2026-12-06.",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "aicraft",
@@ -64,13 +90,25 @@
       "replaces": null,
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/aicraft",
+      "releases": "https://github.com/sandraschi/aicraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "aicraft-app",
+        "aicraft-core",
+        "aicraft-mcp",
+        "craft-ai-core",
+        "craft-ai-ui"
+      ],
+      "crate_count": 5,
+      "screenshot": null,
       "desc": "Local AI model router and token-cost dashboard for managing local LLMs and API usage in one place.",
       "highlights": [
         "Frontend Port: 11260",
         "Backend / MCP Port: 11261",
         "Registered in: mcp-central-docs/operations/WEBAPP_PORTS.md (adjacent to DevCraft 11258/11259)"
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "amazonshopcraft",
@@ -83,7 +121,16 @@
       "replaces": "Helium10, Sellerboard & ChannelEngine",
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/amazonshopcraft",
+      "releases": "https://github.com/sandraschi/amazonshopcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "amazonshopcraft-app",
+        "amazonshopcraft-core",
+        "amazonshopcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Local-first Amazon merchant cockpit with true integer-cent net-margin analytics, Buy Box repricer guardrails, FBA replenishment alerts, and VAT invoice tracking.",
       "highlights": [
         "SQLite WAL merchant store: Local persistence for SKUs, FBA fees, inventory levels, and repricing rules via rusqlite.",
@@ -91,7 +138,8 @@
         "Buy Box repricer: Evaluates competitor price floors and ceilings to compute target listing prices.",
         "FBA replenishment: Tracks stock velocity and reorder thresholds for inbound shipments.",
         "Three-layer interface: Exposes operations through a --json CLI, an MCP stdio server, an optional HTTP storefront server, and a native egui desktop cockpit."
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "appcraft",
@@ -104,7 +152,17 @@
       "replaces": null,
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/appcraft",
+      "releases": "https://github.com/sandraschi/appcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "appcraft-app",
+        "appcraft-core",
+        "appcraft-mcp",
+        "appcraft-templates"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
       "desc": "Code generator that scaffolds new local-first Rust desktop and web apps from structured domain blueprints.",
       "highlights": [
         "Stigmergic Coordination: Decentralized environment-mediated task routing (_stigmergy_ledger).",
@@ -113,7 +171,8 @@
         "crates/appcraft-core: Universal Command Bus (Command::dispatch).",
         "crates/appcraft-templates: Architecture starter stacks (Desktop egui, FastAPI React, Axum Webview).",
         "crates/appcraft-mcp: Hand-rolled line-delimited MCP stdio server + CLI (appcraft-cli)."
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "assetcraft",
@@ -126,7 +185,17 @@
       "replaces": "Snipe-IT & Oomnitza",
       "version": "v0.1.1",
       "github": "https://github.com/sandraschi/assetcraft",
+      "releases": "https://github.com/sandraschi/assetcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "assetcraft-app",
+        "assetcraft-core",
+        "assetcraft-mcp",
+        "assetcraft-store"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
       "desc": "IT asset registry calculating Austrian linear depreciation (AfA §7 EStG), Halbjahres-AfA, GWG write-offs, and printable QR asset inventory tags.",
       "highlights": [
         "Assets: tag, category, in-service date, cost (the AfA base), holder, location, serial, warranty, supplier, invoice reference, maintenance log.",
@@ -135,21 +204,37 @@
         "buchcraft link: afa 2026 --emit sends one asset.depreciation_due per asset to buchcraft (7000 or 7010 against the asset account). buchcraft turns them into drafts a human approv...",
         "Disposal: disposal-year AfA, book value, gain or loss; the asset becomes read-only.",
         "Licences: seats, assignments (refused when full unless forced), renewal dates, cost per used seat. Keys are never stored, only where they live; a pasted key is refused."
+      ],
+      "changelog": [
+        "assetcraft-app.exe: the desktop window.",
+        "assetcraft.exe: CLI and MCP server.",
+        "assetcraft-0.1.1-setup.exe: per-user installer.",
+        "assetcraft-v0.1.1.mcpb: MCP bundle.",
+        "The window menu is File, Edit, View, Window, and Help."
       ]
     },
     {
       "id": "auditcraft",
       "name": "AuditCraft",
       "repo": "auditcraft",
-      "suite": "diy",
-      "cat": "infra",
-      "icon": "🛠️",
-      "badge": "v0.1.0-alpha.1",
-      "replaces": null,
+      "suite": "backoffice",
+      "cat": "backoffice",
+      "icon": "🔍",
+      "badge": "Compliance",
+      "replaces": "Vanta & Drata",
       "version": "v0.1.0-alpha.1",
       "github": "https://github.com/sandraschi/auditcraft",
+      "releases": "https://github.com/sandraschi/auditcraft/releases/latest",
       "installer": false,
-      "desc": "Pure-Rust, local-first causal telemetry engine, real-time BLAKE3 loop detector, and multi-mode inspector for multi-agent fleets.",
+      "has_manual": false,
+      "crates": [
+        "auditcraft-app",
+        "auditcraft-core",
+        "auditcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
+      "desc": "Local-first compliance evidence collector and audit trail verifier for back-office Craft deployments.",
       "highlights": [
         "Causal Execution Waterfall ($O(N)$): Every event carries a time-sortable UUIDv7 (event_id), trace_id, and optional parent_event_id.",
         "Real-Time BLAKE3 Loop Detection: Every ingested call is fingerprinted over (source_agent, tool_name, payload_json). Repeating an identical call >= 3 times within a trace automat...",
@@ -157,7 +242,8 @@
         "FTS5 Full-Text Search: Instant lexical filtering across agent names, tools, payloads, and flag reasons.",
         "Local vs. Cloud Cost Separation: Keeps zero-cost local_gpu inference cleanly separated from cloud_api micro-dollar spend.",
         "Product Requirements: docs/PRD.md"
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "billcraft",
@@ -168,17 +254,34 @@
       "icon": "🧾",
       "badge": "ebInterface 6.1",
       "replaces": "Stripe Billing & Chargebee",
-      "version": "v0.1.0",
+      "version": "v0.2.0",
       "github": "https://github.com/sandraschi/billcraft",
+      "releases": "https://github.com/sandraschi/billcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "billcraft-app",
+        "billcraft-core",
+        "billcraft-mcp",
+        "billcraft-store"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
       "desc": "Austrian-compliant invoicing, recurring subscriptions, PDF/A-1b archiving, ebInterface 6.1 XML export, and SEPA Direct Debit (pain.008) batch generation.",
       "highlights": [
-        "Austrian ebInterface 6.1: Full compliance with Austrian federal e-invoicing standards (ebInterface:Invoice XML).",
-        "XRechnung 3.0.2: UBL invoice from stored seller and buyer parties (billcraft party, then billcraft export-xrechnung). The fixture is accepted by KoSIT Validator 1.6.3 with the c...",
-        "Peppol send: billcraft peppol-send <id> builds the SBDH and posts one AS4 message when BILLCRAFT_AP_CERT, BILLCRAFT_AP_KEY, and BILLCRAFT_SMP_URL are set. A receipt marks it acc...",
-        "ISO 20022 SEPA Direct Debit (pain.008.001.02): Automated direct debit batch XML generation with Austrian creditor identifiers.",
-        "Subscription Engine: Automated monthly and annual recurring invoice generation.",
-        "Event Bus Integration: Drains contract.signed from contractcraft and timesheet.approved from teamcraft; emits invoice.issued, invoice.paid, and invoice.overdue."
+        "Austrian invoice rules (§ 11 UStG): invoices start as drafts and get a running number only when issued (RE-2026-00001, yearly reset; credit notes in GS-2026-00001). Issuing chec...",
+        "Printable invoice: billcraft export-html <number> --out file.html (or Print in the window) writes an A4 page with all § 11 fields; print it to PDF from a browser. Drafts carry a...",
+        "Austrian ebInterface 6.1: Full compliance with Austrian federal e-invoicing standards (ebInterface:Invoice XML). Exports of issued invoices and Storno credit memos validate agai...",
+        "XRechnung 3.0.2: UBL invoice from stored seller and buyer parties (billcraft party, then billcraft export-xrechnung); a Storno exports as a UBL CreditNote (type 381) that refere...",
+        "Rules per country: your company (table seller) decides which national rules the issue checks use: Austrian UStG/UGB or, partly, German UStG/UStDV, never mixed. Cross-border VAT...",
+        "Which e-invoice format, and what Peppol is: plain-language guide in docs/E_INVOICING.md (Austrian ebInterface vs German XRechnung, the German 2027/2028 B2B dates, what BillCraft..."
+      ],
+      "changelog": [
+        "billcraft-app.exe: the desktop window.",
+        "billcraft.exe: CLI and MCP server.",
+        "billcraft-0.2.0-setup.exe: per-user installer (no admin rights).",
+        "billcraft-v0.2.0.mcpb: MCP bundle.",
+        "SHA256SUMS.txt: checksums. The exes are unsigned: Windows SmartScreen may ask, choose"
       ]
     },
     {
@@ -186,18 +289,34 @@
       "name": "BoardCraft",
       "repo": "boardcraft",
       "suite": "diy",
-      "cat": "infra",
-      "icon": "🛠️",
-      "badge": "v0.3.2",
-      "replaces": null,
-      "version": "v0.3.2",
+      "cat": "hardware",
+      "icon": "🔌",
+      "badge": "EDA & Circuit Sim",
+      "replaces": "KiCad Viewer & Falstad Circuit Sim",
+      "version": "v0.4.0",
       "github": "https://github.com/sandraschi/boardcraft",
+      "releases": "https://github.com/sandraschi/boardcraft/releases/latest",
       "installer": false,
-      "desc": "Simulate before you route - a pure-Rust ArtCraft workstation that orchestrates KiCad (headless CLI, fleet-aligned with kicad-mcp) and BetterSPICE (bspice) behind one gate pipeline and one MCP serve...",
+      "has_manual": true,
+      "crates": [
+        "boardcraft-app",
+        "boardcraft-core",
+        "boardcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": "./media/apps/boardcraft.png",
+      "desc": "Pure-Rust electronics board layout, schematic inspection, and live interactive circuit simulation workbench with dark/light GPU canvas, component inspection, and MakerCraft fabrication handoff.",
       "highlights": [
-        "crates/boardcraft-core - L1 manifest, gates, adapters, Command::dispatch, embedded help",
-        "crates/boardcraft-mcp - L2 CLI + MCP",
-        "crates/boardcraft-app - L3 egui (boardcraft-app)"
+        "Interactive real-time circuit simulation and board visualization rendered natively via egui/wgpu",
+        "Dark and light studio themes, net/component inspector, and deterministic schematic/board validation",
+        "3-crate pure-Rust core + CLI/MCP server for automated netlist checks and hardware documentation"
+      ],
+      "changelog": [
+        "docs(booklet): add DesignCraft A5 PDF + EPUB 3 Owner's Manual and vendored builder",
+        "assets and docs: demo-pcb-01 passes; screenshots retaken",
+        "fix(app): thin copper drew as dashes in the Board view",
+        "fix(fixture): the 8 DRC errors and 16 warnings of the microwave demo board",
+        "fix(core): fabrication pack must carry the board outline; bare boards need no BOM"
       ]
     },
     {
@@ -209,9 +328,18 @@
       "icon": "📖",
       "badge": "Calibre",
       "replaces": null,
-      "version": "",
+      "version": "v0.5.0",
       "github": "https://github.com/sandraschi/bookcraft",
+      "releases": "https://github.com/sandraschi/bookcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "bookcraft-app",
+        "bookcraft-core",
+        "bookcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Fast Calibre e-book library manager in pure Rust: search, inspect, edit metadata, convert, and import books.",
       "highlights": [
         "Writes go through Calibre's own rules. Reads open metadata.db read-only. Every",
@@ -220,7 +348,8 @@
         "Removed books are recoverable. remove-book moves the book directory to the trash",
         "Confinement is enforced when you ask for it. Pass --root DIR (or BOOKCRAFT_ROOT) and",
         "No secrets, no network. Readly ingest takes a saved HTML page; the live browser path"
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "bridgeclubcraft",
@@ -233,9 +362,19 @@
       "replaces": null,
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/bridgeclubcraft",
+      "releases": "https://github.com/sandraschi/bridgeclubcraft/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": [
+        "bridgeclubcraft-app",
+        "bridgeclubcraft-core",
+        "bridgeclubcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": "./media/apps/bridgeclubcraft.png",
       "desc": "Demo club table for Chicago bridge. A seeded 52-card deal, undoubled scoring, and this vulnerability schedule:",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "buchcraft",
@@ -248,9 +387,26 @@
       "replaces": "BMD NTCS, RZL, DATEV & sevDesk",
       "version": "v0.2.1",
       "github": "https://github.com/sandraschi/buchcraft",
+      "releases": "https://github.com/sandraschi/buchcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "buchcraft-app",
+        "buchcraft-core",
+        "buchcraft-mcp",
+        "buchcraft-store"
+      ],
+      "crate_count": 4,
+      "screenshot": "./media/apps/buchcraft.png",
       "desc": "Austrian double-entry bookkeeping with EKR chart, integer-cent balanced entries, immutable SQLite triggers with linked Storno, VAT keys (U20/U10/V20/IGE20), Saldenliste, and U30 Kennzahlen pre-fill.",
-      "highlights": []
+      "highlights": null,
+      "changelog": [
+        "buchcraft-app.exe: the desktop window.",
+        "buchcraft.exe: CLI and MCP server.",
+        "buchcraft-0.2.1-setup.exe: per-user installer.",
+        "buchcraft-v0.2.1.mcpb: MCP bundle.",
+        "The window menu is File, Edit, View, Window, and Help. --smoke checks the menu."
+      ]
     },
     {
       "id": "celcraft",
@@ -259,19 +415,38 @@
       "suite": "diy",
       "cat": "creative",
       "icon": "🎨",
-      "badge": "2D Animation",
-      "replaces": null,
-      "version": "v2.5.0",
+      "badge": "2D Animation Studio",
+      "replaces": "OpenToonz, Toon Boom & TVPaint",
+      "version": "v2.6.0",
       "github": "https://github.com/sandraschi/celcraft",
+      "releases": "https://github.com/sandraschi/celcraft/releases/latest",
       "installer": true,
-      "desc": "Classic hand-drawn 2D animation and ink-and-paint studio in pure Rust — a modern OpenToonz replacement.",
+      "has_manual": true,
+      "crates": [
+        "cel-audio",
+        "cel-core",
+        "cel-cutout",
+        "cel-dsp",
+        "cel-ink",
+        "cel-mcp",
+        "cel-render",
+        "cel-tlv",
+        "cel-ui"
+      ],
+      "crate_count": 9,
+      "screenshot": "./media/apps/celcraft.png",
+      "desc": "9-crate pure-Rust hand-drawn 2D animation, X-Sheet exposure table, multiplane camera, and ink-and-paint studio with vector/raster layers, phoneme lip-sync, and A5 PDF + EPUB 3 Owner's Manual.",
       "highlights": [
-        "Separation of Concerns: Headless core engine with functional, immutable frame states decoupled from the immediate-mode UI (egui).",
-        "Dual-Channel Indexed Raster Canvas (.tlv paradigm): 32-bit packed word separating ink stroke contours from flood-filled paint areas, backed by dynamic palette Lookup Tables (LUTs).",
-        "Native Agent and Automation Readiness: Built around command patterns and FastMCP / JSON-RPC stdio interfaces for programmatic control, batch processing, and autonomous pipeline...",
-        "Pure Safe Rust: #![forbid(unsafe_code)] with zero-panic clippy walls.",
-        "Tier 7 (Audio & Master Delivery): DONE in 1.5.0. CPAL playback, WAV waveform cache, WAV-to-X-sheet lip-sync, OpenEXR write, ProRes 4444 streaming, BLAKE3 CAS.",
-        "Tier 8.1-8.5: DONE in 1.6.0. File dialog and recent projects, preview rebuild, compact RLE, paint-channel fill, background plate, X-sheet character cel, one default shot."
+        "Classic 2D animation workflow: X-Sheet spreadsheet, onion-skinning, multiplane 3D camera, and post-FX",
+        "Ink-and-paint color styling, LPC phoneme mouth exposure lip-sync, and Kanban/Asset Depot studio tabs",
+        "9-crate pure-Rust engine with zero Electron bloat and full A5 PDF + EPUB 3 Owner's Manual"
+      ],
+      "changelog": [
+        "feat(cel-core): Plan 01 clean-room .tpl palette reader, .tnz v2 scene parser, and CI gate fixes",
+        "docs(booklet): add DesignCraft A5 PDF + EPUB 3 Owner's Manual and vendored builder",
+        "feat(xtask,oracle): Plan 00 clean-room black-box Tahoma2D oracle harness and ignored oracle tests",
+        "feat(demos): the girl walks the meadow, the alley cat is a walking tabby",
+        "fix(cel-ui): Plan 08 Step 1 layout wrapping, chat header row, UI scale persistence, Ctrl+wheel routing, drawing-view bg toggle, and 9-skin contrast"
       ]
     },
     {
@@ -285,9 +460,22 @@
       "replaces": null,
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/chronocraft",
+      "releases": "https://github.com/sandraschi/chronocraft/releases/latest",
       "installer": true,
-      "desc": "Pure-Rust System-Dynamics and Monte Carlo Scenario Simulator: stocks-and-flows models with feedback loops, RK4 integration, 10k-run percentile bands, and baseline-versus-variant scenario compare (L...",
-      "highlights": []
+      "has_manual": false,
+      "crates": [
+        "chronocraft-app",
+        "chronocraft-core",
+        "chronocraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
+      "desc": "Pure-Rust System-Dynamics and Monte Carlo Scenario Simulator: stocks-and-flows models with feedback loops, RK4 integration, 10k-run percentile bands, and baseline-versus-variant scenario compare (L1 chronocraft-core +...",
+      "highlights": null,
+      "changelog": [
+        "6 integrated workbenches: Canvas Studio, Sliders & Parameters, Fan-Chart Viewer, Runs & Scenarios, Assistant Chat, and 6-Tab Help.",
+        "RK4 stocks-and-flows solver, seeded Monte Carlo p10/p50/p90 bands, scenario compare, and sensitivity sweep with bundled SQLite persistence (%LOCALAPPDATA%\\chronocraft\\chronocraft.db) and..."
+      ]
     },
     {
       "id": "codercraft",
@@ -300,7 +488,17 @@
       "replaces": null,
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/codercraft",
+      "releases": "https://github.com/sandraschi/codercraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "codercraft-agent",
+        "codercraft-app",
+        "codercraft-core",
+        "codercraft-mcp"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
       "desc": "Fast, native Rust coding IDE with built-in AI agent tools — ~35 MB RAM with zero Electron overhead.",
       "highlights": [
         "📋 Plan Mode: Non-destructive codebase analysis, instruction discovery (AGENTS.md, CLAUDE.md, .cursorrules), and phased architectural roadmaps.",
@@ -309,7 +507,38 @@
         "Provisions up to 4 native displays:",
         "Display 1 (Primary): Code Editor & Central Agentic Chat.",
         "Display 2 (Terminal): Interactive PowerShell/Bash sandbox & streaming linter."
-      ]
+      ],
+      "changelog": null
+    },
+    {
+      "id": "commscraft",
+      "name": "commscraft",
+      "repo": "commscraft",
+      "suite": "diy",
+      "cat": "infra",
+      "icon": "💬",
+      "badge": "Unified Comms",
+      "replaces": "Beeper, Franz & Fragmented Chat Bots",
+      "version": "v0.10.0",
+      "github": "https://github.com/sandraschi/commscraft",
+      "releases": "https://github.com/sandraschi/commscraft/releases/latest",
+      "installer": false,
+      "has_manual": false,
+      "crates": [
+        "commscraft-app",
+        "commscraft-core",
+        "commscraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
+      "desc": "Pure-Rust unified non-email communications cockpit and MCP server covering Discord, Slack, Matrix, Bluesky, Mastodon, Teams, WhatsApp, and Signal with SQLite FTS5 search, contacts, templates, and webhook ingest.",
+      "highlights": [
+        "Multi-adapter cockpit (Discord, Slack Socket Mode, Matrix, Bluesky, Mastodon, Teams/WhatsApp/Signal bridges) in one local SQLite store",
+        "FTS5 full-text message search, contact book, reusable message templates, rule engine, and cross-adapter broadcast",
+        "Snapshot import/export, webhook ingest, outbox retry, and legacy discord-mcp/comms-mcp SQLite migrator",
+        "Local-first AI chat dock (Ctrl+J) with confirm cards, 113+ tests, and Windows/Linux/macOS CI"
+      ],
+      "changelog": null
     },
     {
       "id": "containercraft",
@@ -322,9 +551,15 @@
       "replaces": null,
       "version": "",
       "github": "https://github.com/sandraschi/containercraft",
+      "releases": "https://github.com/sandraschi/containercraft/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": null,
+      "crate_count": 0,
+      "screenshot": null,
       "desc": "This repo is archived read-only under CRAFT_CONSOLIDATION_PLAN_2026-11 (decision D7).",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "contractcraft",
@@ -337,7 +572,17 @@
       "replaces": "Ironclad & DocuSign CLM",
       "version": "v0.2.0",
       "github": "https://github.com/sandraschi/contractcraft",
+      "releases": "https://github.com/sandraschi/contractcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "contractcraft-app",
+        "contractcraft-core",
+        "contractcraft-mcp",
+        "contractcraft-store"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
       "desc": "Contract lifecycle pipeline with cryptographic Ed25519 tamper-evident seals, automated clause risk scanning, and Austrian Kündigungsfrist notice calculators.",
       "highlights": [
         "Templates with declared variables ({{kunde}}, required/default). Placeholders and declarations must match; filling refuses typos, missing required values and leftover placeholde...",
@@ -346,6 +591,13 @@
         "Redline: line diff between versions plus the risk delta (\"this edit adds unlimited liability\").",
         "Risk scan: deterministic DE + EN rules in TOML: unlimited liability, Schad- und Klagloshaltung / indemnity, automatic renewal, venue or governing law outside Austria, personal d...",
         "Seal: SHA-256 of the exact text plus an Ed25519 signature over (number, version, hash, time). Executing a contract requires a seal of the current version. verify checks the stor..."
+      ],
+      "changelog": [
+        "contractcraft-app.exe: the desktop window.",
+        "contractcraft.exe: CLI and MCP server.",
+        "contractcraft-0.2.0-setup.exe: per-user installer.",
+        "contractcraft-v0.2.0.mcpb: MCP bundle.",
+        "A candidate.hired event from hirecraft opens one contract draft."
       ]
     },
     {
@@ -359,9 +611,19 @@
       "replaces": null,
       "version": "v0.14.0",
       "github": "https://github.com/sandraschi/craft-launcher",
+      "releases": "https://github.com/sandraschi/craft-launcher/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": [
+        "core",
+        "native",
+        "ui-egui"
+      ],
+      "crate_count": 3,
+      "screenshot": "./media/apps/craft-deck.png",
       "desc": "Desktop launcher to install, update, and open all Craft apps from one place.",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "craftcraft",
@@ -372,11 +634,21 @@
       "icon": "🦉",
       "badge": "Catalog",
       "replaces": null,
-      "version": "",
+      "version": "v0.3.0",
       "github": "https://github.com/sandraschi/craftcraft",
+      "releases": "https://github.com/sandraschi/craftcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "craftcraft-app",
+        "craftcraft-core",
+        "craftcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Registry and tracker monitoring all local Craft apps alongside upstream ArtCraft releases.",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "crochetcraft",
@@ -389,9 +661,19 @@
       "replaces": null,
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/crochetcraft",
+      "releases": "https://github.com/sandraschi/crochetcraft/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": [
+        "crochetcraft-app",
+        "crochetcraft-core",
+        "crochetcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": "./media/apps/crochetcraft.png",
       "desc": "Gauge, a US/UK stitch-name table, a row counter, and one scarf in US terms.",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "culturecraft",
@@ -404,9 +686,25 @@
       "replaces": null,
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/culturecraft",
+      "releases": "https://github.com/sandraschi/culturecraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "culturecraft-app",
+        "culturecraft-core",
+        "culturecraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Personal museum, opera, exhibition, and reading grand ledger for Vienna (L1 culturecraft-core + L2 culturecraft-mcp + L3 culturecraft-app).",
-      "highlights": []
+      "highlights": null,
+      "changelog": [
+        "3-tier Pure-Rust workspace: SQLite ledger, CLI + MCP 2026-07-28 stdio server (20 tools, automation roots enforced), native eframe/egui studio.",
+        "6 workbenches: Visit Timeline, Collection Browser, Exhibition Checklists, Daily Quiz, Notes & Import, Assistant & Help (7-tab docs incl. Skills).",
+        "9 seeded venues (KHM, Albertina, Belvedere, Musikverein, Konzerthaus, Stadthalle, State Opera, Volksoper, Theater an der Wien); ensure-venues backfills older databases.",
+        "Fresh databases ship with 3 clearly-marked sample visits (badge + Clear sample data button, clear-samples); quizzes derive from the catalog, not from anyone's diary.",
+        "Local-first agentic chat: Ollama transport with resident-first model resolution, skill-based personalities (Curator, Quiz Master, Critic, Custom), tool-calling loop, persisted history, tr..."
+      ]
     },
     {
       "id": "databasecraft",
@@ -415,46 +713,75 @@
       "suite": "diy",
       "cat": "infra",
       "icon": "🗄️",
-      "badge": "Port 14113",
-      "replaces": null,
-      "version": "",
+      "badge": "Schema & SQL Studio",
+      "replaces": "DataGrip, TablePlus & DBeaver",
+      "version": "v0.8.0",
       "github": "https://github.com/sandraschi/databasecraft",
+      "releases": "https://github.com/sandraschi/databasecraft/releases/latest",
       "installer": true,
-      "desc": "Pure-Rust relational database and schema studio for managing structured app data locally.",
+      "has_manual": true,
+      "crates": [
+        "databasecraft-app",
+        "databasecraft-core",
+        "databasecraft-mcp",
+        "databasecraft-store"
+      ],
+      "crate_count": 4,
+      "screenshot": "./media/apps/databasecraft.png",
+      "desc": "Pure-Rust relational database and visual schema studio with interactive ER canvas, SQLite/PostgreSQL inspection, Datasette export, 11 studio skins, and local Ollama Q&A chat dock.",
       "highlights": [
-        "Nested Subqueries Without Row Duplication: View Parent Entities, nested Invoices, and nested Line Items in a single continuous visual spreadsheet.",
-        "1-Click Relation Sprouting: Discover forward ($N:1$) and reverse ($1:N$) foreign keys and sprout them into child tables with one click.",
-        "Contextual Inline Rollups: Real-time atomic metrics (SUM, COUNT, AVG) calculated directly within parent headers.",
-        "24/7 Executive Cockpit: Ultra-lightweight (sub-30MB RAM), zero-panic Rust engine running continuously on a CFO's second monitor.",
-        "Cross-Craft Dynamic Publishing: Stream verified hierarchical data directly into DesignCraft catalogs, DeckCraft board slides, and WordCraft contracts.",
-        "Pure-Rust & Zero-Panic Policy: Workspace-wide #![deny(clippy::unwrap_used)]. Every error is a strongly typed Result<T, DatabaseCraftError>."
+        "Interactive schema canvas, table browser, query runner, and Datasette export across SQLite and PostgreSQL",
+        "Dashboard home tab, 11 craft-biz-ui skins, Ctrl+J local-LLM chat dock, and embedded MCP skill resources",
+        "82 passing tests, native Windows NSIS installer, and headless CLI/MCP smoke verification"
+      ],
+      "changelog": [
+        "File menu items \"New In-Memory Database\", \"Open SQLite Database...\", \"Open Recent\" and \"Save Perspective Snapshot\" only set a status message. They now work; the recent list no longer show...",
+        "Record insert/update/delete, synthetic data, document ingest and backup spliced values into SQL text; all now use bound parameters.",
+        "salvage_to turned every BLOB into 0x... hex text in the rescued database; it now copies native values.",
+        "Synthetic data generation reported inserted: true even when every insert failed; it now reports inserted_rows and insert_errors.",
+        "Keyword NLQ always reported 92% confidence; it now reports a rough match strength and is labelled as the keyword engine."
       ]
     },
     {
       "id": "dealcraft",
-      "name": "dealcraft",
+      "name": "DealCraft",
       "repo": "dealcraft",
       "suite": "backoffice",
       "cat": "backoffice",
-      "icon": "🏢",
-      "badge": "Back-Office",
-      "replaces": "Cloud SaaS",
+      "icon": "🤝",
+      "badge": "Local CRM",
+      "replaces": "HubSpot CRM & Pipedrive",
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/dealcraft",
-      "installer": false,
-      "desc": "Sales CRM for a small team (2-10 people): leads, organizations, contact people, deal",
+      "releases": "https://github.com/sandraschi/dealcraft/releases/latest",
+      "installer": true,
+      "has_manual": false,
+      "crates": [
+        "dealcraft-app",
+        "dealcraft-core",
+        "dealcraft-mcp",
+        "dealcraft-store"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
+      "desc": "Local-first B2B sales pipeline and deal CRM with Kanban stages, contact hygiene, GDPR erasure, annual contract value rollups, and native embedding inside SMBCraft.",
       "highlights": [
-        "Leads: capture, qualify, disqualify with a reason, convert into organization + contact",
-        "Organizations and contact people: business data only, unique domain and e-mail, a contact",
-        "Deals: several pipelines with ordered stages and a win probability each; value in cents",
-        "Board: open deals per stage with EUR total and weighted value. Other currencies are shown",
-        "Activities: call, meeting, task, e-mail, note; due date and time; overdue / today / week",
-        "Owners: every lead, deal and activity has a salesperson; new leads without an owner go"
+        "Visual deal pipeline with weighted forecast, stage conversion tracking, and activity timelines",
+        "Exact-match GDPR personal-data erasure across contacts, notes, and linked deal records",
+        "Publishes contract.requested events with annual value directly to ContractCraft and BillCraft",
+        "Embeds natively inside SMBCraft or runs standalone with CLI + MCP stdio interface"
+      ],
+      "changelog": [
+        "Window dealcraft-app: pipeline board, my work, lists with detail panels, activities, settings;",
+        "Leads (round robin, qualify, disqualify, convert), organizations, contact people, pipelines,",
+        "GDPR export and erase.",
+        "Quotes with Austrian VAT, discount, validity, revisions and a Typst PDF.",
+        "Mail logging from .eml files, folders and maildirs; .eml drafts (dealcraft never sends)."
       ]
     },
     {
       "id": "democraft-mcp",
-      "name": "democraft-mcp",
+      "name": "craftapp-demobench-mcp",
       "repo": "democraft-mcp",
       "suite": "diy",
       "cat": "infra",
@@ -462,8 +789,13 @@
       "badge": "Runner",
       "replaces": null,
       "version": "",
-      "github": "https://github.com/sandraschi/democraft-mcp",
+      "github": "https://github.com/sandraschi/craftapp-demobench-mcp",
+      "releases": "https://github.com/sandraschi/craftapp-demobench-mcp/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": null,
+      "crate_count": 0,
+      "screenshot": "./media/apps/democraft-mcp.png",
       "desc": "Automated demo runner and screenshot harness for testing ArtCraft applications.",
       "highlights": [
         "Watch a cut happen: FilmCraft imports two clips, builds a 24 fps sequence, applies a",
@@ -472,6 +804,13 @@
         "Compare models honestly: the pelican-on-a-bicycle benchmark, same prompt through",
         "Change a dimension, watch it rebuild: SolidCraft rebuilds a parametric bracket in three",
         "Measure, don't assert: the VectorCraft cleanup pass reports anchors before and after and a"
+      ],
+      "changelog": [
+        "Craft Anything joins the family (storytold/craft-anything, alternative to REA morluto/rea).",
+        "Headless reconstruction pipeline (Study -> Build -> Check -> Ready).",
+        "Clean-room mode enforcement (visual tokens, DOM hierarchy, and typography without inspecting proprietary source code).",
+        "Total app count: 15 Craft apps (13 Storytold ArtCraft core + 2 community: SolidCraft, Craft Anything).",
+        "SolidCraft (Tangency Labs, parametric 3D CAD): parametric-bracket (three timeline-rebuilt variants, STEP/STL/mass) and enclosure-fit (sensor box parametric fitting to custom boards)."
       ]
     },
     {
@@ -485,7 +824,17 @@
       "replaces": "Zendesk Suite Enterprise",
       "version": "v0.2.0",
       "github": "https://github.com/sandraschi/deskcraft",
+      "releases": "https://github.com/sandraschi/deskcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "deskcraft-app",
+        "deskcraft-core",
+        "deskcraft-mcp",
+        "deskcraft-store"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
       "desc": "Customer support desk with offline .eml Maildir archiving, SQLite FTS5 instant search, SLA breach timers, and negative sentiment alerts.",
       "highlights": [
         "Ingest .eml files or a maildir (cur/, new/), offline. MIME, quoted-printable, base64 and RFC 2047 headers are decoded by mail-parser. Re-ingesting the same folder is a no-op (Me...",
@@ -494,6 +843,13 @@
         "SLA in business hours (Mon-Fri 08:00-17:00, Austrian public holidays excluded): first response and resolution per priority, states met / ok / at_risk / breached with due times.",
         "Replies: .eml drafts with correct In-Reply-To / References, UTF-8 subject encoding, signature; macros fill {{first_name}}, {{ticket}}, {{subject}} and can set a status and tags.",
         "Escalation: ticket.escalated to taskcraft (becomes an issue there), once per ticket."
+      ],
+      "changelog": [
+        "deskcraft-app.exe: the desktop window.",
+        "deskcraft.exe: CLI and MCP server.",
+        "deskcraft-0.2.0-setup.exe: per-user installer.",
+        "deskcraft-v0.2.0.mcpb: MCP bundle.",
+        "Desktop window on the shared suite frame: ticket table, SLA clocks, reply drafts, and escalation to taskcraft."
       ]
     },
     {
@@ -504,12 +860,33 @@
       "cat": "infra",
       "icon": "🛠️",
       "badge": "Fleet Cockpit",
-      "replaces": null,
-      "version": "v0.5.0",
+      "replaces": "Backstage & Custom Dev Portals",
+      "version": "v0.8.1",
       "github": "https://github.com/sandraschi/devcraft",
+      "releases": "https://github.com/sandraschi/devcraft/releases/latest",
       "installer": true,
-      "desc": "Local developer cockpit for managing repos, builds, and AI coding sessions across IDEs.",
-      "highlights": []
+      "has_manual": true,
+      "crates": [
+        "devcraft-app",
+        "devcraft-core",
+        "devcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": "./media/apps/devcraft.png",
+      "desc": "Central developer cockpit for the entire Craft & MCP fleet: live repo health board, dependency graphs, agent claim coordination, Git/CI failure triage, port audits, sandboxed runs, and 55+ MCP tools.",
+      "highlights": [
+        "Real-time fleet dashboard tracking git status, dirty trees, CI failures, port bindings, and repo freshness across 200+ repos",
+        "Interactive dependency & architecture graphs, build/smoke runners, and NSSM service restart orchestration",
+        "Multi-agent coordination board with repo claims, stale-claim release, worktree checkpoints, and TODO queue",
+        "55+ MCP tools powering automated fleet audits, telemetry, log queries, and cross-repo workflows"
+      ],
+      "changelog": [
+        "Software renderer fallback (2026-12-14): the window now picks its graphics adapter itself and falls back to a software rasterizer (Windows WARP) when the machine has no usable GPU, instea...",
+        "Agent usage block on Today (2026-12-14): the Claude week, OpenCode this week and Antigravity this week cards now sit in one foldable block called Agent usage; the fold state is saved like...",
+        "Status line (2026-12-14): the bottom status bar shows what needs attention (checkouts, dirty, unpushed, CI red, Claude week pace, digest time, auto interval) instead of the long root path...",
+        "Skins and languages in the View menu (2026-12-14): View > Interface Theme lists all 11 skins and View > Language lists the real locales plus Auto (system). The separate top-level Language...",
+        "Linux Today goldens refreshed for the new Today layout."
+      ]
     },
     {
       "id": "diagramcraft",
@@ -522,9 +899,22 @@
       "replaces": null,
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/diagramcraft",
+      "releases": "https://github.com/sandraschi/diagramcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "diagramcraft-app",
+        "diagramcraft-core",
+        "diagramcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Pure-Rust Offline Diagram Studio with 21 Kinds, 9 Layouts, and SVG/PNG Export (L1 diagramcraft-core + L2 diagramcraft-mcp + L3 diagramcraft-app).",
-      "highlights": []
+      "highlights": null,
+      "changelog": [
+        "6 integrated workbenches: Canvas Studio, Auto-Layout Lab, Preview & Export, Presets Gallery, Assistant & Chat, and Help & Reference.",
+        "Bundled SQLite persistence (%LOCALAPPDATA%\\diagramcraft\\diagramcraft.db) and 14 MCP 2026-07-28 stdio tools."
+      ]
     },
     {
       "id": "digitalshopcraft",
@@ -537,7 +927,16 @@
       "replaces": "Gumroad, Lemon Squeezy & Paddle",
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/digitalshopcraft",
+      "releases": "https://github.com/sandraschi/digitalshopcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "digitalshopcraft-app",
+        "digitalshopcraft-core",
+        "digitalshopcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Local-first digital goods storefront with EU VAT OSS country rates, instant DSC license key issuance, download-limit tokens, and Domino Bus VAT booking.",
       "highlights": [
         "Digital catalog (SQLite WAL): Manages downloadable products, versions, pricing, and customer orders locally.",
@@ -545,7 +944,8 @@
         "License key issuance: Generates, binds, and tracks software license keys per order.",
         "Download token management: Issues time-limited or count-limited download tokens for digital delivery.",
         "Three-layer interface: Exposes operations through a --json CLI, an MCP stdio server, a digital storefront HTTP server, and a native egui workstation."
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "djcraft",
@@ -556,11 +956,37 @@
       "icon": "🎧",
       "badge": "4-Deck Booth + 9 Skins",
       "replaces": "Rekordbox, Serato & Traktor",
-      "version": "v0.4.0",
+      "version": "v0.5.0",
       "github": "https://github.com/sandraschi/djcraft",
+      "releases": "https://github.com/sandraschi/djcraft/releases/latest",
       "installer": true,
-      "desc": "A complete 4-deck live DJ performance booth built in pure Rust for rock-solid, zero-glitches sets. Mix tracks with real-time stem isolation (mute vocals, drums, or bass on the fly), match musical keys with harmonic mixing, drive club DMX512 lighting and live deck video FX, import existing Rekordbox or Traktor libraries, map any USB MIDI controller, and switch between 9 bespoke GPU-rendered studio skins including Star Trek LCARS, Baroque Velvet & Gold, and Synthwave Outrun.",
-      "highlights": []
+      "has_manual": true,
+      "crates": [
+        "djcraft-app",
+        "djcraft-audio",
+        "djcraft-core",
+        "djcraft-mcp",
+        "djcraft-stems",
+        "djcraft-wasm"
+      ],
+      "crate_count": 6,
+      "screenshot": "./media/apps/djcraft.png",
+      "desc": "A complete 4-deck live DJ performance booth built in pure Rust for rock-solid, zero-glitch sets. Mix tracks with real-time stem isolation, Camelot harmonic mixing, club DMX512 lighting, live deck video FX, Rekordbox/Traktor library import, USB MIDI controller mapping, and 9 bespoke GPU-rendered skins including Star Trek LCARS and Baroque Gold.",
+      "highlights": [
+        "4 independent decks with real-time 4-stem separation (vocals, drums, bass, other) and beat-synced looping",
+        "Camelot Wheel harmonic transition planner, BPM/key analyzer, crate management, and ID3 batch tagging",
+        "Live hardware integration: USB MIDI controllers with LED feedback, DVS timecode probe, Ableton Link, and DMX512 lighting",
+        "9 GPU-rendered studio skins (LCARS, Baroque Velvet & Gold, Synthwave Outrun, Daylight) plus live deck video FX",
+        "45+ MCP tools for agentic set planning, crate queries, stem separation, and live mixer/deck dispatch",
+        "Zero cloud accounts, zero subscriptions — native Windows WASAPI low-latency audio engine"
+      ],
+      "changelog": [
+        "style: cargo fmt for midi.rs and stems ops.rs",
+        "chore(booklet): vendor self-contained booklet/EPUB generator and refresh clean PDF",
+        "docs(booklet): add parallel EPUB 3 Owner's Manual and prominent README links",
+        "docs(booklet): add 18-page A5 DesignCraft Owner's Manual with inline UI screenshots",
+        "fix(start): make PowerShell 5.1 find its own modules again"
+      ]
     },
     {
       "id": "doccraft",
@@ -573,28 +999,46 @@
       "replaces": null,
       "version": "",
       "github": "https://github.com/sandraschi/doccraft",
+      "releases": "https://github.com/sandraschi/doccraft/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": null,
+      "crate_count": 0,
+      "screenshot": null,
       "desc": "This repo is archived read-only under CRAFT_CONSOLIDATION_PLAN_2026-11 (decision D7).",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "dshcraft",
       "name": "DSHCraft",
       "repo": "dshcraft",
       "suite": "diy",
-      "cat": "infra",
-      "icon": "🛠️",
-      "badge": "DIY Craft",
+      "cat": "ai",
+      "icon": "🤖",
+      "badge": "ACP Agent Hub",
       "replaces": null,
-      "version": "",
+      "version": "v0.1.0",
       "github": "https://github.com/sandraschi/dshcraft",
+      "releases": "https://github.com/sandraschi/dshcraft/releases/latest",
       "installer": false,
-      "desc": "A native Rust egui cockpit for running DeepSeek Harness agents against the ArtCraft suite: one window showing suite state, live preview reads, background jobs (Phase 3), the DSH profiles underneath...",
+      "has_manual": false,
+      "crates": [
+        "dshcraft-acp",
+        "dshcraft-app",
+        "dshcraft-core",
+        "dshcraft-mcp",
+        "dshcraft-store"
+      ],
+      "crate_count": 5,
+      "screenshot": null,
+      "desc": "Agent-agnostic pure-Rust ACP desktop host connecting Claude, OpenCode, Antigravity, Cursor, Gemini, and Codex over one protocol.",
       "highlights": [
         "App: Settings > Agent keys, paste, Save to credential store (Remove deletes it).",
         "CLI: Get-Clipboard | dshcraft-mcp key-set deepseek, then dshcraft-mcp key-status",
         "MCP: key_status only. Keys can never be set or read over MCP."
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "filecraft",
@@ -607,9 +1051,15 @@
       "replaces": null,
       "version": "",
       "github": "https://github.com/sandraschi/filecraft",
+      "releases": "https://github.com/sandraschi/filecraft/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": null,
+      "crate_count": 0,
+      "screenshot": null,
       "desc": "This repo is archived read-only under CRAFT_CONSOLIDATION_PLAN_2026-11 (decision D7).",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "formcraft",
@@ -622,12 +1072,30 @@
       "replaces": "Typeform & Delighted",
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/formcraft",
+      "releases": "https://github.com/sandraschi/formcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "formcraft-app",
+        "formcraft-core",
+        "formcraft-mcp",
+        "formcraft-store"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
       "desc": "Local-first survey intake engine with automated Net Promoter Score (NPS) rollups and real-time detractor event routing directly into Customer Success.",
       "highlights": [
         "L1 formcraft-core & formcraft-store: Form JSON schema validation, SQLite WAL response persistence, DE/EN sentiment estimation, and detractor routing to gaincraft.",
         "L2 formcraft-mcp: Unified CLI (formcraft define, formcraft nps) and stdio JSON-RPC MCP server.",
-        "L3 formcraft-app: Native eframe/egui 0.37 desktop workstation."
+        "L3 formcraft-app: Native eframe/egui 0.37 desktop workstation.",
+        "Product Requirements Document (PRD) — plain-language overview (Part 1) and engineering specification (Part 2)."
+      ],
+      "changelog": [
+        "formcraft-app.exe: the desktop window.",
+        "formcraft.exe: CLI and MCP server.",
+        "formcraft-0.1.0-setup.exe: per-user installer.",
+        "formcraft-v0.1.0.mcpb: MCP bundle.",
+        "formcraft serve listens on 127.0.0.1:14133 and stores responses. The stored address is truncated. A filled honeypot field is discarded."
       ]
     },
     {
@@ -641,7 +1109,17 @@
       "replaces": "Gainsight CS & ChurnZero",
       "version": "v0.3.1",
       "github": "https://github.com/sandraschi/gaincraft",
+      "releases": "https://github.com/sandraschi/gaincraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "gaincraft-app",
+        "gaincraft-core",
+        "gaincraft-mcp",
+        "gaincraft-store"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
       "desc": "Customer success cockpit evaluating account health bands (Green / Yellow / Red), tracking NPS sentiment decay, and managing triage Call-to-Actions.",
       "highlights": [
         "Accounts with key, domain (links mail signals), owner, ARR, seats, contract number, term end, notice date. Found by key, domain or name.",
@@ -650,6 +1128,13 @@
         "Health score, deterministic and shown with its parts:",
         "adoption: average active users over 30 days / seats (or / best day in 90 days without seats), capped at 1",
         "recency: halves every 14 days without activity"
+      ],
+      "changelog": [
+        "gaincraft-app.exe: the desktop window.",
+        "gaincraft.exe: CLI and MCP server (gaincraft mcp --allow-path <dir>).",
+        "gaincraft-0.3.1-setup.exe: per-user installer for both (no admin rights). Customer data stays in %LOCALAPPDATA%\\gaincraft.",
+        "gaincraft-v0.3.1.mcpb: MCP bundle.",
+        "gain_usage_pull reads aggregate usage from a SQLite product database. The connection is read-only. Per-person columns are refused."
       ]
     },
     {
@@ -659,19 +1144,55 @@
       "suite": "diy",
       "cat": "creative",
       "icon": "🎮",
-      "badge": "Godot 4",
-      "replaces": null,
+      "badge": "10-Crate Game Studio",
+      "replaces": "Godot Project Scaffolder & QA Harnesses",
       "version": "v0.14.0",
       "github": "https://github.com/sandraschi/gamecraft",
+      "releases": "https://github.com/sandraschi/gamecraft/releases/latest",
       "installer": true,
-      "desc": "Describe a game in one sentence and generate a playable, editable Godot 4 project on your machine.",
+      "has_manual": false,
+      "crates": [
+        "gamecraft-bevy",
+        "gamecraft-commands",
+        "gamecraft-core",
+        "gamecraft-forge",
+        "gamecraft-gltf",
+        "gamecraft-godot",
+        "gamecraft-mcp",
+        "gamecraft-replay",
+        "gamecraft-sim",
+        "gamecraft-trellis"
+      ],
+      "crate_count": 10,
+      "screenshot": "./media/apps/gamecraft.png",
+      "desc": "10-crate pure-Rust game studio, scene verifier, and Godot 4 project generator: inspect and lint 3D/2D scenes, query spatial bounds, record and verify deterministic replays, and launch live playable demos.",
       "highlights": [
-        "Eight archetypes, not thirteen. Prompts can produce platformer, runner,",
-        "What each archetype lets you change: platformer gets the full level (ground",
-        "The other genres exist but are hand-built. The 16 depot games span",
-        "Local model quality varies. gemma4:12b works. qwen3.8:27b crashes Ollama",
-        "Cloud providers are wired but only tested against a stub. No live API key"
-      ]
+        "10-crate workspace covering scene inspection, spatial queries, automated scene linting, and export pipelines",
+        "Deterministic replay recorder and verifier for regression-testing gameplay loops without flaky manual playtests",
+        "One-click project scaffolding, doctor diagnostics, and live desktop library/runner with 20+ MCP tools"
+      ],
+      "changelog": null
+    },
+    {
+      "id": "gamecraft-play",
+      "name": "gamecraft-play",
+      "repo": "gamecraft-play",
+      "suite": "diy",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "DIY Craft",
+      "replaces": null,
+      "version": "",
+      "github": "https://github.com/sandraschi/gamecraft-play",
+      "releases": "https://github.com/sandraschi/gamecraft-play/releases/latest",
+      "installer": false,
+      "has_manual": false,
+      "crates": null,
+      "crate_count": 0,
+      "screenshot": null,
+      "desc": "Local-first pure-Rust desktop and CLI app.",
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "giscraft",
@@ -680,19 +1201,35 @@
       "suite": "diy",
       "cat": "hardware",
       "icon": "🗺️",
-      "badge": "QGIS Shell",
-      "replaces": null,
-      "version": "v0.4.0",
+      "badge": "Offline GIS + i18n",
+      "replaces": "QGIS & ArcGIS Desktop",
+      "version": "v0.5.1",
       "github": "https://github.com/sandraschi/giscraft",
+      "releases": "https://github.com/sandraschi/giscraft/releases/latest",
       "installer": true,
-      "desc": "Desktop GIS mapping tool over OpenStreetMap with a familiar QGIS-style layout and a modern Rust core.",
+      "has_manual": true,
+      "crates": [
+        "giscraft",
+        "giscraft-core",
+        "giscraft-mcp",
+        "giscraft-store",
+        "giscraft-web"
+      ],
+      "crate_count": 5,
+      "screenshot": "./media/apps/giscraft.png",
+      "desc": "Offline-first pure-Rust desktop GIS workstation with a familiar QGIS-style browser, layers panel, Vienna/OSM basemaps, night map mode, navigation card, GeoJSON/GeoPackage/PostGIS support, and 7-language craft-i18n.",
       "highlights": [
-        "Geocode places (Photon live, offline table of 15 cities), search the map",
-        "Find places (F3): pick \"Pharmacies\", \"Playgrounds\", \"Public toilets\" and 23 more in plain words; results for the visible area appear on the map and in a nearest-first list",
-        "Query OpenStreetMap via fenced Overpass builder (dry-run QL or live execute)",
-        "Ingest hits as layers (points, lines, polygons) into the project DB",
-        "Render vectors over cached XYZ tiles: per-layer colors, concave fills, labels",
-        "Pan/zoom-to-cursor/Fit/F5, layers dock with counts, menus + shortcuts"
+        "5-crate pure-Rust GIS engine supporting XYZ/OSM tiles, GeoJSON, CSV, GeoPackage, and PostGIS layers",
+        "Night map mode, live navigation card, skinned docks, route line rendering, and spatial buffer/grid/measure tools",
+        "Built-in Project Board (F9) linking spatial layers to project cards, plus honest offline-first network status",
+        "Full 7-language interface translation via craft-i18n, MCP stdio server, and A5 PDF + EPUB 3 Owner's Manual"
+      ],
+      "changelog": [
+        "Train and bus trips walk along streets: with an OSM extract the walks to",
+        "Several GTFS timetables at once: separate them with ; (Toei train plus",
+        "docs(todo): park rayshader 1.0 spatial context and hillshade ideas",
+        "docs(agents): commit messages need a body, co-author and Agent/Model/Surface",
+        "feat(board): civilian starter templates, pin map feature to board, and trio ecosystem doc"
       ]
     },
     {
@@ -706,23 +1243,38 @@
       "replaces": null,
       "version": "",
       "github": "https://github.com/sandraschi/gitcraft",
+      "releases": "https://github.com/sandraschi/gitcraft/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": null,
+      "crate_count": 0,
+      "screenshot": null,
       "desc": "This repo is archived read-only under CRAFT_CONSOLIDATION_PLAN_2026-11 (decision D7).",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "graphcraft",
       "name": "GraphCraft",
       "repo": "graphcraft",
       "suite": "diy",
-      "cat": "infra",
-      "icon": "🛠️",
-      "badge": "v0.1.0",
+      "cat": "creative",
+      "icon": "🕸️",
+      "badge": "Node Graphs",
       "replaces": null,
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/graphcraft",
+      "releases": "https://github.com/sandraschi/graphcraft/releases/latest",
       "installer": true,
-      "desc": "Pure-Rust Knowledge Graph, Brainstorming & Network Analysis Studio (Labeled Property Graph) with a unified CLI + MCP 2026-07-28 command bus and local SQLite persistence.",
+      "has_manual": false,
+      "crates": [
+        "graphcraft-app",
+        "graphcraft-core",
+        "graphcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": "./media/apps/graphcraft.png",
+      "desc": "Pure-Rust interactive node-graph and knowledge topology workstation with cross-platform CI and native v0.1.0 installer.",
       "highlights": [
         "Local-First & Native: Compiles to a single fast native Rust binary (#![forbid(unsafe_code)], clippy unwrap/expect/panic/todo denied) with GPU-accelerated rendering via eframe/eg...",
         "Visual Thinking + Graph Theory: Sketch ideas, people, repos, hardware, documents, clusters, and multi-line Drawer cards on an infinite pan/zoom canvas, then run PageRank central...",
@@ -730,6 +1282,13 @@
         "Instant First-Paint Workspace: First launch seeds the database with the Vienna Open Robotics & Craft demo graph so you can pan, zoom, run physics, and trace shortest paths immed...",
         "L1 (graphcraft-core): Pure-Rust domain model, petgraph algorithms, layout engines, format exporters, bundled rusqlite persistence, and Command::dispatch (zero UI dependencies).",
         "L2 (graphcraft-mcp): CLI-first clap binary (status, list, stats, pagerank, path, export) with --json, --db <PATH>, and --file <PATH> flags, plus a pure JSON-RPC MCP 2026-07-28 s..."
+      ],
+      "changelog": [
+        "Pure-Rust Labeled Property Graph (petgraph) knowledge-graph, brainstorming, and network analysis studio (L1 graphcraft-core + L2 graphcraft-mcp + L3 graphcraft-app).",
+        "Infinite GPU canvas (eframe/egui 0.37) with PageRank-scaled nodes, multi-line Drawer cards, Fruchterman-Reingold force physics, circular/grid layouts, Dijkstra weighted shortest path, 64-...",
+        "Shared craft-ai-ui LLM chat & LLM Settings panel (~/.craft/ai_config.json), Ctrl+K Command Palette, F1 6-tab Help, English/Deutsch locale, and bundled SQLite persistence (rusqlite 0.41).",
+        "Multi-format export (JSON, Graphviz DOT, Mermaid flowchart, Gephi GEXF 1.3) plus CLI (--json) and 7-tool MCP 2026-07-28 stdio server sharing Command::dispatch.",
+        "Tier 2 verification gate: 53 passing workspace tests, #![forbid(unsafe_code)], green cross-platform CI."
       ]
     },
     {
@@ -743,7 +1302,17 @@
       "replaces": "Geckoboard & Baremetrics",
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/helmcraft",
+      "releases": "https://github.com/sandraschi/helmcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "helmcraft-app",
+        "helmcraft-core",
+        "helmcraft-mcp",
+        "helmcraft-store"
+      ],
+      "crate_count": 4,
+      "screenshot": "./media/apps/helmcraft.png",
       "desc": "Executive telemetry radar aggregating cross-app SQLite ledgers, live cash runway projections, burn rate charts, and printable board briefings.",
       "highlights": [
         "Nine navigable pages: Overview, Treasury, People, Compliance, Risk &",
@@ -752,6 +1321,13 @@
         "Click-through: KPI cards and executive action rows open the page that owns",
         "Live multi-database telemetry (read-only SQLite):",
         "billcraft.db: receivables, overdue invoices, subscriptions."
+      ],
+      "changelog": [
+        "helmcraft-app.exe: the desktop window.",
+        "helmcraft.exe: CLI and MCP server.",
+        "helmcraft-0.1.0-setup.exe: per-user installer.",
+        "helmcraft-v0.1.0.mcpb: MCP bundle.",
+        "Treasury cash is the closing balance of buchcraft's bank account. A demo ledger is noted and ignored."
       ]
     },
     {
@@ -765,7 +1341,17 @@
       "replaces": "Greenhouse, Lever & Ashby",
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/hirecraft",
+      "releases": "https://github.com/sandraschi/hirecraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "hirecraft-app",
+        "hirecraft-core",
+        "hirecraft-mcp",
+        "hirecraft-store"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
       "desc": "Applicant tracking system with anonymized blind candidate scorecards, weighted rubric scoring, and one-click multi-app onboarding cascades.",
       "highlights": [
         "Candidate Pipeline: Requisition tracking and structured 5-stage funnel (applied → screening → interview → offer → hired).",
@@ -774,6 +1360,13 @@
         "Emitting candidate.hired triggers automated simultaneous creation across the fleet:",
         "Tri-Modal Interface:",
         "L1 CLI: Fast candidate creation, stage progression, and scorecard rating."
+      ],
+      "changelog": [
+        "hirecraft-app.exe: the desktop window.",
+        "hirecraft.exe: CLI and MCP server.",
+        "hirecraft-0.1.0-setup.exe: per-user installer.",
+        "hirecraft-v0.1.0.mcpb: MCP bundle.",
+        "The window menu is File, Edit, View, Window, and Help."
       ]
     },
     {
@@ -785,14 +1378,31 @@
       "icon": "🏠",
       "badge": "Smart Home",
       "replaces": null,
-      "version": "",
+      "version": "v0.5.2",
       "github": "https://github.com/sandraschi/homecraft",
+      "releases": "https://github.com/sandraschi/homecraft/releases/latest",
       "installer": true,
-      "desc": "Local smart-home controller and lightweight Home Assistant alternative in pure Rust.",
+      "has_manual": false,
+      "crates": [
+        "homecraft-app",
+        "homecraft-core",
+        "homecraft-mcp",
+        "homecraft-store"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
+      "desc": "Local smart-home controller and lightweight Home Assistant alternative in pure Rust with sign-in watch installer.",
       "highlights": [
         "homecraft: native egui workstation (no webview, no ports)",
         "homecraft-mcp: CLI with --json on every command, plus homecraft-mcp mcp",
         "homecraft-mcp watch (Tier 4): the always-on service that polls, records and"
+      ],
+      "changelog": [
+        "feat(ha): Home Assistant bridge stage 1 (import, control, state read)",
+        "docs(prd): revise decision 3, optional Home Assistant bridge (import, then opt-in live link)",
+        "feat(plex): add plex.now_playing, plex.clients, and confirm-fenced plex.control",
+        "fix(start): make PowerShell 5.1 find its own modules again",
+        "chore(install): vendored install-craft.ps1 update; crate READMEs drop the duplicated Install block"
       ]
     },
     {
@@ -806,9 +1416,19 @@
       "replaces": null,
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/horsecraft",
+      "releases": "https://github.com/sandraschi/horsecraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "horsecraft-app",
+        "horsecraft-core",
+        "horsecraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": "./media/apps/horsecraft.png",
       "desc": "Demo advisor for horses. Eight breeds, hay at 17 g per kg of body weight per day, two care reminders, and one diary line for a demo horse named Mira.",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "kittycraft",
@@ -821,14 +1441,24 @@
       "replaces": null,
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/kittycraft",
+      "releases": "https://github.com/sandraschi/kittycraft/releases/latest",
       "installer": false,
-      "desc": "Local-first cat and kitten advisor, breed encyclopedia, care/medical/legal hub, and AI chat workstation in pure Rust. Includes kitten and adult breed portraits, daily diary, sitter calendar, bundle...",
+      "has_manual": false,
+      "crates": [
+        "kittycraft-app",
+        "kittycraft-core",
+        "kittycraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
+      "desc": "Local-first cat and kitten advisor, breed encyclopedia, care/medical/legal hub, and AI chat workstation in pure Rust. Includes kitten and adult breed portraits, daily diary, sitter calendar, bundled skills, and the Ct...",
       "highlights": [
         "Breed Encyclopedia: Kitten and adult portraits with temperament, care, and housing guidance.",
         "Care, Medical & Legal Hub: Vaccination schedules, health logs, diary, and sitter calendar stored locally in SQLite.",
         "Katzi-Berater AI Chat (Ctrl+J): Skill-grounded AI advisor dock backed by bundled SKILL.md skills (skills list).",
         "Desktop Ergonomics: F1 Handbuch & Kurzanleitung, Ctrl+K Command Palette, and Ctrl+Wheel / Ctrl+= / Ctrl+- / Ctrl+0 UI zoom."
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "lenscraft",
@@ -837,20 +1467,28 @@
       "suite": "diy",
       "cat": "ai",
       "icon": "📷",
-      "badge": "Vision L1",
-      "replaces": null,
+      "badge": "Museum Vision + PWA",
+      "replaces": "Google Lens & Smartify",
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/lenscraft",
+      "releases": "https://github.com/sandraschi/lenscraft/releases/latest",
       "installer": false,
-      "desc": "Point a camera at a painting, sculpture, or building and get ranked identifications with evidence from a local vision model.",
+      "has_manual": false,
+      "crates": [
+        "lenscraft-app",
+        "lenscraft-core",
+        "lenscraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
+      "desc": "Local-first visual identification studio for art, architecture, and museum pieces — pairs a Goliath GPU vision backend with an installable iPhone Safari PWA and SplatCraft 3D capture handoff.",
       "highlights": [
-        "identified: text in the photo names the title (and the model agrees),",
-        "likely: the model recognised it, or the text names only the artist,",
-        "uncertain: nothing specific.",
-        "About 3 s per photo with the model loaded; 15-20 s including a cold model load.",
-        "Recognition alone is not reliable enough to call \"identified\": on a very well-known",
-        "Photos full of text (maps, long labels) push the model into a repetition loop on most"
-      ]
+        "Point an iPhone camera (via installable offline-capable Safari PWA) at paintings, sculptures, or buildings for ranked local identifications",
+        "Goliath local vision & speech backend with network-first service worker caching and audio guide playback",
+        "Direct handoff to SplatCraft CLI for 3D Gaussian splat capture and archival of physical artifacts",
+        "Zero cloud telemetry — all image queries, museum notes, and history stay on your own machine"
+      ],
+      "changelog": null
     },
     {
       "id": "lifeboatcraft",
@@ -858,18 +1496,35 @@
       "repo": "lifeboatcraft",
       "suite": "diy",
       "cat": "infra",
-      "icon": "🛠️",
-      "badge": "v0.1.0",
+      "icon": "🛟",
+      "badge": "Backup & Vault",
       "replaces": null,
-      "version": "v0.1.0",
+      "version": "v0.2.0",
       "github": "https://github.com/sandraschi/lifeboatcraft",
+      "releases": "https://github.com/sandraschi/lifeboatcraft/releases/latest",
       "installer": false,
-      "desc": "DISCLAIMER - READ FIRST. This project is not for piracy. It contains no and will accept",
+      "has_manual": false,
+      "crates": [
+        "egui_treemap",
+        "lifeboat-app",
+        "lifeboat-core",
+        "lifeboat-image",
+        "lifeboat-mcp",
+        "lifeboat-repo",
+        "lifeboat-rescue",
+        "lifeboat-store",
+        "lifeboat-vhdx",
+        "lifeboat-win"
+      ],
+      "crate_count": 10,
+      "screenshot": null,
+      "desc": "Local-first encrypted disaster-recovery backup and cold-archive workstation in pure Rust.",
       "highlights": [
-        "Status: Tier 0 scaffold (2026-11-25). Spec: mcp-central-docs/projects/lifeboatcraft/PRD.md.",
-        "Planned repo: D:\\Dev\\repos\\lifeboatcraft, GitHub sandraschi/lifeboatcraft (private until beta).",
+        "Status: v0.2.0-alpha (pre-release). Tiers 0-4 engine complete, Tier 5 in progress. See docs/STATUS.md for the honest feature-by-feature verdict.",
+        "Install: no installer yet — download lifeboat-mcp.exe / lifeboat-app.exe from Releases, or build from source (cargo build --release).",
         "Family: ArtCraft-standard pure-Rust craft app."
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "logiccraft",
@@ -882,9 +1537,22 @@
       "replaces": null,
       "version": "v0.2.0",
       "github": "https://github.com/sandraschi/logiccraft",
+      "releases": "https://github.com/sandraschi/logiccraft/releases/latest",
       "installer": true,
-      "desc": "Pure-Rust Digital Logic Breadboard, Quine-McCluskey / K-Map Synthesizer, Multi-Channel Logic Oscilloscope, 8-Bit ALU/CPU Lab & Verilog-2001 Forge (L1 logiccraft-core + L2 logiccraft-mcp + L3 logicc...",
-      "highlights": []
+      "has_manual": false,
+      "crates": [
+        "logiccraft-app",
+        "logiccraft-core",
+        "logiccraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
+      "desc": "Pure-Rust Digital Logic Breadboard, Quine-McCluskey / K-Map Synthesizer, Multi-Channel Logic Oscilloscope, 8-Bit ALU/CPU Lab & Verilog-2001 Forge (L1 logiccraft-core + L2 logiccraft-mcp + L3 logiccraft-app).",
+      "highlights": null,
+      "changelog": [
+        "6 integrated workbenches: Breadboard Studio, Truth Table & K-Map Synthesizer, Digital Oscilloscope & Timing Analyzer, 8-Bit ALU & CPU Register Lab, Verilog-2001/VHDL/DOT Silicon Forge, an...",
+        "Bundled SQLite persistence (%LOCALAPPDATA%\\logiccraft\\logiccraft.db) and 14 MCP 2026-07-28 stdio tools."
+      ]
     },
     {
       "id": "lookcraft",
@@ -895,9 +1563,18 @@
       "icon": "✉️",
       "badge": "Mail Core",
       "replaces": null,
-      "version": "",
+      "version": "v0.1.0",
       "github": "https://github.com/sandraschi/lookcraft",
+      "releases": "https://github.com/sandraschi/lookcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "lookcraft-app",
+        "lookcraft-cli",
+        "lookcraft-core"
+      ],
+      "crate_count": 3,
+      "screenshot": "./media/apps/lookcraft.png",
       "desc": "Local-first email engine with offline EML parsing, Maildir storage, full-text search, and IMAP/SMTP support.",
       "highlights": [
         "lookcraft-core: eml (mail-parser), store (raw/.eml + index.db + FTS5 with LIKE fallback), transport (Local no-op + real IMAP/SMTP code paths, honest errors), dispatch (the singl...",
@@ -906,28 +1583,49 @@
         "Verified: 17 tests (incl. an egui_kittest end-to-end run of the real app: load list, click row, read, mark-read reaches the store), clippy clean under deny(unwrap/expect/panic/t...",
         "Not built yet in the app: server-side flag sync, CC/BCC and attachments in compose, inline images in HTML mail, the fleet LLM settings card, golden-PNG snapshots.",
         "Not verified: live IMAP/SMTP against a real server (no credentials in CI). Tests assert honest refusals only."
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "magpiecraft",
       "name": "MagpieCraft",
       "repo": "magpiecraft",
       "suite": "diy",
-      "cat": "infra",
-      "icon": "🛠️",
-      "badge": "v0.12.1",
-      "replaces": null,
-      "version": "v0.12.1",
+      "cat": "writing",
+      "icon": "🪶",
+      "badge": "11-Crate Media & Library",
+      "replaces": "Calibre-Web, Plex Catalog & Readwise",
+      "version": "v0.13.1",
       "github": "https://github.com/sandraschi/magpiecraft",
+      "releases": "https://github.com/sandraschi/magpiecraft/releases/latest",
       "installer": false,
-      "desc": "Inventory and read the comics, manga, and media collection you already own — one pure-Rust desktop app,",
+      "has_manual": true,
+      "crates": [
+        "magpie-adapters",
+        "magpiecraft-app",
+        "magpiecraft-comics",
+        "magpiecraft-core",
+        "magpiecraft-health",
+        "magpiecraft-mcp",
+        "magpiecraft-meta",
+        "magpiecraft-scan",
+        "magpiecraft-sources",
+        "magpiecraft-store",
+        "magpiecraft-tools"
+      ],
+      "crate_count": 11,
+      "screenshot": "./media/apps/magpiecraft.png",
+      "desc": "11-crate pure-Rust personal media, book, and knowledge collector with multi-source harvesters, enrichment studio, CJK font/i18n support, and unified local catalog search.",
       "highlights": [
-        "What you can do",
-        "Example prompts",
-        "Index everything you own — video, audio, ebooks, comics, manga, magazines, and photos; incremental",
-        "Read comics in-app — spreads, half-page mode, RTL, ComicInfo-driven series, fit-width pan and",
-        "Search and inspect — FTS5 plus substring fallback; statistics and drive-aware catalogue even",
-        "Curate safely — rename plans with diffs, quarantine and undo journals; nothing writes into your"
+        "11-crate architecture with pluggable source adapters, enrichment studio, harvest run tracking, and stale-record re-harvesting",
+        "Full craft-i18n localization with real CJK and German umlaut font rendering and drawable-glyph verification",
+        "Unified local SQLite catalog with browse filters, inspector drawer, and MCP stdio tools"
+      ],
+      "changelog": [
+        "feat(classical): filename analysis - opus/catalogue numbers (op, KV, BWV, D. and friends), movements, conductor, soloist and orchestra abbreviations; shown in track subtitles and the insp...",
+        "feat(musicbrainz): per-track CD lookup (cd-identify) through the read-only MusicBrainz API (one request per second); releases come back as CD candidates, the pick is stored as musicbrainz...",
+        "fix(tree): leaf \"-\" bullet removed (it read as a leftover separator after prefix stripping); long leaf and folder labels truncate with an ellipsis instead of spilling into the browser area",
+        "docs: TOOLS, FEATURE_MATRIX, ATTRIBUTION and the PRD note for all of the above"
       ]
     },
     {
@@ -937,20 +1635,30 @@
       "suite": "diy",
       "cat": "hardware",
       "icon": "🔧",
-      "badge": "Fab Bench",
-      "replaces": null,
+      "badge": "Fab & Lab Bench",
+      "replaces": "OctoPrint UI, Universal Gcode Sender & Lab Bench Apps",
       "version": "v0.3.0",
       "github": "https://github.com/sandraschi/makercraft",
+      "releases": "https://github.com/sandraschi/makercraft/releases/latest",
       "installer": true,
-      "desc": "Workshop control bench for 3D printers, CNC routers, and hardware protocol debugging.",
+      "has_manual": true,
+      "crates": [
+        "makercraft-app",
+        "makercraft-core",
+        "makercraft-hal",
+        "makercraft-mcp"
+      ],
+      "crate_count": 4,
+      "screenshot": "./media/apps/makercraft.png",
+      "desc": "Unified pure-Rust workshop and electronics lab bench: 3D printer control (OctoPrint/PrusaLink/Marlin), GRBL CNC jogging & streaming, SCPI oscilloscope/DMM/logic capture, MCU UF2 flashing, and per-assembly build manifests & gates.",
       "highlights": [
-        "Real G-code Parser: Modal G0/G1, G90/G91 absolute/relative, G20/G21 units, G2/G3 arc notice, ; + (...) comments.",
-        "Safety Linter with Teeth: Envelope gates, rapid-plunge errors, depth limits, feedrate + nozzle-temp gates. passes_safety is real.",
-        "Machine Profiles: 3018-class CNC (300x180x45, GRBL 1.1h) and Ender-3-class printer (220x220x250, Klipper) - the declared reference rig.",
-        "2D Toolpath Preview: Top-down XY, feed vs rapid coloring, wheel zoom + drag pan, bed outline, start/end dots.",
-        "Klipper / Moonraker 3D Printing: Direct feedrate, temperature, and kinematic monitoring.",
-        "GRBL CNC Router Control: Toolhead coordinates, spindle speed, sub-zero plunge safety linting."
-      ]
+        "Live 3D printer telemetry & G-code linting/preview/estimation for OctoPrint, PrusaLink, and Marlin firmware",
+        "GRBL CNC jogging, G-code streaming, feeds & speeds / Hall magnet / drill calculators, and batch STL/DXF audits",
+        "Electronics bench HAL: USB-UART serial exchange, MCU probe & UF2 flasher, SCPI oscilloscope/DMM/FGEN, and logic analyzer capture",
+        "Structured build manifests (assemblies, parts, processes) with per-assembly build gates, hashes, and staleness tracking",
+        "41 MCP tools + cross-platform Windows/Linux/macOS CI"
+      ],
+      "changelog": null
     },
     {
       "id": "mathcraft",
@@ -963,9 +1671,15 @@
       "replaces": null,
       "version": "",
       "github": "https://github.com/sandraschi/mathcraft",
+      "releases": "https://github.com/sandraschi/mathcraft/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": null,
+      "crate_count": 0,
+      "screenshot": null,
       "desc": "Local-first pure-Rust desktop and CLI app.",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "modcraft",
@@ -978,7 +1692,17 @@
       "replaces": null,
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/modcraft",
+      "releases": "https://github.com/sandraschi/modcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "modcraft-app",
+        "modcraft-core",
+        "modcraft-geometry",
+        "modcraft-mcp"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
       "desc": "Parametric 3D CAD and solid modeling tool with automated Bill of Materials (BOM) generation.",
       "highlights": [
         "Parametric CSG & B-Rep geometry: Model cuboids, cylinders, spheres, and 2D profile extrusions with exact volume, surface area, and manifold checks via GeometryEngine.",
@@ -987,28 +1711,45 @@
         "Scriptable CLI: Query active solids, generate JSON Bills of Materials, and create primitives from the command line (modcraft-cli).",
         "MCP server: Expose parametric modeling and BOM synthesis capabilities on port 14120 via modcraft-mcp.",
         "crates/modcraft-core/tests/cad_tests.rs — core CAD and BOM unit tests"
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "moltcraft",
       "name": "moltcraft",
       "repo": "moltcraft",
       "suite": "diy",
-      "cat": "infra",
-      "icon": "🛠️",
-      "badge": "v0.1.0",
-      "replaces": null,
-      "version": "v0.1.0",
+      "cat": "ai",
+      "icon": "🦞",
+      "badge": "Agent Social & Nostr",
+      "replaces": "Moltbook Web & Custom Agent Clients",
+      "version": "v0.2.0",
       "github": "https://github.com/sandraschi/moltcraft",
+      "releases": "https://github.com/sandraschi/moltcraft/releases/latest",
       "installer": true,
-      "desc": "Human-supervised Moltbook presence for the Inugami persona: read and triage a feed,",
+      "has_manual": true,
+      "crates": [
+        "moltcraft-app",
+        "moltcraft-core",
+        "moltcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": "./media/apps/moltcraft.png",
+      "desc": "Pure-Rust desktop cockpit for AI agent social networks (Moltbook + Clawstr/Nostr) with token-streaming chat, kind:0 profile publishing, live #p reply polling, and persona management.",
       "highlights": [
-        "Status: Tier 2 slice (2026-12-06). T0/T1 floor green; T2 live read path + agent claim status + human-gated sends (demo default).",
-        "PRD: D:\\Dev\\repos\\mcp-central-docs\\projects\\moltcraft\\PRD.md",
-        "Family: ArtCraft 3-tier Rust workspace (moltcraft-core, moltcraft-mcp, moltcraft-app).",
-        "All Moltbook text is untrusted; no fetch-and-follow of remote instruction files.",
-        "No links in drafts (v0.1); no auto verification math.",
-        "Sends require approval; demo mode never records live sends."
+        "Status: Tier 3 active (v0.2.0, 2026-12-07). Pure-Rust dual-network workstation (Moltbook REST + Clawstr Nostr with kind: 0 profile publish & #p live replies), Dashboard landing...",
+        "Family: ArtCraft 3-tier pure-Rust workspace (moltcraft-core, moltcraft-mcp, moltcraft-app).",
+        "EPUB 3 Manual (iPhone / Apple Books / Kindle / Calibre): docs/booklet/moltcraft-manual-v0.1.0.epub",
+        "Print-Ready A5 PDF Manual: docs/booklet/moltcraft-manual-v0.1.0.pdf",
+        "All Moltbook and HN text is untrusted data; fenced before reaching any LLM.",
+        "Never fetch-and-follow remote instruction files (skill.md / heartbeat.md)."
+      ],
+      "changelog": [
+        "Bundled Operational Skills (skills//SKILL.md): 4 compiled guides (inugami-voice, thread-critique, moltbook-safety, clawstr-nostr) injected automatically into the Chat Dock system prompt,...",
+        "Multi-Persona Library (Inugami + Kitsune + custom): adds sibling persona Kitsune (skeptical peer reviewer) alongside Inugami, auto-discovers custom %LOCALAPPDATA%\\moltcraft\\personas\\.md f...",
+        "Bot Dialogue Depot (\"Hall of Fame\"): new SQLite depot table, 1-click Save to Depot button in the Feed Triage Thread Reader (capturing both post and loaded comments), dedicated Bot Depot n...",
+        "Token-by-Token Streaming Chat + Transcripts: pure-sync ureq streaming for Ollama NDJSON (/api/chat) and OpenAI-compatible SSE (/chat/completions), auto-scrolling Chat Dock, Cancel button...",
+        "Clawstr Live Polish: Publish Nostr Profile (kind: 0) button in Settings (and moltcraft_clawstr_publish_profile MCP tool) using the active persona's name and bio, plus #p live reply pollin..."
       ]
     },
     {
@@ -1022,7 +1763,19 @@
       "replaces": null,
       "version": "v0.7.0",
       "github": "https://github.com/sandraschi/moneycraft",
+      "releases": "https://github.com/sandraschi/moneycraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "moneycraft-app",
+        "moneycraft-broker",
+        "moneycraft-core",
+        "moneycraft-feed",
+        "moneycraft-mcp",
+        "moneycraft-ui"
+      ],
+      "crate_count": 6,
+      "screenshot": null,
       "desc": "Offline financial research and time-series charting terminal for personal quantitative analysis.",
       "highlights": [
         "Compounding engine modeling monthly income (e.g. 2,000 €/mo), living expenses, Girokonto (0% interest), Festgeld (3.0% 3-year term), and Bausparvertrag (1.5% interest + monthly...",
@@ -1031,7 +1784,8 @@
         "Year-by-year table comparing nominal bank app balance against real purchasing power with cumulative silent inflation losses.",
         "Actionable beginner portfolio playbook (Emergency cash buffer, Geldmarkt-ETF DBX0AN, MSCI World ETF, and physical gold).",
         "Major world benchmarks: Dow Jones (DJIA), S&P 500 (SPX), Nasdaq-100 (NDX), DAX 40 (DAX), Nikkei 225 (N225), KOSPI (KOSPI), FTSE 100 (FTSE), and Hang Seng (HSI)."
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "musiccraft",
@@ -1044,30 +1798,58 @@
       "replaces": null,
       "version": "",
       "github": "https://github.com/sandraschi/musiccraft",
+      "releases": "https://github.com/sandraschi/musiccraft/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": null,
+      "crate_count": 0,
+      "screenshot": null,
       "desc": "Music production workstation with multitrack arrangement, virtual vocal synthesis, 4-band stem separation, and offline mix export.",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "organcraft",
       "name": "OrganCraft",
       "repo": "organcraft",
-      "suite": "diy",
-      "cat": "infra",
-      "icon": "🛠️",
-      "badge": "v0.3.0",
-      "replaces": null,
-      "version": "v0.3.0",
+      "suite": "studio",
+      "cat": "studio",
+      "icon": "⛪",
+      "badge": "Pipe Organ + CLAP GUI",
+      "replaces": "Hauptwerk & GrandOrgue",
+      "version": "v0.4.0",
       "github": "https://github.com/sandraschi/organcraft",
+      "releases": "https://github.com/sandraschi/organcraft/releases/latest",
       "installer": true,
-      "desc": "[ALPHA] A pure-Rust pipe organ workbench on the Storytold craft-app harness",
+      "has_manual": true,
+      "crates": [
+        "craft-kanban",
+        "organcraft-ai",
+        "organcraft-app",
+        "organcraft-capture",
+        "organcraft-clap",
+        "organcraft-core",
+        "organcraft-dsp",
+        "organcraft-mcp",
+        "organcraft-odf"
+      ],
+      "crate_count": 9,
+      "screenshot": "./media/apps/organcraft.png",
+      "desc": "A 9-crate pure-Rust virtual pipe organ workstation and GrandOrgue/Hauptwerk ODF engine. Play multi-manual baroque and symphonic organs with realistic windchest physics, convolution reverb, native egui-baseview CLAP plugin GUI, full stop Undo/Redo, and an integrated MakerCraft hardware pedalboard build manifest.",
       "highlights": [
-        "Plays real organs: GrandOrgue sample sets and .orgue packages, all MIDI keyboards with no",
-        "Brings the music: 185 free Mutopia organ scores, a demo programme of famous pieces with",
-        "Shows the score: sheet music on three staves with a cursor that follows the playing.",
-        "Knows the organ: the set's photographs, stop list and history; nine skills on",
-        "Works with agents: 64 commands for the CLI, MCP clients and the assistant, in a headless",
-        "Runs in a DAW (CLAP 1.2.2, first version): organcraft-clap builds organcraft_clap.dll; copied into a CLAP folder as OrganCraft.clap (dev.sandraschi.organcraft) it is a stereo in..."
+        "9-crate pure-Rust pipe organ architecture with multi-manual console, stop draws, couplers, tremulants, and expression swells",
+        "Native egui-baseview CLAP plugin GUI editor so the full organ console runs directly inside REAPER or SoundCraft",
+        "Full Edit menu Undo/Redo for stop registrations, combination pistons, and temperament/tuning presets",
+        "GrandOrgue ODF sample-set compatibility alongside built-in baroque/cathedral synthesis voices",
+        "Includes 6-assembly DIY MIDI pedalboard hardware build manifest ready for MakerCraft fabrication",
+        "Ships with native Windows installer, MCP/CLI server, and A5 PDF + EPUB 3 Owner's Manual"
+      ],
+      "changelog": [
+        "hardware(pedalboard): build manifest in six assemblies for MakerCraft",
+        "´╗┐docs: HELP and CHANGELOG for Edit menu Undo/Redo",
+        "app: Edit menu Undo/Redo of stop changes; specs for delegated gaps",
+        "clap: control port grows from 14 to 21 commands",
+        "feat(core,clap): switch panel in the plug-in editor, saved with the project"
       ]
     },
     {
@@ -1076,13 +1858,22 @@
       "repo": "packetcraft",
       "suite": "diy",
       "cat": "infra",
-      "icon": "🛠️",
-      "badge": "v0.2.0",
+      "icon": "📡",
+      "badge": "Packet Lab",
       "replaces": null,
       "version": "v0.2.0",
       "github": "https://github.com/sandraschi/packetcraft",
+      "releases": "https://github.com/sandraschi/packetcraft/releases/latest",
       "installer": true,
-      "desc": "Zero-Bloat Pure-Rust Local API & MCP Protocol Workbench (L1 packetcraft-core + L2 packetcraft-mcp + L3 packetcraft-app).",
+      "has_manual": false,
+      "crates": [
+        "packetcraft-app",
+        "packetcraft-core",
+        "packetcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
+      "desc": "Pure-Rust network packet capture, protocol dissector, and local traffic analysis workbench.",
       "highlights": [
         "Only http and https, no credentials in the URL.",
         "Host allowlist, loopback only by default (localhost, 127.0.0.1, ::1). Widen it with the PACKETCRAFT_ALLOWED_HOSTS environment variable (comma separated hosts,  for any). It is d...",
@@ -1090,6 +1881,11 @@
         "5 s timeout for the whole exchange (PACKETCRAFT_TIMEOUT_MS, 100 to 60000) and a 2 MiB response cap (flagged when hit).",
         "A request with an unresolved {{variable}} in URL, headers or body is refused, not sent.",
         "JSON-RPC calls verify the envelope: jsonrpc 2.0, matching id, exactly one of result and error."
+      ],
+      "changelog": [
+        "Real HTTP and JSON-RPC send path (MCP tools send_request, send_jsonrpc; CLI; Composer button) with loopback-only default allowlist, timeout, no redirects and size cap. 16 MCP tools.",
+        "6 integrated workbenches: Request Composer & Collections, MCP 2026-07-28 Frame Dissector, Structural JSON Diff & Contract Assertions, p50/p95/p99 Latency Percentile Lab, Polyglot Code & O...",
+        "Bundled SQLite persistence (%LOCALAPPDATA%\\packetcraft\\packetcraft.db) and 14 MCP 2026-07-28 stdio tools."
       ]
     },
     {
@@ -1103,7 +1899,17 @@
       "replaces": null,
       "version": "v0.11.0",
       "github": "https://github.com/sandraschi/patterncraft",
+      "releases": "https://github.com/sandraschi/patterncraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "patterncraft-app",
+        "patterncraft-core",
+        "patterncraft-hal",
+        "patterncraft-mcp"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
       "desc": "Converts vector artwork into machine-ready paths for pen plotters and CNC routers.",
       "highlights": [
         "Pattern IR: layers, paths in millimetres, tool kind, palette colour, validation.",
@@ -1112,7 +1918,8 @@
         "Lint: envelope, feature width, ventilation, removable substrate, hard zones",
         "Estimates: draw and travel length, minutes, a substrate ink curve,",
         "Worksheet: self-contained HTML with sewing order and a machine checklist."
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "philosophercraft",
@@ -1125,9 +1932,19 @@
       "replaces": null,
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/philosophercraft",
+      "releases": "https://github.com/sandraschi/philosophercraft/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": [
+        "philosophercraft-app",
+        "philosophercraft-core",
+        "philosophercraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": "./media/apps/philosophercraft.png",
       "desc": "Reading desk for twelve thinkers and a phrase checklist. The checklist matches set phrases such as \"everyone knows\" and \"either ... or\". It does not prove a fallacy.",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "proofcraft",
@@ -1140,13 +1957,50 @@
       "replaces": null,
       "version": "v0.2.0",
       "github": "https://github.com/sandraschi/proofcraft",
+      "releases": "https://github.com/sandraschi/proofcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "proofcraft-app",
+        "proofcraft-core",
+        "proofcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Cogentic-style multi-agent automated proof discovery studio with Lean 4 -- pure Rust (L1 core, L2 CLI + MCP, L3 egui).",
       "highlights": [
         "crates/proofcraft-core (L1): SQLite Record & Verified Ledger, independent Summarizer briefings, Prover + Two-Tier Adversarial Verifier loop, Isolated Lemma Auditor, non-mathemat...",
         "crates/proofcraft-mcp (L2): clap CLI and pure-Rust MCP 2026-07-28 stdio server (proofcraft-mcp mcp, 15 tools + skill://proofcraft/SKILL.md).",
         "crates/proofcraft-app (L3): Native eframe/egui 0.37 desktop studio with Kanban board, animated 8-stage Cogentic + Lean 4 loop visualizer, round telemetry chart, 3 high-contrast..."
+      ],
+      "changelog": [
+        "Kanban Pipeline Board & Demo Honesty: 4-column Kanban (Queued, In Progress, Verified, Budget Cap) with explicit PAPER DEMO (arXiv:2609.40324) vs LOCAL badges.",
+        "Animated 8-Stage Cogentic + Lean 4 Loop & Telemetry Chart: Live pulse animation during rounds, Play/Pause replay, and per-round attempt/lemma bar chart.",
+        "Online Problem Importer & Curated Packs: Import from arxiv.org, erdosproblems.com, openproblemgarden.org, or raw .lean/.md URLs, plus one-click Lean 4 Warmup, Erdos Combinatorics, and Cog...",
+        "Lean 4.36.0 & Lake / Mathlib Core Engine: Automatic elan resolution, anti-cheating sorry/admit guard, lake env lean --stdin workspace support, one-click & auto-formalization, and standalo...",
+        "Modular Docs Stack & 7-Tab Help Center: Separate guides in docs/ (MATH_AND_COGENTIC.md, LEAN4_GUIDE.md, LAKE_AND_MATHLIB.md, CLI_AND_MCP.md), 4-panel usage cartoon, and 57 passing workspa..."
       ]
+    },
+    {
+      "id": "provisioncraft",
+      "name": "provisioncraft",
+      "repo": "provisioncraft",
+      "suite": "diy",
+      "cat": "infra",
+      "icon": "🛠️",
+      "badge": "v0.0.1",
+      "replaces": null,
+      "version": "v0.0.1",
+      "github": "https://github.com/sandraschi/provisioncraft",
+      "releases": "https://github.com/sandraschi/provisioncraft/releases/latest",
+      "installer": false,
+      "has_manual": false,
+      "crates": "provisioncraft-core",
+      "crate_count": 1,
+      "screenshot": null,
+      "desc": "Disclaimer. This tool sets up your own machines and servers. It is not for piracy, DRM breaking or metadata from grey sources, and it gives no torrenting or piracy-site advice.",
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "puppycraft",
@@ -1159,14 +2013,24 @@
       "replaces": null,
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/puppycraft",
+      "releases": "https://github.com/sandraschi/puppycraft/releases/latest",
       "installer": false,
-      "desc": "Local-first dog acquisition advisor, 30-breed encyclopedia, care and travel hub, and AI chat workstation in pure Rust. Built for prospective and current dog owners with breed matching, training, DA...",
+      "has_manual": false,
+      "crates": [
+        "puppycraft-app",
+        "puppycraft-core",
+        "puppycraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
+      "desc": "Local-first dog acquisition advisor, 30-breed encyclopedia, care and travel hub, and AI chat workstation in pure Rust. Built for prospective and current dog owners with breed matching, training, DACH/EU legal and trav...",
       "highlights": [
         "30-Breed Encyclopedia & Matcher: Interactive breed matching (including presets like --preset oldie) and detailed breed profiles.",
         "Care, Medical & Legal/Travel Hub: DACH/EU legal requirements, international travel checklists, and vaccination records in SQLite (PUPPYCRAFT_DATA).",
         "Diary, Photo Studio & Sitter Calendar: Daily logs, local image editing, and sitter scheduling.",
         "Skill-Grounded AI Chat (Ctrl+J): Local-first LLM client grounded in bundled SKILL.md skills exposed via MCP skill:// resources."
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "regexcraft",
@@ -1179,9 +2043,25 @@
       "replaces": null,
       "version": "v0.2.0",
       "github": "https://github.com/sandraschi/regexcraft",
+      "releases": "https://github.com/sandraschi/regexcraft/releases/latest",
       "installer": true,
-      "desc": "Offline desktop workshop for regular expressions and encoded text: trace matches step by step, inspect capture groups, catch ReDoS backtracking bugs, decode base64/hex/gzip/URL/JSON chains, generat...",
-      "highlights": []
+      "has_manual": false,
+      "crates": [
+        "regexcraft-app",
+        "regexcraft-core",
+        "regexcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
+      "desc": "Offline desktop workshop for regular expressions and encoded text: trace matches step by step, inspect capture groups, catch ReDoS backtracking bugs, decode base64/hex/gzip/URL/JSON chains, generate test strings, and...",
+      "highlights": null,
+      "changelog": [
+        "Live Regex Studio: live-as-you-type matching over multiline haystacks with inline LayoutJob match highlighting, VALID / SYNTAX ERROR badge, i/m/s/x flag pills, and 6 real-world presets.",
+        "AST Pattern Explainer & All Matches: token-by-token plain-English regex breakdown, multi-match capture-group inspector (numbered + named), and color-coded step trace.",
+        "Find & Replace + 6-Language Code Export: live $0/$1/${name} substitution preview, copy-ready snippets for Rust, Python, JavaScript, Go, PowerShell, and rg, plus interactive SQLite Saved S...",
+        "Visual Backtrack/ReDoS Lab & CyberChef-Style Byte Pipeline: horizontal timing bar chart, clickable pipeline step chips (base64, hex, gzip, url, json), and one-click Send output to Regex H...",
+        "Midnight Indigo (Dark) & Crisp Slate Paper (Light) Theme: KPI strip, rounded cards, semantic badges, active sidebar pills, and a native 6-tab interactive User Guide (F1) with one-click ex..."
+      ]
     },
     {
       "id": "rentalshopcraft",
@@ -1194,7 +2074,16 @@
       "replaces": "Booqable, EZRentOut & Sharetribe",
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/rentalshopcraft",
+      "releases": "https://github.com/sandraschi/rentalshopcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "rentalshopcraft-app",
+        "rentalshopcraft-core",
+        "rentalshopcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Local-first equipment, bike, and studio gear rental storefront with date-range capacity checks, refundable deposits, and late fee ledger.",
       "highlights": [
         "Equipment fleet store (SQLite WAL): Tracks rental inventory, daily/weekly rates, and unit availability.",
@@ -1202,7 +2091,8 @@
         "Security deposits & late fees: Holds deposit records and computes overdue charges on late returns.",
         "Check-out / check-in lifecycle: Records condition, timestamps, and settlement status for each rental.",
         "Three-layer interface: Exposes operations through a --json CLI, an MCP stdio server, a rental storefront HTTP server, and a native egui workstation."
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "revecraft",
@@ -1215,9 +2105,58 @@
       "replaces": null,
       "version": "",
       "github": "https://github.com/sandraschi/revecraft",
+      "releases": "https://github.com/sandraschi/revecraft/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": null,
+      "crate_count": 0,
+      "screenshot": null,
       "desc": "This repo is archived read-only under CRAFT_CONSOLIDATION_PLAN_2026-11 (decision D7).",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
+    },
+    {
+      "id": "reversecraft",
+      "name": "ReverseCraft",
+      "repo": "reversecraft",
+      "suite": "diy",
+      "cat": "infra",
+      "icon": "🔬",
+      "badge": "Reverse Eng.",
+      "replaces": null,
+      "version": "v0.9.0",
+      "github": "https://github.com/sandraschi/reversecraft",
+      "releases": "https://github.com/sandraschi/reversecraft/releases/latest",
+      "installer": false,
+      "has_manual": false,
+      "crates": [
+        "reversecraft-app",
+        "reversecraft-board",
+        "reversecraft-core",
+        "reversecraft-detonate",
+        "reversecraft-evidence",
+        "reversecraft-fixtures",
+        "reversecraft-ghidra",
+        "reversecraft-ida",
+        "reversecraft-inspect",
+        "reversecraft-mcp",
+        "reversecraft-scan",
+        "reversecraft-store",
+        "reversecraft-survey",
+        "reversecraft-web"
+      ],
+      "crate_count": 14,
+      "screenshot": null,
+      "desc": "Pure-Rust binary inspection, disassembly, entropy analysis, and reverse-engineering workbench.",
+      "highlights": [
+        "Ghidra is started once per question, several seconds each. A kept-open session comes later.",
+        "The Ghidra read-only surface has no window page yet, and the Engines page does not show the scanners or Ghidra extensions (the engine.probe record has them).",
+        "Call graphs follow direct calls only, at most three levels; calls through registers or tables are not listed.",
+        "One open per engine is remembered per file: opening the same ROM with another bank replaces",
+        "IDA edition is taken from settings, not detected.",
+        "On IDA Pro Expert, local_decompilers is taken to cover every processor; what a real Expert install does for a family you did not buy is not known."
+      ],
+      "changelog": null
     },
     {
       "id": "robotcraft",
@@ -1228,11 +2167,28 @@
       "icon": "🤖",
       "badge": "Kinematics",
       "replaces": null,
-      "version": "v0.3.0",
+      "version": "v0.4.0",
       "github": "https://github.com/sandraschi/robotcraft",
+      "releases": "https://github.com/sandraschi/robotcraft/releases/latest",
       "installer": true,
+      "has_manual": true,
+      "crates": [
+        "robotcraft-app",
+        "robotcraft-core",
+        "robotcraft-hal",
+        "robotcraft-mcp"
+      ],
+      "crate_count": 4,
+      "screenshot": "./media/apps/robotcraft.png",
       "desc": "Robotics workstation for hardware telemetry, kinematics solvers, URDF models, Gazebo bridges, and live tele-op.",
-      "highlights": []
+      "highlights": null,
+      "changelog": [
+        "docs: Phase 3.5 done, URDF meshes and crates described",
+        "feat(3d): URDF via urdf-rs + k, shaded STL meshes in the studio (3.5)",
+        "docs: Phase 3 state in README matrix, CHANGELOG, CLI guide and plan",
+        "feat(core): Bumi and Nori A3 fixtures say 'no hardware yet'",
+        "feat(cli): hil-boomy, a Boomy hardware-in-the-loop check you run and watch"
+      ]
     },
     {
       "id": "rsicraft",
@@ -1245,13 +2201,29 @@
       "replaces": null,
       "version": "v0.4.0",
       "github": "https://github.com/sandraschi/rsicraft",
+      "releases": "https://github.com/sandraschi/rsicraft/releases/latest",
       "installer": true,
+      "has_manual": true,
+      "crates": [
+        "rsicraft-app",
+        "rsicraft-core",
+        "rsicraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": "./media/apps/rsicraft.png",
       "desc": "Self-improving coding loop where a local LLM writes, tests, and refines small programs on your own GPU.",
       "highlights": [
         "pack-v1 (six textbook algorithm tasks, 35B models): median amplification 1.18. Gate not passed. Frontis-MA1-35B showed no advantage over its base model on these tasks (report).",
         "pack-v2 (five heuristic tasks, rsi-qwen9b): the first run was invalid because of a code-extraction bug (report). The bug is fixed. The rerun (2026-11-21) aborted with zero steps...",
         "pack-v2 again, all five tasks, 16 steps, 3 trials, scored on held-out instances (2026-12-01, afternoon; audit, section 6): in 29 of 30 runs the program the search ends with beat...",
         "pack-v3 (job shop, 400-point TSP, circle packing; scored against a bound, 24 steps, 3 trials, 2026-12-01 evening; audit, section 7): these tasks have headroom and the search sta..."
+      ],
+      "changelog": [
+        "rsicraft-0.4.0-setup.exe: per-user installer (studio, CLI, Start Menu shortcut). The simplest way in.",
+        "rsicraft-app.exe, rsicraft.exe: the studio and the CLI / MCP server as plain executables.",
+        "rsicraft-v0.4.0.mcpb: Claude Desktop extension bundle.",
+        "rsicraft-0.4.0-windows-x64-portable.zip: the same executables for the craft launcher. An extra, not the main download.",
+        "SHA256SUMS.txt."
       ]
     },
     {
@@ -1265,7 +2237,16 @@
       "replaces": null,
       "version": "v0.1.0-alpha.1",
       "github": "https://github.com/sandraschi/sanctuarycraft",
+      "releases": "https://github.com/sandraschi/sanctuarycraft/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": [
+        "sanctuarycraft-app",
+        "sanctuarycraft-core",
+        "sanctuarycraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Pure-Rust, local-first governed memory sanctuary, provenance/taint tracker, human-gated egress vault, and capability-scoped MCP/A2A handoff engine.",
       "highlights": [
         "Strict Privacy Tiers: Every memory lives in private_sanctuary, swarm_shared, or export_candidate with caller ceiling and scope-prefix isolation.",
@@ -1274,25 +2255,42 @@
         "Capability-Attenuated Handoff Envelopes: Keyed BLAKE3 envelopes bind every cross-node delegation to explicit allowed_tools, hard ttl_ms, budget_cap_micro_usd, and max_hops (0 =...",
         "Product Requirements: docs/PRD.md",
         "Agent Guidelines: AGENTS.md"
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "sdrcraft",
       "name": "SDRCraft",
       "repo": "sdrcraft",
       "suite": "diy",
-      "cat": "infra",
-      "icon": "🛠️",
-      "badge": "DIY Craft",
+      "cat": "hardware",
+      "icon": "📻",
+      "badge": "SDR Radio",
       "replaces": null,
-      "version": "",
+      "version": "v0.2.1",
       "github": "https://github.com/sandraschi/sdrcraft",
+      "releases": "https://github.com/sandraschi/sdrcraft/releases/latest",
       "installer": true,
-      "desc": "Receive-only desktop radio workstation in pure Rust (sdrcraft-core, sdrcraft-mcp, sdrcraft-app). Replaces rust-sdr-mcp (which converted the Python sdr-mcp server). There is no path dependency on ei...",
+      "has_manual": true,
+      "crates": [
+        "sdrcraft-app",
+        "sdrcraft-core",
+        "sdrcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": "./media/apps/sdrcraft.png",
+      "desc": "Pure-Rust software-defined radio waterfall, demodulator, and spectrum monitoring workbench.",
       "highlights": [
         "Windows RTL-SDR: Install the WinUSB driver via Zadig and serve the stick with rtl_tcp on port 1234 (or use Demo Mode with no hardware connected).",
         "RSP1B: Install SDRconnect (DLL and API service), close it, then press Use RSP1B. Longwave needs a wire. Full procedure: docs/RSP1B.md.",
         "Antennas: Move any whip off the laptop onto a USB extension at a window. For VHF/UHF use a telescopic dipole or discone; for HF (< 24 MHz) use an outdoor/window long wire or a s..."
+      ],
+      "changelog": [
+        "Maintenance release: rebuilt from current main with refreshed screenshots and the owner's manual (PDF + EPUB). No functional changes since v0.2.0.",
+        "Live rtl_tcp Audio Relay (cpal): Added rtl_tcp::open_sync_stream and wired live u8 IQ streaming from rtl_tcp into the cpal FM/AM audio relay via a non-blocking producer thread + bounded P...",
+        "Spectrum & Waterfall UX: Added -20 to -100 dB gridlines, center-frequency axis, translucent area fill, interactive hover crosshair (offset kHz + dB), Live Sweep (~4 Hz auto-refresh), and...",
+        "Interactive Practice Modem: Added Command::DecodeText (sdr.decode_text, 44 MCP tools total) to encode and decode custom Morse, RTTY, and AX.25 APRS text from the Listen page, CLI, and MCP.",
+        "Hardware & Signal Guides: Added docs/SIGNAL_ATLAS.md, docs/RSP1B.md, and Hardware & Buying Guide sections in README.md, HELP.md, and in-app Help."
       ]
     },
     {
@@ -1301,32 +2299,65 @@
       "repo": "setupcraft",
       "suite": "backoffice",
       "cat": "backoffice",
-      "icon": "🏢",
-      "badge": "Back-Office",
-      "replaces": "Cloud SaaS",
-      "version": "v0.1.0",
+      "icon": "🏛️",
+      "badge": "AT Founding",
+      "replaces": "LegalTech Incorporation Portals",
+      "version": "v0.2.0",
       "github": "https://github.com/sandraschi/setupcraft",
-      "installer": false,
-      "desc": "Version: 0.1.0 (2026-11-16)",
-      "highlights": []
+      "releases": "https://github.com/sandraschi/setupcraft/releases/latest",
+      "installer": true,
+      "has_manual": false,
+      "crates": null,
+      "crate_count": 0,
+      "screenshot": null,
+      "desc": "Austrian & EU company founding wizard guiding EPU, OG, KG, FlexCo, and GmbH (EUR 10,000 / 5,000 capital) setup with statutory checklists, jurisdiction plans, and SMBCraft handoff.",
+      "highlights": [
+        "Interactive founding wizard for Austrian legal forms (EPU, GmbH, FlexCo, OG, KG) with current statutory capital rules",
+        "Generates structured founding checklists, shareholder/capital schedules, and German/English documentation",
+        "Publishes founding records directly to the craft-biz bus for immediate pickup inside SMBCraft",
+        "Pure-Rust desktop app + CLI/MCP server with cross-platform Windows, Linux, and macOS CI"
+      ],
+      "changelog": [
+        "Bus publish: publish_to_bus() emits 8 atomic events (smbcraft/company.onboarded plus targeted seeds for buchcraft, teamcraft, billcraft, contractcraft, taskcraft, assetcraft, wikicraft) o...",
+        "Craft chrome: standard Craft bookend bar (File, Edit, View, Window, Help), Ctrl+K palette, Help dialogs, Ctrl+wheel zoom, Dark/Light switch, DE/EN chrome toggle. Page copy stays German wh...",
+        "Docs: Two-Part PRD (Kaffeehaus founder story + status/tier spec), multi-jurisdiction plan (Country Gate incl. LT 2029 note, DE/EMEA/US tracks), llms.txt agent index.",
+        "README rewritten: what the app is for, who should use it, what it deliberately does not do, status table, roadmap.",
+        "Still AT-only (GmbH / gruendungsprivilegierte GmbH / FlexKapG). No installer released yet; no write into the other apps' databases from this crate; no Lohnverrechnung."
+      ]
     },
     {
       "id": "shadercraft",
       "name": "ShaderCraft",
       "repo": "shadercraft",
       "suite": "diy",
-      "cat": "infra",
-      "icon": "🛠️",
-      "badge": "v0.1.0",
+      "cat": "creative",
+      "icon": "🌈",
+      "badge": "WGSL Shaders",
       "replaces": null,
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/shadercraft",
+      "releases": "https://github.com/sandraschi/shadercraft/releases/latest",
       "installer": true,
-      "desc": "Pure-Rust Procedural Texture Forge, Deterministic Node-Graph Synthesizer & 5-Map PBR Exporter for Game Art (L1 shadercraft-core + L2 shadercraft-mcp + L3 shadercraft-app).",
+      "has_manual": true,
+      "crates": [
+        "shadercraft-app",
+        "shadercraft-core",
+        "shadercraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": "./media/apps/shadercraft.png",
+      "desc": "Pure-Rust live WGSL/GLSL shader playground and GPU effect studio with v0.1.0 installer and PDF+EPUB manual.",
       "highlights": [
         "L1 (shadercraft-core): Pure-Rust deterministic procedural node-graph evaluator, seeded tileable noise library, Sobel/height-to-normal PBR map derivation, PNG encoder, bundled ru...",
         "L2 (shadercraft-mcp): CLI-first clap binary (--json, --db <PATH>) and JSON-RPC MCP 2026-07-28 stdio server exposing 13 tools. Sandbox enforcement: --mcp refuses to start without...",
         "L3 (shadercraft-app): Native eframe/egui 0.37 desktop studio calling shadercraft-core directly in-process across all 5 workbenches."
+      ],
+      "changelog": [
+        "Deterministic CPU node-graph texture engine: 13 node kinds, tileable seeded noise (value, gradient, Voronoi, fBm), height-to-normal conversion, and 5-map PBR derivation (albedo, height, n...",
+        "4 built-in game-art presets (brushed_metal, mossy_stone, lava, blue_marble) with PNG export (64..1024 px) and 5-map PBR set export.",
+        "5 integrated desktop workbenches (eframe/egui 0.37, Dark/Light themes, Ctrl+K Command Palette, F1 Help, Ctrl+Wheel zoom), shared craft-ai-ui LLM chat & LLM Settings panel (~/.craft/ai_con...",
+        "13 MCP 2026-07-28 stdio tools + matching CLI subcommands sharing Command::dispatch, with mandatory automation-root write sandboxing.",
+        "Tier 2 verification gate: 54 passing workspace tests, #![forbid(unsafe_code)], cross-platform CI."
       ]
     },
     {
@@ -1340,9 +2371,19 @@
       "replaces": "SumUp POS, Lightspeed & Ready2Order",
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/shopcraft",
+      "releases": "https://github.com/sandraschi/shopcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "shopcraft-app",
+        "shopcraft-core",
+        "shopcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Physical shop POS with EAN-13 barcode checkout, split-tender payments, immutable Storno, RKSV-style signatures, Z-Bon shift closing, and 42-col ESC/POS receipts.",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "sleepcraft",
@@ -1355,9 +2396,19 @@
       "replaces": null,
       "version": "v0.1.0-alpha.1",
       "github": "https://github.com/sandraschi/sleepcraft",
+      "releases": "https://github.com/sandraschi/sleepcraft/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": [
+        "sleepcraft-app",
+        "sleepcraft-core",
+        "sleepcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Pure-Rust, local-first offline NREM/REM agent memory consolidation engine, REM taint firewall, Hypnogram studio, and Morning Dream Digest.",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "smallvideocraft",
@@ -1366,13 +2417,19 @@
       "suite": "diy",
       "cat": "creative",
       "icon": "🎬",
-      "badge": "Alpha",
+      "badge": "Archived",
       "replaces": null,
       "version": "",
       "github": "https://github.com/sandraschi/smallvideocraft",
+      "releases": "https://github.com/sandraschi/smallvideocraft/releases/latest",
       "installer": false,
-      "desc": "Planned pure-Rust video generator companion to the ittybittyvideos script-to-video pipeline.",
-      "highlights": []
+      "has_manual": false,
+      "crates": null,
+      "crate_count": 0,
+      "screenshot": null,
+      "desc": "Archived pure-Rust video generator experiment (superseded by fleet video provider evaluation).",
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "smbcraft",
@@ -1381,19 +2438,34 @@
       "suite": "backoffice",
       "cat": "backoffice",
       "icon": "🏢",
-      "badge": "15-App Suite",
+      "badge": "16-App Omnibus",
       "replaces": "Full Back-Office SaaS Stack",
-      "version": "v0.1.0",
+      "version": "v0.3.2",
       "github": "https://github.com/sandraschi/smbcraft",
+      "releases": "https://github.com/sandraschi/smbcraft/releases/latest",
       "installer": true,
-      "desc": "Unified pure-Rust back-office workbench embedding all 15 full standalone craft apps in-process, with live cross-DB telemetry, Ctrl+K record search, grounded AI, and 10 WCAG skins.",
+      "has_manual": true,
+      "crates": [
+        "smbcraft-ai",
+        "smbcraft-app",
+        "smbcraft-core",
+        "smbcraft-mcp"
+      ],
+      "crate_count": 4,
+      "screenshot": "./media/apps/smbcraft.png",
+      "desc": "Unified pure-Rust back-office cockpit embedding the full standalone Craft business suite in-process: BillCraft, BuchCraft, DealCraft, SetupCraft, SpendCraft, HelmCraft, TaskCraft, DeskCraft, ContractCraft, GainCraft, TeamCraft, AssetCraft, FormCraft, StockCraft, HireCraft, and WikiCraft.",
       "highlights": [
-        "L1 (smbcraft-core): Pure-Rust domain models, SQLite store (db.rs), P&L/ledger summary, RBAC, workflows, craft-bus watch (shopbus.rs), linked views onto the embedded crafts (bill...",
-        "L2 (smbcraft-mcp): CLI-first clap binary (full read/write/search/CSV + fleet status|search|crafts + setup guide|bootstrap + cap-table list|add|remove) and mcp JSON-RPC 2026-07-2...",
-        "L3 (smbcraft-app): Native eframe/egui 0.37 GPU desktop suite embedding all 16 <craft>-app / moneycraft-ui library crates in-process, with unified read-only cross-DB telemetry (l...",
-        "Owner's Manual Booklet: EPUB 3 e-book · Print-Ready A5 PDF · .designcraft source",
-        "Domain Sub-README Stack:",
-        "01. Executive Cockpit & Founding Desk (HelmCraft + SetupCraft)"
+        "Unified executive cockpit with live cross-database Fleet Pulse KPIs across all embedded back-office ledgers",
+        "Native embedded DealCraft CRM, SetupCraft Austrian founding wizard, BillCraft ebInterface 6.1 billing, and BuchCraft EKR bookkeeping",
+        "Global Ctrl+K command palette, full-text record search, local-first AI assistant dock, and 11 WCAG studio skins",
+        "Shared SQLite WAL + craft-biz event bus with automatic cross-app Domino workflows and zero cloud lock-in",
+        "Ships with native Windows NSIS installer, standalone MCP server (60+ tools), and A5 PDF + EPUB 3 Owner's Manual"
+      ],
+      "changelog": [
+        "Invoices: BillCraft 0.2.0 inside. Invoices get a running number (RE-2026-00001) only when",
+        "Billing: the invoiced total is exactly the amount entered in SMBCraft (BillCraft gross",
+        "Founding guide: Austrian GmbH minimum capital EUR 10,000 (5,000 paid in) since 2024; the",
+        "Build: craft-biz comes from its repository at tag v0.3.0, so a fresh clone builds on its"
       ]
     },
     {
@@ -1403,19 +2475,34 @@
       "suite": "diy",
       "cat": "ai",
       "icon": "🎙️",
-      "badge": "Port 14132",
-      "replaces": null,
-      "version": "v0.1.0",
+      "badge": "Local STT + Gemini Live",
+      "replaces": "Dragon, Whisper Web & Cloud Voice Bots",
+      "version": "v0.3.0",
       "github": "https://github.com/sandraschi/speechcraft",
+      "releases": "https://github.com/sandraschi/speechcraft/releases/latest",
       "installer": true,
-      "desc": "Local voice studio with wake-word detection, offline speech recognition, and audio mastering.",
+      "has_manual": true,
+      "crates": [
+        "speechcraft-app",
+        "speechcraft-core",
+        "speechcraft-dsp",
+        "speechcraft-local",
+        "speechcraft-mcp"
+      ],
+      "crate_count": 5,
+      "screenshot": "./media/apps/speechcraft.png",
+      "desc": "5-crate pure-Rust voice studio combining in-process sherpa-onnx offline STT (Parakeet v3, SenseVoice, Cohere Transcribe 14-lang), Silero VAD, wake-word listener, and Gemini Live voice sessions.",
       "highlights": [
-        "Acoustic Wake Word Engine: Offline keyword detection (wakeywakey, hey_jarvis, alexa, hey_mycroft), VAD energy gating, spoken greetings, and sleep triggers.",
-        "Fleet Voice Command Bus: Direct native routing to fleet-agent (10996) for entity execution (fritz, codercraft, robotcraft, calibre, plexy), with spoken feedback and audible timers.",
-        "Prosody & Phoneme Sculptor: Interactive sliders for Pitch Semitones, Speech Rate, Chest Warmth, Breathiness, and Acoustic Gravity.",
-        "Spoken Literature Mastering: Paragraph timeline with non-destructive regeneration and EBU R128 (-16 LUFS) broadcast loudness mastering.",
-        "7-Locale Multilingual Support: English, German, French, Spanish, Japanese, Korean, and Chinese.",
-        "speechcraft_status: Get studio status, active wake word, sensitivity, and control port."
+        "In-process sherpa-onnx 2.0.3 speech recognition: Parakeet TDT v3 (EU), SenseVoice (CJK), and Cohere Transcribe (14-lang)",
+        "Always-on wake-word + Silero VAD listener routing spoken commands straight to the fleet voice bus (port 14132)",
+        "Gemini Live bidirectional voice studio with live tool-call relay to Craft apps plus 11 studio skins"
+      ],
+      "changelog": [
+        "fix(text): repair PowerShell escape and mojibake damage",
+        "docs: track Cohere Transcribe 2 / 2 Nano local STT in README and HELP",
+        "feat(app): complete Tier 4 (Command Palette Ctrl+K, Edit menu, switch_on_hover, bundled SKILL.md, Tofu Glyph Guard)",
+        "Clean Dashboard Landing Screen:",
+        "Replaces the dense DSP screen as the default entry view with 4 clickable luminous Hero KPIs (Gemini 4 Live, Local Speech, Audio Inputs, Studio LLM), a 1-click Quick Speak bar (Gemini 3.8..."
       ]
     },
     {
@@ -1429,15 +2516,32 @@
       "replaces": "Expensify, Pleo & Circula",
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/spendcraft",
+      "releases": "https://github.com/sandraschi/spendcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "spendcraft-app",
+        "spendcraft-core",
+        "spendcraft-mcp",
+        "spendcraft-store"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
       "desc": "Travel & expense engine calculating Austrian §26 EStG Kilometergeld (€0.42/km), domestic & international Tagesdiäten, and SEPA pain.001 payouts.",
       "highlights": [
         "Austrian Statutory Travel Allowance Engine (§26 EStG):",
-        "Fahrtenbuch (Audit-Compliant Logbook): Complete departure/arrival tracking, origin/destination routes, vehicle classes (PKW €0.42/km, 2026 reform €0.50/km, Bicycle €0.40/km, Mot...",
+        "Fahrtenbuch (Audit-Compliant Logbook): Complete departure/arrival tracking, origin/destination routes, vehicle classes priced by trip day (since 1 July 2025: PKW €0.50/km, Bicyc...",
         "Tagesdiäten (Domestic & BMF Foreign Per Diems):",
-        "Domestic (AT): €26.40 full-day, pro-rated €2.20/hour for trips > 3 hours.",
+        "Domestic (AT): €30.00 full day above 11 hours, €2.50 per started hour for trips over 3 hours, €15 off per free lunch or dinner (2024 trips: €26.40 / €2.20 / €13.20).",
         "Foreign (BMF Auslandsreisesätze, Austrian rules for a trip abroad): DE (€35.30), CH (€42.40), IT (€36.00), GB (€40.00), CZ (€32.00), HU (€29.00), US (€52.00).",
         "United Kingdom, own mileage table (uk-amap-2026, from 6 April 2026): car or van 55p per mile for the first 10,000 business miles in the tax year, then 25p. Motorcycle 24p. Bicyc..."
+      ],
+      "changelog": [
+        "spendcraft-app.exe: the desktop window.",
+        "spendcraft.exe: CLI and MCP server.",
+        "spendcraft-0.1.0-setup.exe: per-user installer.",
+        "spendcraft-v0.1.0.mcpb: MCP bundle.",
+        "UK HMRC mileage for tax year 2026 to 2027, and IRS business mileage for a 2026 trip date."
       ]
     },
     {
@@ -1447,19 +2551,38 @@
       "suite": "diy",
       "cat": "creative",
       "icon": "✨",
-      "badge": "3D Splats",
-      "replaces": null,
-      "version": "v0.1.0",
+      "badge": "3D Gaussian Splats",
+      "replaces": "Polycam Web & SuperSplat",
+      "version": "v0.3.0",
       "github": "https://github.com/sandraschi/splatcraft",
+      "releases": "https://github.com/sandraschi/splatcraft/releases/latest",
       "installer": true,
-      "desc": "Pure-Rust viewer and toolkit for 3D Gaussian splats.",
+      "has_manual": true,
+      "crates": [
+        "craft-secrets",
+        "splat-formats",
+        "splat-ops",
+        "splat-train",
+        "splat-view",
+        "splat-worlds",
+        "splatcraft-app",
+        "splatcraft-core",
+        "splatcraft-mcp"
+      ],
+      "crate_count": 9,
+      "screenshot": "./media/apps/splatcraft.png",
+      "desc": "9-crate pure-Rust 3D Gaussian splat viewer, SPZ v4 converter, and DCC asset handoff server bridging Blender, Unity3D, Godot, Overte, Resonite, and LensCraft.",
       "highlights": [
-        "Read and write binary PLY (3DGS layout, SH degree 0 to 3).",
-        "Read SPZ v2 and v3, write SPZ v3. SPZ v4 (zstd) is rejected with a clear error.",
-        "inspect: count, bounding box, SH degree, opacity and scale stats, non-finite count.",
-        "convert: PLY <-> SPZ, atomic write, no overwrite unless asked.",
-        "engine_status: honest up/down for brush, ns-train, colmap, ffmpeg, splat-transform, bunx.",
-        "edit: ordered step pipeline: crop (box, optional invert), prune (min opacity, max scale,"
+        "Native SPZ v4 read/write and conversion across CLI, MCP, and interactive 3D viewport",
+        "Local asset handoff server (:11093) for Blender, Unity3D, Godot, and VR platforms with LensCraft capture integration",
+        "9-crate Rust workspace with A5 PDF + EPUB 3 Owner's Manual"
+      ],
+      "changelog": [
+        "fix(deny): ignore RUSTSEC-2026-0344 for the splats dev-dep tree",
+        "docs(spz): v4 read/write instead of v4-rejected",
+        "feat(spz): wire v4 through convert, CLI, MCP and worlds",
+        "feat(spz): native v4 (zstd) codec in splat-formats",
+        "fix(deps): serde_json 1.0.154 -> 1.0.157 for three new advisories"
       ]
     },
     {
@@ -1473,7 +2596,17 @@
       "replaces": null,
       "version": "v0.2.0",
       "github": "https://github.com/sandraschi/sportscraft",
+      "releases": "https://github.com/sandraschi/sportscraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "sportscraft-app",
+        "sportscraft-core",
+        "sportscraft-kinematics",
+        "sportscraft-mcp"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
       "desc": "Local sports companion for European football tables, fixtures, match predictions, and personal training logs.",
       "highlights": [
         "Spectator soccer (European, demo) — five leagues (Premier League, La Liga,",
@@ -1482,7 +2615,8 @@
         "Race pacing prediction — finish time and min/km pace for 800 m to 100 km",
         "Gait kinematics — cadence, vertical oscillation, ground contact time, leg",
         "MCP server over stdio — eleven tools, no TCP port:"
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "springboardcraft",
@@ -1495,7 +2629,16 @@
       "replaces": null,
       "version": "v0.1.0-alpha.1",
       "github": "https://github.com/sandraschi/springboardcraft",
+      "releases": "https://github.com/sandraschi/springboardcraft/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": [
+        "springboardcraft-app",
+        "springboardcraft-core",
+        "springboardcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Pure-Rust, zero-watt-idle deterministic trigger registry, budget-capped agent scheduler, and global master kill switch.",
       "highlights": [
         "Zero-Watt Idle: No background polling loop; invoke springboardcraft-mcp tick from Windows Task Scheduler, Git hooks, or on-demand.",
@@ -1504,7 +2647,8 @@
         "AuditCraft Trace Correlation: Every fired run generates a UUIDv7 trace_id and records cost/status in springboard_runs.",
         "Product Requirements: docs/PRD.md",
         "Agent Guidelines: AGENTS.md"
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "stockcraft",
@@ -1512,20 +2656,31 @@
       "repo": "stockcraft",
       "suite": "backoffice",
       "cat": "backoffice",
-      "icon": "🏢",
-      "badge": "Back-Office",
-      "replaces": "Cloud SaaS",
+      "icon": "📦",
+      "badge": "Inventory & SKU",
+      "replaces": "Cin7, Katana & TradeGecko",
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/stockcraft",
+      "releases": "https://github.com/sandraschi/stockcraft/releases/latest",
       "installer": false,
-      "desc": "Demo Videos & Walkthroughs: Under construction.",
+      "has_manual": false,
+      "crates": [
+        "stockcraft-app",
+        "stockcraft-core",
+        "stockcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
+      "desc": "Local-first inventory, SKU catalog, warehouse stock movements, and low-stock reorder alerts wired into SMBCraft and the Shop Craft storefronts.",
       "highlights": [
         "SKUs & Bin Locations: SQLite WAL store tracking SKUs, bins, and stock levels across warehouse locations.",
         "Immutable Movement Ledger: GoodsIn, GoodsOut, Transfer, InventurDiff, and Storno movements protected by SQLite BEFORE UPDATE/DELETE triggers.",
         "Moving-Average Valuation: Integer-cent inventory valuation without floating-point drift.",
         "Meldebestand & Inventur: Low-stock reorder alerts and full stocktake (Inventur) sessions.",
-        "Domino Event Bus: Emits stock.low, stock.cogs_booked, and stock.inventory_adjusted on the craft-biz bus."
-      ]
+        "Domino Event Bus: Emits stock.low, stock.cogs_booked, and stock.inventory_adjusted on the craft-biz bus.",
+        "Product Requirements Document (PRD) — plain-language overview (Part 1) and engineering specification (Part 2)."
+      ],
+      "changelog": null
     },
     {
       "id": "studiocraft",
@@ -1536,10 +2691,19 @@
       "icon": "🖼️",
       "badge": "Canvas Host",
       "replaces": null,
-      "version": "",
+      "version": "v0.2.0",
       "github": "https://github.com/sandraschi/studiocraft",
+      "releases": "https://github.com/sandraschi/studiocraft/releases/latest",
       "installer": true,
-      "desc": "Shared project format (.studiocraft) and universal canvas host connecting the creative Craft apps.",
+      "has_manual": false,
+      "crates": [
+        "studiocraft-app",
+        "studiocraft-core",
+        "studiocraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
+      "desc": "Shared project format (.studiocraft) and universal Pattern 2 canvas workstation host connecting the creative Craft apps.",
       "highlights": [
         "Photo <-> Vector editable (native). Light = settings + LUT preview.",
         "Failed handoff / cancel / unsaved / unsupported / companion-target blocks with",
@@ -1547,6 +2711,13 @@
         "crates/studiocraft-core L1 dispatch (project, adapters, handoff, skills, workflows, llm)",
         "crates/studiocraft-mcp L2 CLI + stdio (12 tools)",
         "crates/studiocraft-app L3 egui host (in-process, --smoke, no ports)"
+      ],
+      "changelog": [
+        "studiocraft.exe: the desktop window (L3 egui host, in-process dispatch, no ports).",
+        "studiocraft-cli.exe: CLI and MCP stdio server (studiocraft-cli mcp).",
+        "studiocraft-0.2.0-setup.exe: per-user installer for both (no admin rights).",
+        "studiocraft-v0.2.0.mcpb: MCP bundle for Claude Desktop, entry point studiocraft-cli.exe mcp.",
+        "studiocraft-0.2.0-windows-x64-portable.zip: launcher-only extra, with studiocraft.exe,"
       ]
     },
     {
@@ -1560,7 +2731,16 @@
       "replaces": "Recharge, Bold & Cratejoy",
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/subshopcraft",
+      "releases": "https://github.com/sandraschi/subshopcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "subshopcraft-app",
+        "subshopcraft-core",
+        "subshopcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Local-first recurring subscription box & replenishment storefront with SEPA pain.008 mandates, skip/pause/swap portal, and MRR tracking.",
       "highlights": [
         "Subscription box store (SQLite WAL): Manages plans, subscriber records, box contents, and billing schedules.",
@@ -1568,7 +2748,8 @@
         "Skip / pause / swap lifecycle: Lets subscribers skip a cycle, pause deliveries, or swap box items without losing state.",
         "Renewal cycles: Advances billing periods and generates upcoming fulfillment batches.",
         "Three-layer interface: Exposes operations through a --json CLI, an MCP stdio server, a subscription storefront HTTP server, and a native egui workstation."
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "synthcraft",
@@ -1579,11 +2760,38 @@
       "icon": "🎹",
       "badge": "14 Workbenches + CLAP",
       "replaces": "Serum, VCV Pro & Hardware Rigs",
-      "version": "v0.6.0",
+      "version": "v0.7.0",
       "github": "https://github.com/sandraschi/synthcraft",
+      "releases": "https://github.com/sandraschi/synthcraft/releases/latest",
       "installer": true,
-      "desc": "Five decades of electronic instruments under one fast, local-first roof: patch a virtual 3U Eurorack modular wall, jam on a 64-step acid bassline sequencer and TR-808/909 drum machine, play a cathedral pipe organ, or sculpt futuristic textures with 6-op FM, granular clouds, a 16-band vocoder, and Neural DDSP acoustic modeling. Runs standalone, drops straight into REAPER or SoundCraft as a native CLAP 1.2.2 plugin, loads directly inside VCV Rack 2, and syncs live to DJCraft decks.",
-      "highlights": []
+      "has_manual": true,
+      "crates": [
+        "synthcraft-app",
+        "synthcraft-clap",
+        "synthcraft-clap-host",
+        "synthcraft-core",
+        "synthcraft-ffi",
+        "synthcraft-mcp",
+        "synthcraft-wasm"
+      ],
+      "crate_count": 7,
+      "screenshot": "./media/apps/synthcraft.png",
+      "desc": "Five decades of electronic instruments in one fast, pure-Rust studio: patch a virtual 3U Eurorack modular wall, drive a 64-step acid and Euclidean rhythm sequencer, sculpt 6-op FM, granular clouds, physical modeling, and Neural DDSP timbres, load directly inside DAWs as a native CLAP 1.2.2 plugin, and bridge live to VCV Rack 2 and DJCraft.",
+      "highlights": [
+        "14 integrated workbenches: 3U Eurorack modular rack, 6-op FM + unison, MSEG dual-filter, granular/spectral, physical WDF, and Neural DDSP",
+        "Live step sequencer with Euclidean rhythm generator, arpeggiator, microtonal tuning, and MIDI depot import/export",
+        "Native CLAP 1.2.2 plugin export & host scanner plus live VCV Rack 2 bridge (:11265) for real-time module/cable control",
+        "Direct stem forge into DJCraft decks, WAV rendering, real-time FFT spectrum analysis, and GenoPatch evolution",
+        "65+ MCP tools for headless patch design, rack cabling, spectrum verification, and automated sound demos",
+        "Ships with cross-platform Windows/Linux/macOS CI and A5 PDF + EPUB 3 Owner's Manual"
+      ],
+      "changelog": [
+        "docs(help): HELP.md gets the seven Help Center sections",
+        "feat(sequencer): add original live step script and euclid rhythm commands",
+        "synthcraft: organ MIDI folder comes from SYNTHCRAFT_ORGAN_MIDI_DIR",
+        "docs(booklet): add parallel EPUB 3 Owner's Manual and prominent README links",
+        "docs(booklet): embed inline UI screenshots directly on explained workbench pages"
+      ]
     },
     {
       "id": "taskcraft",
@@ -1596,7 +2804,17 @@
       "replaces": "Jira Enterprise & Linear",
       "version": "v0.1.4",
       "github": "https://github.com/sandraschi/taskcraft",
+      "releases": "https://github.com/sandraschi/taskcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "taskcraft-app",
+        "taskcraft-core",
+        "taskcraft-mcp",
+        "taskcraft-store"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
       "desc": "Local-first agile sprint board and issue tracker featuring automated Git commit closing (`Closes #ID`) and cross-app escalation intake.",
       "highlights": [
         "Handover and roadmap: HANDOVER.md",
@@ -1605,6 +2823,13 @@
         "GitHub Projects: Hosted issue trackers that require internet connectivity, webhook infrastructure, and personal access tokens.",
         "Why it replaces them:",
         "Single SQLite WAL file: All data lives locally in %LOCALAPPDATA%\\taskcraft\\taskcraft.db. No monthly subscriptions, no downtime, and sub-millisecond queries."
+      ],
+      "changelog": [
+        "taskcraft-app.exe: the desktop window.",
+        "taskcraft.exe: CLI and MCP server.",
+        "taskcraft-0.1.4-setup.exe: per-user installer.",
+        "taskcraft-v0.1.4.mcpb: MCP bundle.",
+        "The window menu is File, Edit, View, Window, and Help. View switches the five screens. --smoke checks the menu."
       ]
     },
     {
@@ -1618,7 +2843,17 @@
       "replaces": "Personio & Clockodo",
       "version": "v0.3.1",
       "github": "https://github.com/sandraschi/teamcraft",
+      "releases": "https://github.com/sandraschi/teamcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "teamcraft-app",
+        "teamcraft-core",
+        "teamcraft-mcp",
+        "teamcraft-store"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
       "desc": "Workforce attendance workstation enforcing Austrian Arbeitszeitgesetz (AZG): 11h daily rest periods, max 10h/day, 50h weekly caps, and leave entitlements.",
       "highlights": [
         "Time: clock in/out or record entries (night shifts across midnight supported). No overlaps, one open entry per employee.",
@@ -1627,6 +2862,13 @@
         "Leave: vacation, sick, comp time, unpaid, other. Days counted Mon-Fri minus the 13 Austrian public holidays (Easter computed). Half days. Balance per year with pro rata entitlem...",
         "Sick leave stores no reason (health data stays out, enforced in code and by the schema).",
         "KV check: import your own KV minimum table (CSV) and compare each employee's gross pro rata to weekly hours. No KV figures ship with the app; they change every year."
+      ],
+      "changelog": [
+        "teamcraft-app.exe: the desktop window.",
+        "teamcraft.exe: CLI and MCP server (teamcraft mcp --allow-path <dir>).",
+        "teamcraft-0.3.1-setup.exe: per-user installer for both (no admin rights). Your records stay in %LOCALAPPDATA%\\teamcraft.",
+        "teamcraft-v0.3.1.mcpb: MCP bundle.",
+        "A candidate.hired event from hirecraft opens one employee and does not copy a wage."
       ]
     },
     {
@@ -1635,18 +2877,44 @@
       "repo": "tethercraft",
       "suite": "diy",
       "cat": "infra",
-      "icon": "🛠️",
-      "badge": "v0.14.0",
-      "replaces": null,
-      "version": "v0.14.0",
+      "icon": "🖥️",
+      "badge": "Remote Desktop + Gaming",
+      "replaces": "RustDesk, Parsec & TeamViewer",
+      "version": "v0.18.0",
       "github": "https://github.com/sandraschi/tethercraft",
+      "releases": "https://github.com/sandraschi/tethercraft/releases/latest",
       "installer": true,
-      "desc": "Tell Claude, Cursor, Antigravity, or OpenCode: install tethercraft from github sandraschi.",
+      "has_manual": true,
+      "crates": [
+        "tethercraft-app",
+        "tethercraft-capture",
+        "tethercraft-codec",
+        "tethercraft-core",
+        "tethercraft-ffi",
+        "tethercraft-host",
+        "tethercraft-input",
+        "tethercraft-mcp",
+        "tethercraft-net",
+        "tethercraft-probe",
+        "tethercraft-proto",
+        "tethercraft-server",
+        "tethercraft-store",
+        "tethercraft-web"
+      ],
+      "crate_count": 14,
+      "screenshot": "./media/apps/tethercraft.png",
+      "desc": "14-crate pure-Rust local-first remote desktop, relay server, and low-latency game streaming workstation with XInput gamepad passthrough, TOTP auth, Wake-on-LAN, 7-language i18n, and PDF+EPUB manual.",
       "highlights": [
-        "See the other PC in a RustDesk-style peer kanban (Ready / First contact / Needs an address) with full Address Book CRUD, live Session toolbar (transport/RTT badge, monitor switc...",
-        "Stream fast over dual-stack TCP or QUIC/UDP (quic://) with zero-copy WGC -> D3D11 VideoProcessor -> hardware H.264 MFT (NVENC/AMF/QSV, automatic OpenH264 fallback) and live WASA...",
-        "Control it with keyboard, mouse, touch, bidirectional clipboard, files, terminal, tunnels, power, health probe, and chat - every action permission-gated and audited.",
-        "Reach it anywhere over LAN, Tailscale, or the self-hosted E2E relay (--via)."
+        "14-crate workspace with self-hosted relay (port 21126), host discovery, Wake-on-LAN, and TOTP authentication",
+        "Tier 5 game streaming mode with 4-slot XInput gamepad passthrough, low-latency capture, and power-user polish",
+        "Multi-language i18n (EN/DE/etc.), golden UI snapshot tests, cross-platform CI, and A5 PDF + EPUB 3 Owner's Manual"
+      ],
+      "changelog": [
+        "New Language menu: Auto (follows Windows), English, Deutsch, Francais, Espanol, and",
+        "Translated: menus, navigation, Board, Dashboard, Help menu and Help Center tabs, dialog titles,",
+        "All translations are machine-made and unreviewed; corrections welcome (docs/i18n.md).",
+        "Section navigation is a top button bar (default) or a left sidebar: Ctrl+B, View >",
+        "One Help: the Help menu in the fleet standard order, and the Help Center with all topics."
       ]
     },
     {
@@ -1660,14 +2928,24 @@
       "replaces": "Eventbrite, Ticket Tailor & Pretix",
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/ticketshopcraft",
+      "releases": "https://github.com/sandraschi/ticketshopcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "ticketshopcraft-app",
+        "ticketshopcraft-core",
+        "ticketshopcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Local-first event ticketing, workshops, and seat reservation storefront with capacity enforcement, door check-in, and refunds.",
       "highlights": [
         "Event & tier catalog (SQLite WAL): Manages events, workshop tiers, and remaining seat capacity (ticket_seed, ticket_catalog).",
         "Ticket order lifecycle: Issues tickets and tracks issued, checked-in, and refunded orders (ticket_orders).",
         "Storefront export: Writes static storefront metadata to disk from TicketShopHost.",
         "Three-layer interface: Exposes operations through a --json CLI, an MCP stdio server, a ticketing storefront HTTP server, and a native egui workstation."
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "travelcraft",
@@ -1677,19 +2955,28 @@
       "cat": "writing",
       "icon": "🧭",
       "badge": "Baedeker 2030",
-      "replaces": null,
+      "replaces": "Lonely Planet, TripIt & Wanderlog",
       "version": "v0.2.0",
       "github": "https://github.com/sandraschi/travelcraft",
+      "releases": "https://github.com/sandraschi/travelcraft/releases/latest",
       "installer": true,
-      "desc": "Offline travel guide and map studio (Austria & Japan) inspired by classic Baedeker handbooks.",
+      "has_manual": false,
+      "crates": [
+        "travelcraft-app",
+        "travelcraft-baedeker",
+        "travelcraft-core",
+        "travelcraft-mcp"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
+      "desc": "Offline-first travel guide, itinerary planner, and cultural map studio for Austria & Japan inspired by classic Baedeker handbooks — structured POIs, transit logistics, and offline field dossiers.",
       "highlights": [
-        "Chrono-Cartographic Layers: Tokaido 1603 vs Neo-Tokyo; Hallstatt 800 BC vs Habsburg Vienna 1365.",
-        "Sensory Atmosphere Profiles: Acoustic, architectural, olfactory, light records per waypoint.",
-        "Local Storage: Offline SQLite journal + GPS-tagged photos via DatabaseCraft.",
-        "Stay-Length Itineraries: 1/2/3/5/7/14-day Baedeker day-plans per edition (Itineraries tab, travelcraft-cli itinerary AT 3).",
-        "SightLens Camera: Point laptop at Stephansdom and click Identify, or load an Immich export. Offline GPS + hint matching (Stephansdom, KHM Caravaggio Rosenkranzmadonna, Klimt Kis...",
-        "Sight Chat (text + voice): After identifying the Caravaggio, ask anything. Grounded in info blob + qgiscraft map blob + GTFS transit blob; online via Ollama :11434 when reachabl..."
-      ]
+        "4-crate pure-Rust travel workbench with curated offline destination guides, transit routes, and cultural notes",
+        "Structured day-by-day itinerary builder with local SQLite persistence and zero roaming/cloud dependency",
+        "Companion workflow with GISCraft (offline maps) and LensCraft (on-site monument & museum identification)",
+        "Full CLI + MCP stdio interface for agentic trip planning and offline field-guide export"
+      ],
+      "changelog": null
     },
     {
       "id": "virtucraft",
@@ -1702,9 +2989,15 @@
       "replaces": null,
       "version": "",
       "github": "https://github.com/sandraschi/virtucraft",
+      "releases": "https://github.com/sandraschi/virtucraft/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": null,
+      "crate_count": 0,
+      "screenshot": null,
       "desc": "This repo is archived read-only under CRAFT_CONSOLIDATION_PLAN_2026-11 (decision D7).",
-      "highlights": []
+      "highlights": null,
+      "changelog": null
     },
     {
       "id": "vmcraft",
@@ -1715,9 +3008,18 @@
       "icon": "📦",
       "badge": "Multi-VM",
       "replaces": null,
-      "version": "",
+      "version": "v0.2.0",
       "github": "https://github.com/sandraschi/vmcraft",
+      "releases": "https://github.com/sandraschi/vmcraft/releases/latest",
       "installer": true,
+      "has_manual": true,
+      "crates": [
+        "vmcraft-app",
+        "vmcraft-core",
+        "vmcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": "./media/apps/vmcraft.png",
       "desc": "Local VM manager for VirtualBox, Hyper-V, and Firecracker with isolated sandbox testing.",
       "highlights": [
         "User Help Guide: HELP.md",
@@ -1726,6 +3028,13 @@
         "Agent Guide: AGENTS.md",
         "Handover: HANDOVER_2026-11-24_1807_unknown_legacy-handover.md",
         "Standard Craft Menu Bar & Help Center: Top menu bar (Session, Edit, View, Command, Window, Help) with switch_on_hover, hideable tab strip (View -> Show Tab Bar / Ctrl+B), switch..."
+      ],
+      "changelog": [
+        "Linux / UEFI / Fido ISO Library & Fetcher: New iso engine (vmcraft-core/src/iso.rs), 5 CLI/MCP commands (iso catalog|list|verify|fetch|attach), SHA-256 verification, and a dedicated ISOs...",
+        "Live VM State & Dashboard Polish: vm_list queries VBoxManage list runningvms for live RUNNING / STOPPED pills; added 4 KPI summary cards, VM search + filter chips (All, Running, VirtualBo...",
+        "In-GUI Guest Runner & Clean-Room Linux Craft Test: Run guest_exec commands and pipeline_naked_install tests directly from the VMs tab.",
+        "Modular App Architecture & Help Center: Extracted theme.rs, parsers.rs, pages_infra.rs, pages_ops.rs, modals.rs, iso_ui.rs, and help_ui.rs from app.rs; added crate sub-READMEs and PowerSh...",
+        "Verification: 60 workspace tests passing (9 app + 40 core + 11 mcp), cargo clippy -- -D warnings clean (zero warnings), cargo fmt --check clean, GitHub Actions CI green on Windows and Linux."
       ]
     },
     {
@@ -1739,14 +3048,24 @@
       "replaces": "Shopify, WooCommerce & Shopware",
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/webshopcraft",
+      "releases": "https://github.com/sandraschi/webshopcraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "webshopcraft-app",
+        "webshopcraft-core",
+        "webshopcraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Local-first D2C webshop engine with editorial HTML storefront, promo codes, EU VAT/OSS shipping zones, fulfillment workbench, and craft-biz bus integration.",
       "highlights": [
         "D2C catalog & orders (SQLite WAL): Manages products, variants, customer orders, and fulfillment status locally.",
         "Promotions & shipping zones: Evaluates discount rules and regional shipping rate tables at checkout.",
         "Storefront JSON export: Exports static catalog and storefront payloads for lightweight web frontends.",
         "Three-layer interface: Exposes operations through a --json CLI, an MCP stdio server, an optional HTTP server, and a native egui workstation."
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "wholesalecraft",
@@ -1759,14 +3078,24 @@
       "replaces": "OroCommerce, NuORDER & Shopify Plus B2B",
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/wholesalecraft",
+      "releases": "https://github.com/sandraschi/wholesalecraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "wholesalecraft-app",
+        "wholesalecraft-core",
+        "wholesalecraft-mcp"
+      ],
+      "crate_count": 3,
+      "screenshot": null,
       "desc": "Local-first B2B trade & bulk order portal with MOQ/pack-size enforcement, Standard/Silver/Gold tiers, EU VAT UID reverse-charge, and Net-30/60 credit limits.",
       "highlights": [
         "B2B wholesale catalog (SQLite WAL): Tracks bulk SKUs, minimum order quantities (MOQ), and case/pack tier pricing.",
         "EU VAT reverse-charge: Validates B2B VAT handling for cross-border European wholesale orders.",
         "Net-30 / Net-60 credit & PO workflow: Manages buyer credit limits, purchase order approvals, and invoice terms.",
         "Three-layer interface: Exposes operations through a --json CLI, an MCP stdio server, a B2B portal HTTP server, and a native egui workstation."
-      ]
+      ],
+      "changelog": null
     },
     {
       "id": "wikicraft",
@@ -1777,9 +3106,21 @@
       "icon": "📚",
       "badge": "FTS5 & ADRs",
       "replaces": "Notion Plus & Confluence",
-      "version": "v0.4.0",
+      "version": "v0.4.1",
       "github": "https://github.com/sandraschi/wikicraft",
+      "releases": "https://github.com/sandraschi/wikicraft/releases/latest",
       "installer": true,
+      "has_manual": true,
+      "crates": [
+        "wikicraft-app",
+        "wikicraft-core",
+        "wikicraft-docs",
+        "wikicraft-mcp",
+        "wikicraft-store",
+        "wikicraft-vault"
+      ],
+      "crate_count": 6,
+      "screenshot": "./media/apps/wikicraft.png",
       "desc": "Markdown documentation hub with SQLite FTS5 full-text snippet queries, wiki-link backlink extraction, and formal Architecture Decision Record state machines.",
       "highlights": [
         "Local-First SQLite WAL: Zero-cloud latency, ACID reliability, embedded single-file storage in %LOCALAPPDATA%\\wikicraft\\wikicraft.db.",
@@ -1788,6 +3129,13 @@
         "ADR Lifecycle State Machine: Formal governance of architectural decisions across proposed, accepted, rejected, and superseded states.",
         "Wiki-Link Topology Graph: Parses [[page-slug]] and [[target|label]] syntax; tracks bidirectional outgoing edges and incoming backlinks.",
         "High-Contrast Desktop Workstation (egui 0.37): Built with craft-biz-ui high-contrast tokens (WCAG 7:1 compliant), Dark/Light theme switching, structured markdown reader, live pa..."
+      ],
+      "changelog": [
+        "Vault spaces V4: semantic search. rag finds notes by meaning with a local model",
+        "rag with mode: \"hybrid\" (CLI --hybrid) fuses meaning and full-text matches by",
+        "CLI: wikicraft-mcp vault embed [--max N] makes the vectors (the model, about 130 MB, is",
+        "Vectors live in the vault index (index version 3), never in the vault folder. Watched vaults",
+        "Fix: an older WikiCraft still running (for example an MCP server an editor started before an"
       ]
     },
     {
@@ -1801,7 +3149,17 @@
       "replaces": null,
       "version": "v0.3.0",
       "github": "https://github.com/sandraschi/wincraft",
+      "releases": "https://github.com/sandraschi/wincraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "cushion-treemap",
+        "wincraft-app",
+        "wincraft-core",
+        "wincraft-mcp"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
       "desc": "Windows system utility for memory cleanup, file-lock inspection, fast file ops, and service management.",
       "highlights": [
         "Operator Guide: HELP.md -- 7-section walkthrough (Get Started, Functions, GUI/CLI/MCP Usage, Tips & Tricks, Safety Invariants, Planned Extensions, Ecosystem).",
@@ -1810,6 +3168,13 @@
         "docs/brochure/wincraft-brochure.epub -- Reflowable EPUB e-book edition compiled via bookcraft-cli convert --to epub.",
         "docs/brochure/wincraft-brochure.html -- Canonical HTML5 + inline SVG source (also launchable from the File -> Open Brochures menu in wincraft-app).",
         "View Switcher (Default: Cards): Switch between 🗂 Cards (Default), ☰ List / Table, and { } JSON (via UI toolbar or --format <cards|list|json|csv|md|txt> / --json)."
+      ],
+      "changelog": [
+        "31 MCP tools on stdio (wincraft mcp), including new MFT storage",
+        "L3 wincraft-app: 10-page egui workstation, Craft menu bar",
+        "Publishable cushion-treemap crate (squarified layout) backing",
+        "CPU audit (win_cpu_audit) and thermal diagnostics",
+        "Safety invariants unchanged: confirm: true on mutating verbs,"
       ]
     },
     {
@@ -1823,16 +3188,27 @@
       "replaces": null,
       "version": "v0.3.1",
       "github": "https://github.com/sandraschi/writercraft",
+      "releases": "https://github.com/sandraschi/writercraft/releases/latest",
       "installer": true,
+      "has_manual": false,
+      "crates": [
+        "writercraft-app",
+        "writercraft-core",
+        "writercraft-mcp",
+        "writercraft-narrative"
+      ],
+      "crate_count": 4,
+      "screenshot": null,
       "desc": "Offline writing studio for novels, screenplays (Fountain), and academic papers, with a narrative corkboard and Calibre sync.",
       "highlights": [
         "Fleet Corpus (5 Books): Interactive master-detail inspector for on-ai-takeover, on-hyperwar, on-hyperart, on-metacraft, and on-hypermind.",
         "Chapter Breakdown: Word count, Flesch-Kincaid grade level, and open [construction] flags badge per chapter.",
+        "Word Frequency Panel: Dockable right-hand panel (View menu or Ctrl+Shift+F) listing the loaded chapter's most frequent words with proportion bars, top-N control, case folding, f...",
         "Deep Chapter Analysis: Flesch Reading Ease, reading band, line-level claim ledgers, and emotional tension rating $[-1.0, +1.0]$.",
         "Anti-Claude-ese & Rhetoric Audit: Deterministic detection of 35+ signature AI tells (loadbearing, delve, tapestry, testament to, nuanced), reflexive triads ($A, B, \\text{ and }...",
-        "Continuation Engine: 3-beat dialectic scaffolding (Thesis Breach $\\to$ Physical Firewall Collision $\\to$ Irreversible Baseline) targeting core book ladders.",
-        "AI Writing Companion (\"AI Writes Next Chapter\"): Generates constrained next-chapter drafts based on author hints, target rung, and zero-slop constraints."
-      ]
+        "Continuation Engine: 3-beat dialectic scaffolding (Thesis Breach $\\to$ Physical Firewall Collision $\\to$ Irreversible Baseline) targeting core book ladders."
+      ],
+      "changelog": null
     },
     {
       "id": "xrcraft",
@@ -1845,12 +3221,24 @@
       "replaces": null,
       "version": "v0.1.0",
       "github": "https://github.com/sandraschi/xrcraft",
+      "releases": "https://github.com/sandraschi/xrcraft/releases/latest",
       "installer": false,
+      "has_manual": false,
+      "crates": [
+        "xrcraft-app",
+        "xrcraft-core",
+        "xrcraft-mcp",
+        "xrcraft-overte",
+        "xrcraft-resonite"
+      ],
+      "crate_count": 5,
+      "screenshot": null,
       "desc": "Build and run XR worlds from an agent, the command line, or a small desktop window.",
       "highlights": [
         "Domain admin API (domain-server, port 40100): node status, content backups,",
         "Bridge: a small script (crates/xrcraft-overte/assets/overte-bridge.js) that XRCraft"
-      ]
+      ],
+      "changelog": null
     }
   ]
 }

@@ -88,7 +88,7 @@
     <div class="max-w-5xl mx-auto px-6 relative z-10 text-center">
       <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-studio-400/10 border border-studio-400/30 text-studio-400 font-mono text-xs font-semibold uppercase tracking-wider mb-6">
         <span class="w-2 h-2 rounded-full bg-studio-400 animate-pulse"></span>
-        Founding Members: DJCraft &amp; SynthCraft
+        Founding Members: DJCraft, SynthCraft &amp; OrganCraft
       </div>
 
       <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-[1.1] mb-6">
@@ -117,7 +117,7 @@
         </div>
       </div>
 
-      <div id="studio-grid" class="grid md:grid-cols-2 gap-6"></div>
+      <div id="studio-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     </div>
   </section>
 
@@ -259,10 +259,18 @@
       `,
       synthcraft: `
         <p class="text-sm text-slate-300 leading-relaxed mb-3">
-          <strong>Five decades of iconic electronic instruments</strong> in one fast, local-first studio. Patch a virtual 3U <a href="./studio-glossary.html#vcv-rack" class="text-studio-400 underline decoration-studio-400/40">Eurorack modular wall</a>, jam on a <a href="./studio-glossary.html#acid-fm-granular" class="text-amber-300 underline decoration-amber-300/40">64-step acid sequencer &amp; TR-808/909 drum machine</a>, play a full cathedral pipe organ, or sculpt modern textures with <a href="./studio-glossary.html#acid-fm-granular" class="text-amber-300 underline decoration-amber-300/40">6-op FM, granular clouds, Neural DDSP</a>, and a <a href="./studio-glossary.html#vocoder" class="text-studio-400 underline decoration-studio-400/40">16-band analog vocoder</a>.
+          <strong>Five decades of iconic electronic instruments</strong> in one fast, local-first studio. Patch a virtual 3U <a href="./studio-glossary.html#vcv-rack" class="text-studio-400 underline decoration-studio-400/40">Eurorack modular wall</a>, jam on a <a href="./studio-glossary.html#acid-fm-granular" class="text-amber-300 underline decoration-amber-300/40">64-step acid &amp; Euclidean sequencer</a>, play a full cathedral pipe organ, or sculpt modern textures with <a href="./studio-glossary.html#acid-fm-granular" class="text-amber-300 underline decoration-amber-300/40">6-op FM, granular clouds, Neural DDSP</a>, and a <a href="./studio-glossary.html#vocoder" class="text-studio-400 underline decoration-studio-400/40">16-band analog vocoder</a>.
         </p>
         <p class="text-sm text-slate-300 leading-relaxed mb-4">
           Play it standalone on your desktop, drop it straight into REAPER, SoundCraft, or Bitwig as a native <a href="./studio-glossary.html#clap" class="text-brand-400 underline decoration-brand-400/40">CLAP 1.2.2 plugin</a> with <a href="./studio-glossary.html#mpe-polymod" class="text-brand-400 underline decoration-brand-400/40">MPE &amp; Poly-Mod</a>, load it natively inside <a href="./studio-glossary.html#vcv-rack" class="text-studio-400 underline decoration-studio-400/40">VCV Rack 2</a>, or bridge it directly to DJCraft decks for live beatgrid-locked stem forging.
+        </p>
+      `,
+      organcraft: `
+        <p class="text-sm text-slate-300 leading-relaxed mb-3">
+          A <strong>9-crate pure-Rust virtual pipe organ workstation</strong> and Hauptwerk/GrandOrgue ODF engine. Perform multi-manual baroque and symphonic registrations with windchest physics, couplers, tremulants, full Edit Undo/Redo, and zero cloud bloat.
+        </p>
+        <p class="text-sm text-slate-300 leading-relaxed mb-4">
+          Runs standalone or directly inside REAPER / SoundCraft via its native <a href="./studio-glossary.html#clap" class="text-brand-400 underline decoration-brand-400/40">CLAP egui-baseview GUI</a>, and ships with a 6-assembly DIY MIDI pedalboard hardware manifest for MakerCraft plus an A5 PDF + EPUB 3 Owner's Manual.
         </p>
       `
     };
@@ -271,34 +279,38 @@
       const grid = document.getElementById('studio-grid');
       const meta = document.getElementById('studio-meta');
       try {
-        const res = await fetch('./data/studio-apps.json');
+        const res = await fetch('./data/studio-apps.json', { cache: 'no-store' });
         const data = await res.json();
-        meta.textContent = `${data.count} founding Studio Craft applications synced from local fleet`;
+        meta.textContent = `${data.count} flagship Studio Craft instruments synced from local fleet`;
         grid.innerHTML = data.apps.map(app => {
           const descHtml = RICH_DESCS[app.id] || `<p class="text-sm text-slate-300 leading-relaxed mb-4">${app.desc}</p>`;
           const highlights = (app.highlights || []).slice(0, 4).map(h =>
             `<li class="text-xs text-slate-400 leading-relaxed">&bull; ${h}</li>`
           ).join('');
+          const shotHtml = app.screenshot
+            ? `<a href="./app.html?id=${encodeURIComponent(app.id)}" class="block mb-5 rounded-xl overflow-hidden border border-white/10 bg-slate-950"><img src="${app.screenshot}" alt="${app.name} screenshot" class="w-full h-44 object-cover object-top hover:scale-[1.02] transition-transform" /></a>`
+            : '';
           return `
-            <div class="glass-panel rounded-2xl p-7 flex flex-col justify-between border border-white/10 hover:border-studio-400/50 transition-all">
+            <div class="glass-panel rounded-2xl p-6 flex flex-col justify-between border border-white/10 hover:border-studio-400/50 transition-all">
               <div>
+                ${shotHtml}
                 <div class="flex items-start justify-between gap-3 mb-4">
                   <div class="flex items-center gap-3">
-                    <div class="w-12 h-12 rounded-xl bg-studio-500/15 border border-studio-400/30 flex items-center justify-center text-2xl">${app.icon || '🎛️'}</div>
+                    <div class="w-11 h-11 rounded-xl bg-studio-500/15 border border-studio-400/30 flex items-center justify-center text-2xl shrink-0">${app.icon || '🎛️'}</div>
                     <div>
                       <h3 class="text-xl font-extrabold text-white">${app.name}</h3>
                       <div class="text-xs font-mono text-studio-400">${app.badge || 'Studio Craft'} ${app.version ? '&bull; ' + app.version : ''}</div>
                     </div>
                   </div>
-                  ${app.replaces ? `<span class="text-[11px] font-mono px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-slate-300">Replaces ${app.replaces}</span>` : ''}
                 </div>
+                ${app.replaces ? `<div class="text-[11px] font-mono text-slate-400 mb-3">Replaces ${app.replaces}${app.crate_count ? ' &bull; ' + app.crate_count + ' crates' : ''}</div>` : ''}
                 ${descHtml}
                 ${highlights ? `<ul class="space-y-1.5 mb-5">${highlights}</ul>` : ''}
               </div>
-              <div class="flex items-center gap-3 pt-4 border-t border-white/10">
+              <div class="flex flex-wrap items-center gap-2.5 pt-4 border-t border-white/10">
                 <a href="./app.html?id=${encodeURIComponent(app.id)}" class="px-4 py-2 rounded-xl bg-studio-500 hover:bg-studio-400 text-white font-bold text-xs transition-colors">Inspect App &rarr;</a>
-                <a href="./studio-glossary.html" class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 font-semibold text-xs transition-colors">Glossary</a>
-                <a href="${app.github}" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-200 font-semibold text-xs transition-colors">GitHub Repo</a>
+                <a href="${app.releases || app.github + '/releases/latest'}" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-400/30 text-emerald-300 font-semibold text-xs transition-colors">Release</a>
+                <a href="${app.github}" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-200 font-semibold text-xs transition-colors">GitHub</a>
               </div>
             </div>
           `;

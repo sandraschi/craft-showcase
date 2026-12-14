@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T11:09:13+01:00",
-  "count": 2,
+  "generated_at": "2026-12-14T20:53:19+01:00",
+  "count": 3,
   "apps": [
     {
       "id": "djcraft",
@@ -11,11 +11,81 @@
       "icon": "🎧",
       "badge": "4-Deck Booth + 9 Skins",
       "replaces": "Rekordbox, Serato & Traktor",
-      "version": "v0.4.0",
+      "version": "v0.5.0",
       "github": "https://github.com/sandraschi/djcraft",
+      "releases": "https://github.com/sandraschi/djcraft/releases/latest",
       "installer": true,
-      "desc": "A complete 4-deck live DJ performance booth built in pure Rust for rock-solid, zero-glitches sets. Mix tracks with real-time stem isolation (mute vocals, drums, or bass on the fly), match musical keys with harmonic mixing, drive club DMX512 lighting and live deck video FX, import existing Rekordbox or Traktor libraries, map any USB MIDI controller, and switch between 9 bespoke GPU-rendered studio skins including Star Trek LCARS, Baroque Velvet & Gold, and Synthwave Outrun.",
-      "highlights": []
+      "has_manual": true,
+      "crates": [
+        "djcraft-app",
+        "djcraft-audio",
+        "djcraft-core",
+        "djcraft-mcp",
+        "djcraft-stems",
+        "djcraft-wasm"
+      ],
+      "crate_count": 6,
+      "screenshot": "./media/apps/djcraft.png",
+      "desc": "A complete 4-deck live DJ performance booth built in pure Rust for rock-solid, zero-glitch sets. Mix tracks with real-time stem isolation, Camelot harmonic mixing, club DMX512 lighting, live deck video FX, Rekordbox/Traktor library import, USB MIDI controller mapping, and 9 bespoke GPU-rendered skins including Star Trek LCARS and Baroque Gold.",
+      "highlights": [
+        "4 independent decks with real-time 4-stem separation (vocals, drums, bass, other) and beat-synced looping",
+        "Camelot Wheel harmonic transition planner, BPM/key analyzer, crate management, and ID3 batch tagging",
+        "Live hardware integration: USB MIDI controllers with LED feedback, DVS timecode probe, Ableton Link, and DMX512 lighting",
+        "9 GPU-rendered studio skins (LCARS, Baroque Velvet & Gold, Synthwave Outrun, Daylight) plus live deck video FX",
+        "45+ MCP tools for agentic set planning, crate queries, stem separation, and live mixer/deck dispatch",
+        "Zero cloud accounts, zero subscriptions — native Windows WASAPI low-latency audio engine"
+      ],
+      "changelog": [
+        "style: cargo fmt for midi.rs and stems ops.rs",
+        "chore(booklet): vendor self-contained booklet/EPUB generator and refresh clean PDF",
+        "docs(booklet): add parallel EPUB 3 Owner's Manual and prominent README links",
+        "docs(booklet): add 18-page A5 DesignCraft Owner's Manual with inline UI screenshots",
+        "fix(start): make PowerShell 5.1 find its own modules again"
+      ]
+    },
+    {
+      "id": "organcraft",
+      "name": "OrganCraft",
+      "repo": "organcraft",
+      "suite": "studio",
+      "cat": "studio",
+      "icon": "⛪",
+      "badge": "Pipe Organ + CLAP GUI",
+      "replaces": "Hauptwerk & GrandOrgue",
+      "version": "v0.4.0",
+      "github": "https://github.com/sandraschi/organcraft",
+      "releases": "https://github.com/sandraschi/organcraft/releases/latest",
+      "installer": true,
+      "has_manual": true,
+      "crates": [
+        "craft-kanban",
+        "organcraft-ai",
+        "organcraft-app",
+        "organcraft-capture",
+        "organcraft-clap",
+        "organcraft-core",
+        "organcraft-dsp",
+        "organcraft-mcp",
+        "organcraft-odf"
+      ],
+      "crate_count": 9,
+      "screenshot": "./media/apps/organcraft.png",
+      "desc": "A 9-crate pure-Rust virtual pipe organ workstation and GrandOrgue/Hauptwerk ODF engine. Play multi-manual baroque and symphonic organs with realistic windchest physics, convolution reverb, native egui-baseview CLAP plugin GUI, full stop Undo/Redo, and an integrated MakerCraft hardware pedalboard build manifest.",
+      "highlights": [
+        "9-crate pure-Rust pipe organ architecture with multi-manual console, stop draws, couplers, tremulants, and expression swells",
+        "Native egui-baseview CLAP plugin GUI editor so the full organ console runs directly inside REAPER or SoundCraft",
+        "Full Edit menu Undo/Redo for stop registrations, combination pistons, and temperament/tuning presets",
+        "GrandOrgue ODF sample-set compatibility alongside built-in baroque/cathedral synthesis voices",
+        "Includes 6-assembly DIY MIDI pedalboard hardware build manifest ready for MakerCraft fabrication",
+        "Ships with native Windows installer, MCP/CLI server, and A5 PDF + EPUB 3 Owner's Manual"
+      ],
+      "changelog": [
+        "hardware(pedalboard): build manifest in six assemblies for MakerCraft",
+        "´╗┐docs: HELP and CHANGELOG for Edit menu Undo/Redo",
+        "app: Edit menu Undo/Redo of stop changes; specs for delegated gaps",
+        "clap: control port grows from 14 to 21 commands",
+        "feat(core,clap): switch panel in the plug-in editor, saved with the project"
+      ]
     },
     {
       "id": "synthcraft",
@@ -26,11 +96,38 @@
       "icon": "🎹",
       "badge": "14 Workbenches + CLAP",
       "replaces": "Serum, VCV Pro & Hardware Rigs",
-      "version": "v0.6.0",
+      "version": "v0.7.0",
       "github": "https://github.com/sandraschi/synthcraft",
+      "releases": "https://github.com/sandraschi/synthcraft/releases/latest",
       "installer": true,
-      "desc": "Five decades of electronic instruments under one fast, local-first roof: patch a virtual 3U Eurorack modular wall, jam on a 64-step acid bassline sequencer and TR-808/909 drum machine, play a cathedral pipe organ, or sculpt futuristic textures with 6-op FM, granular clouds, a 16-band vocoder, and Neural DDSP acoustic modeling. Runs standalone, drops straight into REAPER or SoundCraft as a native CLAP 1.2.2 plugin, loads directly inside VCV Rack 2, and syncs live to DJCraft decks.",
-      "highlights": []
+      "has_manual": true,
+      "crates": [
+        "synthcraft-app",
+        "synthcraft-clap",
+        "synthcraft-clap-host",
+        "synthcraft-core",
+        "synthcraft-ffi",
+        "synthcraft-mcp",
+        "synthcraft-wasm"
+      ],
+      "crate_count": 7,
+      "screenshot": "./media/apps/synthcraft.png",
+      "desc": "Five decades of electronic instruments in one fast, pure-Rust studio: patch a virtual 3U Eurorack modular wall, drive a 64-step acid and Euclidean rhythm sequencer, sculpt 6-op FM, granular clouds, physical modeling, and Neural DDSP timbres, load directly inside DAWs as a native CLAP 1.2.2 plugin, and bridge live to VCV Rack 2 and DJCraft.",
+      "highlights": [
+        "14 integrated workbenches: 3U Eurorack modular rack, 6-op FM + unison, MSEG dual-filter, granular/spectral, physical WDF, and Neural DDSP",
+        "Live step sequencer with Euclidean rhythm generator, arpeggiator, microtonal tuning, and MIDI depot import/export",
+        "Native CLAP 1.2.2 plugin export & host scanner plus live VCV Rack 2 bridge (:11265) for real-time module/cable control",
+        "Direct stem forge into DJCraft decks, WAV rendering, real-time FFT spectrum analysis, and GenoPatch evolution",
+        "65+ MCP tools for headless patch design, rack cabling, spectrum verification, and automated sound demos",
+        "Ships with cross-platform Windows/Linux/macOS CI and A5 PDF + EPUB 3 Owner's Manual"
+      ],
+      "changelog": [
+        "docs(help): HELP.md gets the seven Help Center sections",
+        "feat(sequencer): add original live step script and euclid rhythm commands",
+        "synthcraft: organ MIDI folder comes from SYNTHCRAFT_ORGAN_MIDI_DIR",
+        "docs(booklet): add parallel EPUB 3 Owner's Manual and prominent README links",
+        "docs(booklet): embed inline UI screenshots directly on explained workbench pages"
+      ]
     }
   ]
 }

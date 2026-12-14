@@ -243,18 +243,29 @@
       }
       emptyState.classList.add("hidden");
 
+      filtered.sort((a, b) => {
+        const aScore = (a.screenshot ? 2 : 0) + (a.replaces ? 1 : 0);
+        const bScore = (b.screenshot ? 2 : 0) + (b.replaces ? 1 : 0);
+        if (bScore !== aScore) return bScore - aScore;
+        return a.name.localeCompare(b.name);
+      });
+
       for (const app of filtered) {
         const card = document.createElement("div");
         card.className = "glass-panel p-6 rounded-2xl hover:border-diy-400/50 transition-all group flex flex-col justify-between cursor-pointer";
         const detailUrl = `./app.html?id=${encodeURIComponent(app.id || app.repo)}`;
-        const verTag = app.version ? `<span class="text-slate-400">${app.version}</span>` : `<span class="text-emerald-400">local-first</span>`;
+        const verTag = app.version ? `<span class="text-emerald-400">${app.version}</span>` : `<span class="text-slate-400">local-first</span>`;
         const ghUrl = app.github || `https://github.com/sandraschi/${app.repo}`;
+        const shotThumb = app.screenshot
+          ? `<div class="mb-4 rounded-xl overflow-hidden border border-white/10 bg-slate-950"><img src="${app.screenshot}" alt="${app.name} preview" loading="lazy" class="w-full h-36 object-cover object-top group-hover:scale-[1.02] transition-transform" /></div>`
+          : "";
         card.addEventListener("click", (e) => {
           if (e.target.closest("a")) return;
           window.location.href = detailUrl;
         });
         card.innerHTML = `
           <div>
+            ${shotThumb}
             <div class="flex items-center justify-between mb-3">
               <span class="text-2xl">${app.icon}</span>
               <span class="text-xs font-bold font-mono text-diy-400 bg-diy-400/10 px-2.5 py-1 rounded">${app.badge}</span>

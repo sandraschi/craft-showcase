@@ -108,6 +108,10 @@
           </div>
 
           <div class="flex flex-wrap gap-3">
+            <a id="app-releases" href="#" target="_blank" rel="noopener noreferrer"
+              class="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm transition-colors shadow-lg shadow-emerald-500/20">
+              Latest Release ↗
+            </a>
             <a id="app-github" href="#" target="_blank" rel="noopener noreferrer"
               class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm transition-colors border border-white/10">
               View on GitHub ↗
@@ -120,6 +124,42 @@
         </div>
 
         <p id="app-desc" class="text-lg text-slate-200 leading-relaxed mt-6"></p>
+
+        <!-- Live Spec Strip -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-6 pt-6 border-t border-white/10">
+          <div class="bg-slate-950/60 border border-white/10 rounded-xl p-3.5">
+            <div class="text-[11px] font-mono uppercase text-slate-400">Version</div>
+            <div id="spec-version" class="text-sm font-bold text-emerald-400 mt-0.5 font-mono">pure Rust</div>
+          </div>
+          <div class="bg-slate-950/60 border border-white/10 rounded-xl p-3.5">
+            <div class="text-[11px] font-mono uppercase text-slate-400">Architecture</div>
+            <div id="spec-crates" class="text-sm font-bold text-white mt-0.5 font-mono">3-Tier Rust</div>
+          </div>
+          <div class="bg-slate-950/60 border border-white/10 rounded-xl p-3.5">
+            <div class="text-[11px] font-mono uppercase text-slate-400">Interfaces</div>
+            <div class="text-sm font-bold text-brand-400 mt-0.5 font-mono">egui • CLI • MCP</div>
+          </div>
+          <div class="bg-slate-950/60 border border-white/10 rounded-xl p-3.5">
+            <div class="text-[11px] font-mono uppercase text-slate-400">Docs &amp; License</div>
+            <div id="spec-manual" class="text-sm font-bold text-slate-200 mt-0.5 font-mono">MIT / Apache-2.0</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Real App Screenshot Showcase -->
+      <div id="shot-panel" class="hidden glass-panel p-3 rounded-3xl border border-white/10 shadow-2xl">
+        <div class="bg-slate-900/90 px-4 py-2.5 rounded-t-2xl flex items-center justify-between border-b border-white/10">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+            <span id="shot-caption" class="text-xs font-mono text-slate-400 ml-2">Live Native Desktop Capture</span>
+          </div>
+          <a id="shot-full" href="#" target="_blank" rel="noopener" class="text-xs font-mono text-brand-400 hover:underline">Open Full Size ↗</a>
+        </div>
+        <div class="bg-slate-950 rounded-b-2xl overflow-hidden">
+          <img id="app-shot" src="" alt="" class="w-full h-auto block max-h-[560px] object-contain mx-auto" />
+        </div>
       </div>
 
       <!-- Capabilities & Local-First Grid -->
@@ -130,16 +170,20 @@
         </div>
 
         <div class="glass-panel p-7 rounded-2xl space-y-4">
-          <h2 class="text-lg font-bold text-white">How It Runs</h2>
+          <h2 class="text-lg font-bold text-white">Architecture &amp; Quickstart</h2>
           <p class="text-sm text-slate-300 leading-relaxed">
             Built in pure Rust with a local SQLite / file store, a scriptable CLI, an MCP server for AI assistants, and a native <code class="font-mono text-brand-400">egui</code> desktop window.
           </p>
+          <div id="crate-pills-wrap" class="hidden pt-2">
+            <div class="text-xs font-mono text-slate-400 mb-2">Workspace Crates:</div>
+            <div id="crate-pills" class="flex flex-wrap gap-1.5"></div>
+          </div>
           <div class="text-xs font-mono text-slate-400 space-y-2 border-t border-white/10 pt-4">
             <div>Repository: <span id="app-repo" class="text-slate-200"></span></div>
             <div>Data model: <span class="text-emerald-400">Local-first • Offline-ready • Optional airgap</span></div>
           </div>
           <div id="install-box" class="hidden border-t border-white/10 pt-4">
-            <div class="text-xs font-mono text-slate-400 mb-2">Windows Installer:</div>
+            <div class="text-xs font-mono text-slate-400 mb-2">Windows Installer / Launch:</div>
             <code class="block text-xs font-mono bg-slate-950 border border-white/10 rounded-lg p-3 text-emerald-400 overflow-x-auto">
               powershell -NoProfile -ExecutionPolicy Bypass -File scripts\install-craft.ps1
             </code>
@@ -150,6 +194,15 @@
             </a>
           </div>
         </div>
+      </div>
+
+      <!-- Latest Release Notes (populated from CHANGELOG_LATEST.md) -->
+      <div id="changelog-panel" class="hidden glass-panel p-7 rounded-2xl border border-white/10">
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="text-lg font-bold text-white">Latest Release Highlights</h2>
+          <a id="changelog-rel-link" href="#" target="_blank" rel="noopener" class="text-xs font-mono text-emerald-400 hover:underline">Download Release Assets ↗</a>
+        </div>
+        <ul id="app-changelog" class="space-y-2.5 text-sm text-slate-300"></ul>
       </div>
 
       <!-- Prev / Next Navigation -->
@@ -213,8 +266,47 @@
         document.getElementById("app-badge").textContent = app.badge || "Local-First";
         document.getElementById("app-version").textContent = app.version || "pure Rust";
         document.getElementById("app-desc").textContent = app.desc;
-        document.getElementById("app-github").href = app.github || `https://github.com/sandraschi/${app.repo}`;
+        const ghUrl = app.github || `https://github.com/sandraschi/${app.repo}`;
+        const relUrl = app.releases || `${ghUrl}/releases/latest`;
+        document.getElementById("app-github").href = ghUrl;
+        document.getElementById("app-releases").href = relUrl;
         document.getElementById("app-repo").textContent = `sandraschi/${app.repo}`;
+        document.getElementById("spec-version").textContent = app.version || "pure Rust";
+        document.getElementById("spec-crates").textContent = app.crate_count ? `${app.crate_count} Rust crates` : "Pure Rust";
+        document.getElementById("spec-manual").textContent = app.has_manual ? "PDF + EPUB Manual" : "MIT / Apache-2.0";
+
+        if (app.screenshot) {
+          const shotPanel = document.getElementById("shot-panel");
+          const img = document.getElementById("app-shot");
+          img.src = app.screenshot;
+          img.alt = `${app.name} desktop screenshot`;
+          document.getElementById("shot-caption").textContent = `${app.name} ${app.version || ""} — Live Native Desktop Capture`;
+          document.getElementById("shot-full").href = app.screenshot;
+          shotPanel.classList.remove("hidden");
+        }
+
+        if (app.crates && app.crates.length > 0) {
+          const pills = document.getElementById("crate-pills");
+          for (const c of app.crates) {
+            const span = document.createElement("span");
+            span.className = "text-[11px] font-mono px-2 py-0.5 rounded bg-slate-900 border border-white/10 text-slate-300";
+            span.textContent = c;
+            pills.appendChild(span);
+          }
+          document.getElementById("crate-pills-wrap").classList.remove("hidden");
+        }
+
+        if (app.changelog && app.changelog.length > 0) {
+          const clUl = document.getElementById("app-changelog");
+          document.getElementById("changelog-rel-link").href = relUrl;
+          for (const note of app.changelog) {
+            const li = document.createElement("li");
+            li.className = "flex items-start gap-2.5";
+            li.innerHTML = `<span class="text-brand-400 mt-0.5">•</span><span>${note}</span>`;
+            clUl.appendChild(li);
+          }
+          document.getElementById("changelog-panel").classList.remove("hidden");
+        }
 
         if (app.replaces) {
           const rep = document.getElementById("app-replaces");
