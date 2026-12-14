@@ -157,7 +157,130 @@ def add_image(steps: list, spread: int, rect: list[float], img_path: Path | None
     steps.append({"command": "place.drop", "params": {"spread": spread, "x": rect[0], "y": rect[1], "rect": rect}})
 
 
-def build_designcraft_steps(chapters: list[dict], cover_img: Path, shots: list[Path]) -> list[dict]:
+def generate_cover_assets(shots: list[Path], out_hero: Path, out_collage: Path) -> None:
+    """Generate an editorial hero backdrop and a framed 2x2 showcase collage."""
+    from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+    # 1. Hero backdrop (A5 width 420pt x 198pt at 4x = 1680 x 792)
+    hw, hh = 1680, 792
+    hero = Image.new("RGB", (hw, hh), (17, 24, 39))
+    draw = ImageDraw.Draw(hero)
+    # Subtle vertical slate-indigo gradient
+    for y in range(hh):
+        t = y / max(hh - 1, 1)
+        r = int(15 + (28 - 15) * t)
+        g = int(23 + (39 - 23) * t)
+        b = int(42 + (66 - 42) * t)
+        draw.line([(0, y), (hw, y)], fill=(r, g, b))
+    # Subtle architectural blueprint grid
+    grid = Image.new("RGBA", (hw, hh), (0, 0, 0, 0))
+    gdraw = ImageDraw.Draw(grid)
+    for gx in range(0, hw, 48):
+        gdraw.line([(gx, 0), (gx, hh)], fill=(148, 163, 184, 18), width=1)
+    for gy in range(0, hh, 48):
+        gdraw.line([(0, gy), (hw, gy)], fill=(148, 163, 184, 18), width=1)
+    # Soft warm-amber and cyan studio glows on the right
+    glow = Image.new("RGBA", (hw, hh), (0, 0, 0, 0))
+    gl_draw = ImageDraw.Draw(glow)
+    gl_draw.ellipse([hw - 680, -180, hw + 180, 560], fill=(245, 158, 11, 52))
+    gl_draw.ellipse([hw - 980, 180, hw - 160, 860], fill=(56, 189, 248, 34))
+    glow = glow.filter(ImageFilter.GaussianBlur(radius=90))
+    hero_rgba = Image.alpha_composite(hero.convert("RGBA"), grid)
+    hero_rgba = Image.alpha_composite(hero_rgba, glow)
+    # Crisp left amber editorial rule
+    adraw = ImageDraw.Draw(hero_rgba)
+    adraw.rectangle([0, 0, 22, hh], fill=(245, 158, 11, 255))
+    adraw.rectangle([0, hh - 10, hw, hh], fill=(245, 158, 11, 255))
+    hero_rgba.convert("RGB").save(out_hero, "PNG")
+
+    # 2. Framed 2x2 showcase collage on warm ivory canvas (1456 x 1128)
+    cw, ch = 1456, 1128
+    bg_color = (248, 245, 238)  # #F8F5EE warm ivory matching SoftCream
+    canvas = Image.new("RGBA", (cw, ch), (*bg_color, 255))
+
+    def _find_shot(substr: str, fallback_idx: int) -> Path | None:
+        for s in shots:
+            if substr in s.name.lower():
+                return s
+        return shots[fallback_idx] if fallback_idx < len(shots) else None
+
+    panels = [
+        (_find_shot("synthcraft", 0), "SynthCraft", "Modular Synth & DSP", None),
+        (_find_shot("djcraft", 5), "DJCraft", "Live LCARS Console", None),
+        (_find_shot("smbcraft", 1), "SMBCraft", "16-App Back-Office", None),
+        # GISCraft bright Vienna OSM map + Layers sidebar (no dark muddy CelCraft crop)
+        (_find_shot("giscraft", 10), "GISCraft", "Offline Desktop GIS", (0.0, 0.0, 1.0, 0.88)),
+    ]
+
+    pad = 24
+    gutter = 32
+    card_w = (cw - 2 * pad - gutter) // 2
+    card_h = (ch - 2 * pad - gutter) // 2
+    cap_h = 56
+    img_h = card_h - cap_h
+    radius = 18
+
+    try:
+        font_title = ImageFont.truetype(r"C:\Windows\Fonts\segoeuib.ttf", 22)
+        font_sub = ImageFont.truetype(r"C:\Windows\Fonts\segoeui.ttf", 18)
+    except OSError:
+        font_title = ImageFont.load_default()
+        font_sub = ImageFont.load_default()
+
+    for idx, (shot_path, name, subtitle, crop_box) in enumerate(panels):
+        col = idx % 2
+        row = idx // 2
+        x0 = pad + col * (card_w + gutter)
+        y0 = pad + row * (card_h + gutter)
+
+        # Soft drop shadow
+        shadow = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+        sdraw = ImageDraw.Draw(shadow)
+        sdraw.rounded_rectangle([x0 + 4, y0 + 8, x0 + card_w + 4, y0 + card_h + 8], radius=radius, fill=(15, 23, 42, 42))
+        shadow = shadow.filter(ImageFilter.GaussianBlur(radius=12))
+        canvas = Image.alpha_composite(canvas, shadow)
+
+        # Card container
+        card = Image.new("RGBA", (card_w, card_h), (255, 255, 255, 255))
+        if shot_path is not None and shot_path.exists():
+            im = Image.open(shot_path).convert("RGB")
+            if crop_box is not None:
+                iw, ih = im.size
+                im = im.crop((int(iw * crop_box[0]), int(ih * crop_box[1]), int(iw * crop_box[2]), int(ih * crop_box[3])))
+            # Center-fill aspect crop to (card_w, img_h)
+            target_ratio = card_w / img_h
+            src_ratio = im.width / im.height
+            if src_ratio > target_ratio:
+                new_w = int(im.height * target_ratio)
+                left = (im.width - new_w) // 2
+                im = im.crop((left, 0, left + new_w, im.height))
+            else:
+                new_h = int(im.width / target_ratio)
+                im = im.crop((0, 0, im.width, new_h))
+            im = im.resize((card_w, img_h), Image.Resampling.LANCZOS)
+            card.paste(im, (0, 0))
+
+        # Caption bar at bottom of card
+        cdraw = ImageDraw.Draw(card)
+        cdraw.rectangle([0, img_h, card_w, card_h], fill=(255, 255, 255, 255))
+        cdraw.line([(0, img_h), (card_w, img_h)], fill=(226, 232, 240, 255), width=2)
+        cdraw.ellipse([16, img_h + 21, 28, img_h + 33], fill=(245, 158, 11, 255))
+        cdraw.text((38, img_h + 14), name, fill=(15, 23, 42, 255), font=font_title)
+        sub_bbox = cdraw.textbbox((0, 0), subtitle, font=font_sub)
+        sub_w = sub_bbox[2] - sub_bbox[0]
+        cdraw.text((card_w - sub_w - 18, img_h + 17), subtitle, fill=(100, 116, 139, 255), font=font_sub)
+
+        # Rounded mask + subtle border
+        mask = Image.new("L", (card_w, card_h), 0)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, card_w - 1, card_h - 1], radius=radius, fill=255)
+        canvas.paste(card, (x0, y0), mask)
+        bdraw = ImageDraw.Draw(canvas)
+        bdraw.rounded_rectangle([x0, y0, x0 + card_w - 1, y0 + card_h - 1], radius=radius, outline=(203, 213, 225, 255), width=2)
+
+    canvas.convert("RGB").save(out_collage, "PNG")
+
+
+def build_designcraft_steps(chapters: list[dict], cover_hero: Path, cover_img: Path, shots: list[Path]) -> list[dict]:
     # Cover + TOC + Visual Fleet Tour + 2 pages per chapter (24) + Back Cover = 28 pages
     total_pages = 3 + (len(chapters) * 2) + 1
     steps: list[dict] = [
@@ -176,21 +299,50 @@ def build_designcraft_steps(chapters: list[dict], cover_img: Path, shots: list[P
         },
         {"command": "swatch.create", "params": {"name": "Obsidian", "color": "#101622"}},
         {"command": "swatch.create", "params": {"name": "WarmAmber", "color": "#F59E0B"}},
-        {"command": "swatch.create", "params": {"name": "CoverCream", "color": "#F1F5F9"}},
-        {"command": "swatch.create", "params": {"name": "SoftCream", "color": "#F5F2EA"}},
+        {"command": "swatch.create", "params": {"name": "SoftGold", "color": "#FCD34D"}},
+        {"command": "swatch.create", "params": {"name": "CoverCream", "color": "#E2E8F0"}},
+        {"command": "swatch.create", "params": {"name": "SoftCream", "color": "#F8F5EE"}},
+        {"command": "swatch.create", "params": {"name": "WarmStone", "color": "#EFECE4"}},
+        {"command": "swatch.create", "params": {"name": "StoneRule", "color": "#D6D1C4"}},
         {"command": "swatch.create", "params": {"name": "TintCyan", "color": "#EBF5FB"}},
         {"command": "swatch.create", "params": {"name": "InkDark", "color": "#141A26"}},
         {"command": "swatch.create", "params": {"name": "MutedSlate", "color": "#4B5563"}},
         {
             "command": "style.paragraph.create",
             "params": {
-                "name": "CoverTitle",
+                "name": "CoverKicker",
                 "chars": {
                     "fontFamily": "Segoe UI",
                     "fontStyle": "Bold",
-                    "size": 24,
-                    "leading": {"kind": "points", "value": 28},
+                    "size": 8.2,
+                    "leading": {"kind": "points", "value": 11},
+                    "fill": "WarmAmber",
+                },
+            },
+        },
+        {
+            "command": "style.paragraph.create",
+            "params": {
+                "name": "CoverTitle",
+                "chars": {
+                    "fontFamily": "Georgia",
+                    "fontStyle": "Bold",
+                    "size": 27,
+                    "leading": {"kind": "points", "value": 31},
                     "fill": "[Paper]",
+                },
+            },
+        },
+        {
+            "command": "style.paragraph.create",
+            "params": {
+                "name": "CoverSubtitle",
+                "chars": {
+                    "fontFamily": "Segoe UI",
+                    "fontStyle": "Bold",
+                    "size": 12.5,
+                    "leading": {"kind": "points", "value": 16},
+                    "fill": "SoftGold",
                 },
             },
         },
@@ -200,8 +352,8 @@ def build_designcraft_steps(chapters: list[dict], cover_img: Path, shots: list[P
                 "name": "CoverSub",
                 "chars": {
                     "fontFamily": "Segoe UI",
-                    "size": 10.2,
-                    "leading": {"kind": "points", "value": 14.5},
+                    "size": 9.4,
+                    "leading": {"kind": "points", "value": 13.8},
                     "fill": "CoverCream",
                 },
             },
@@ -269,18 +421,22 @@ def build_designcraft_steps(chapters: list[dict], cover_img: Path, shots: list[P
         },
     ]
 
-    # Page 1: Cover
-    add_rect(steps, 0, [0, 0, W, 200], "Obsidian")
-    add_rect(steps, 0, [0, 200, W, 206], "WarmAmber")
-    add_text(steps, 0, [M, 32, W - M, 102], f"{SHORT_TITLE}\n{SUBTITLE}", "CoverTitle")
-    add_text(steps, 0, [M, 112, W - M, 188], TAGLINE, "CoverSub")
-    add_image(steps, 0, [M, 222, W - M, 488], cover_img)
+    # Page 1: Editorial Cover
+    add_rect(steps, 0, [0, 0, W, H], "SoftCream")
+    add_image(steps, 0, [0, 0, W, 198], cover_hero)
+    add_text(steps, 0, [M + 4, 24, W - M, 40], "STORYTOLD ARTCRAFT  |  FIELD MANUAL", "CoverKicker")
+    add_text(steps, 0, [M + 4, 44, W - M, 84], "CraftApp Making", "CoverTitle")
+    add_text(steps, 0, [M + 4, 84, W - M, 108], "An Illustrated Primer", "CoverSubtitle")
+    add_text(steps, 0, [M + 4, 118, W - M, 184], TAGLINE, "CoverSub")
+    add_image(steps, 0, [M - 4, 212, W - M + 4, 502], cover_img)
+    add_rect(steps, 0, [0, 518, W, 519.5], "StoneRule")
+    add_rect(steps, 0, [0, 519.5, W, H], "WarmStone")
     add_text(
         steps,
         0,
-        [M, 512, W - M, 566],
-        f"Edition {VERSION}  |  github.com/sandraschi/craft-showcase\n"
-        "Typeset natively with Storytold DesignCraft  |  Parallel EPUB 3 edition available",
+        [M, 532, W - M, 578],
+        f"Edition {VERSION}  |  Pure Rust, egui, SQLite WAL & MCP 2026-07-28\n"
+        "github.com/sandraschi/craft-showcase  |  Typeset with Storytold DesignCraft (PDF + EPUB 3)",
         "FooterText",
     )
 
@@ -408,7 +564,9 @@ def main() -> None:
         matched = next((s for s in shot_files if s.name.startswith(prefix)), shot_files[idx] if idx < len(shot_files) else None)
         chapters.append(parse_chapter(md_path, matched))
 
+    cover_hero = PRIMER_DIR / "cover_hero_bg.png"
     cover_img = PRIMER_DIR / "cover_collage.png"
+    generate_cover_assets(shot_files, cover_hero, cover_img)
     out_dc = OUT_DIR / "craftapp-making-illustrated-primer.designcraft"
     out_pdf = OUT_DIR / "craftapp-making-illustrated-primer.pdf"
     out_epub = OUT_DIR / "craftapp-making-illustrated-primer.epub"
@@ -417,7 +575,7 @@ def main() -> None:
     if not args.epub_only:
         if not DC_CLI.exists():
             raise SystemExit(f"Storytold DesignCraft CLI not found at {DC_CLI}")
-        steps = build_designcraft_steps(chapters, cover_img, shot_files)
+        steps = build_designcraft_steps(chapters, cover_hero, cover_img, shot_files)
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as tf:
             json.dump(steps, tf, indent=2)
             script_path = Path(tf.name)
