@@ -2,17 +2,65 @@
 """Multi-threaded static HTTP server for craft-showcase with Range (206) support."""
 import argparse
 import functools
+import logging
 import os
 import re
+import sys
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from logging.handlers import RotatingFileHandler
+from pathlib import Path
 
 
 _WASM_BUNDLE = re.compile(r"craft-showcase-wasm-[0-9a-fA-F]+(?:_bg)?\.(?:js|wasm)$")
 
 
+# Must stay outside web/, otherwise the server would publish its own log.
+DEFAULT_ACCESS_LOG = Path(__file__).resolve().parent.parent / "logs" / "access.log"
+
+_access_log = logging.getLogger("craft-showcase.access")
+_access_log.propagate = False
+_access_log.addHandler(logging.NullHandler())
+
+
+def _clean(value: str, limit: int = 300) -> str:
+    """Escape control and non-ASCII characters so a request cannot forge log lines."""
+    return value[:limit].encode("unicode_escape").decode("ascii").replace('"', '\\"')
+
+
+def enable_access_log(path: Path) -> None:
+    """Log to a rotating file, at most about 20 MB in total. Keep serving if that fails."""
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        handler = RotatingFileHandler(path, maxBytes=5_000_000, backupCount=3, encoding="utf-8")
+    except OSError as error:
+        print(f"WARNING: no access log, cannot open {path}: {error}", file=sys.stderr, flush=True)
+        return
+    handler.setFormatter(logging.Formatter("%(asctime)s %(message)s", "%Y-%m-%dT%H:%M:%S%z"))
+    _access_log.addHandler(handler)
+    _access_log.setLevel(logging.INFO)
+
+
 class QuietRangeHandler(SimpleHTTPRequestHandler):
+    """Quiet on the console; requests go to the access log file."""
+
+    def log_request(self, code: int | str = "-", size: int | str = "-") -> None:
+        status = int(code) if isinstance(code, int) else code
+        self._write_log(f'"{_clean(self.requestline, 600)}" {status}')
+
     def log_message(self, format: str, *args: object) -> None:
-        pass
+        self._write_log(_clean(format % args, 600))
+
+    def _write_log(self, event: str) -> None:
+        peer = self.client_address[0]
+        headers = getattr(self, "headers", None)
+        forwarded = agent = ""
+        if headers is not None:
+            agent = headers.get("User-Agent", "")
+            # Only a local proxy (tailscaled) may name the real client.
+            if peer in ("127.0.0.1", "::1"):
+                forwarded = headers.get("X-Forwarded-For", "")
+        client = _clean(forwarded or peer, 100)
+        _access_log.info('%s %s agent="%s"', client, event, _clean(agent))
 
     def translate_path(self, path: str) -> str:
         """Serve Trunk bundles from wasm/ when a page still requests them at /."""
@@ -93,7 +141,9 @@ def main() -> None:
     parser.add_argument("--port", type=int, default=11270)
     parser.add_argument("--bind", default="127.0.0.1")
     parser.add_argument("--directory", default="web")
+    parser.add_argument("--access-log", type=Path, default=DEFAULT_ACCESS_LOG)
     args = parser.parse_args()
+    enable_access_log(args.access_log.resolve())
 
     os.chdir(args.directory)
     handler = functools.partial(QuietRangeHandler, directory=os.getcwd())

@@ -1,5 +1,6 @@
 /target/
 crates/craft-showcase-wasm/dist/
+/logs/
 **/*.rs.bk
 .DS_Store
 Thumbs.db
